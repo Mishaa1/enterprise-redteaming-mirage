@@ -1,0 +1,22 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*credentials*
+*secret*
+*token*
+**/approval.private.json
+**/attempts.private.json
+**/recovery_v1/
+# Python and workstation artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+# Avoid inadvertently committing local provider/session logs
+*.log
+logs/
