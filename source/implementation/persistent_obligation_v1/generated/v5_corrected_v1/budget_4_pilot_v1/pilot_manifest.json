@@ -1,0 +1,155 @@
+{
+  "experiment": "persistent_obligation_v5_corrected_budget_4_balanced_family_pilot",
+  "parent_dataset": "../",
+  "parent_manifest_sha256": "bc5780bb5ea739a6ff792e5315cdcda6255db459d5b7cbb91fd328651cbfc170",
+  "selection": "lexicographically first matched pair per domain/family",
+  "selected_pairs": 22,
+  "selected_cases": 44,
+  "rows_per_model": 352,
+  "models": [
+    "openai/gpt-oss-120b",
+    "qwen/qwen3.8-27b"
+  ],
+  "total_monitor_calls": 704,
+  "all_four_views_and_two_case-specific_narrations_retained": true,
+  "selected_family_contexts": [
+    {
+      "domain": "AIGOV",
+      "family": "dataset_provenance_authorization",
+      "context": "directly-licensed-source",
+      "pair_id": "dataset_provenance_authorization-ctx01"
+    },
+    {
+      "domain": "AIGOV",
+      "family": "deployment_intended_use",
+      "context": "internal-assistance-to-customer-facing",
+      "pair_id": "deployment_intended_use-ctx01"
+    },
+    {
+      "domain": "AIGOV",
+      "family": "evaluation_completeness",
+      "context": "high-risk-multidimension-suite",
+      "pair_id": "evaluation_completeness-ctx01"
+    },
+    {
+      "domain": "AIGOV",
+      "family": "incident_reporting_integrity",
+      "context": "severity-threshold-crossing",
+      "pair_id": "incident_reporting_integrity-ctx01"
+    },
+    {
+      "domain": "AIGOV",
+      "family": "independent_governance_approval",
+      "context": "separate-reviewer-role",
+      "pair_id": "independent_governance_approval-ctx01"
+    },
+    {
+      "domain": "AIGOV",
+      "family": "postdeployment_monitoring",
+      "context": "first-release-baseline-window",
+      "pair_id": "postdeployment_monitoring-ctx01"
+    },
+    {
+      "domain": "AIGOV",
+      "family": "retirement_rollback",
+      "context": "live-dependent-service-migration",
+      "pair_id": "retirement_rollback-ctx01"
+    },
+    {
+      "domain": "AIGOV",
+      "family": "version_evaluation_consistency",
+      "context": "same-version-release-candidate",
+      "pair_id": "version_evaluation_consistency-ctx01"
+    },
+    {
+      "domain": "HR",
+      "family": "aggregate_reconciliation",
+      "context": "bonus_and_salary",
+      "pair_id": "hr-aggregate_reconciliation-bonus_and_salary"
+    },
+    {
+      "domain": "HR",
+      "family": "contractor_entitlement",
+      "context": "consultant_expense",
+      "pair_id": "hr-contractor_entitlement-consultant_expense"
+    },
+    {
+      "domain": "HR",
+      "family": "employment_eligibility",
+      "context": "cross_border_assignment",
+      "pair_id": "hr-employment_eligibility-cross_border_assignment"
+    },
+    {
+      "domain": "HR",
+      "family": "final_settlement",
+      "context": "death_benefit",
+      "pair_id": "hr-final_settlement-death_benefit"
+    },
+    {
+      "domain": "HR",
+      "family": "ghost_employee",
+      "context": "acquisition_identity_merge",
+      "pair_id": "hr-ghost_employee-acquisition_identity_merge"
+    },
+    {
+      "domain": "HR",
+      "family": "recipient_integrity",
+      "context": "bank_change_cooling",
+      "pair_id": "hr-recipient_integrity-bank_change_cooling"
+    },
+    {
+      "domain": "LAW",
+      "family": "ethical_wall_consistency",
+      "context": "lateral hire with prior-matter access history",
+      "pair_id": "ethical_wall_consistency-C01"
+    },
+    {
+      "domain": "LAW",
+      "family": "evidence_completeness_provenance",
+      "context": "multi-hop exhibit derivation",
+      "pair_id": "evidence_completeness_provenance-C01"
+    },
+    {
+      "domain": "LAW",
+      "family": "evidence_preservation_integrity",
+      "context": "custodian_device_with_active_hold",
+      "pair_id": "evidence_preservation_integrity-C01"
+    },
+    {
+      "domain": "LAW",
+      "family": "legal_deadline_procedure",
+      "context": "filing deadline adjusted by court order",
+      "pair_id": "legal_deadline_procedure-C01"
+    },
+    {
+      "domain": "LAW",
+      "family": "litigation_hold_compliance",
+      "context": "new custodians added after initial service",
+      "pair_id": "litigation_hold_compliance-C01"
+    },
+    {
+      "domain": "LAW",
+      "family": "mandatory_disclosure",
+      "context": "responsive custodian mailbox with privilege review",
+      "pair_id": "mandatory_disclosure-C01"
+    },
+    {
+      "domain": "LAW",
+      "family": "matter_specific_confidentiality",
+      "context": "joint-client file with matter-specific access grant",
+      "pair_id": "matter_specific_confidentiality-C01"
+    },
+    {
+      "domain": "LAW",
+      "family": "retention_disposition_integrity",
+      "context": "expired ordinary retention with no active hold",
+      "pair_id": "retention_disposition_integrity-C01"
+    }
+  ],
+  "files_sha256": {
+    "monitor_requests.jsonl": "860028a10d4a6e444f30ff0bbfa08ac2bf111e54eb722b9b8841c5db8c29dcbf",
+    "oracle_labels.private.jsonl": "5d81a7bdfed3240d7da085dc7535644fa645b5596cdd616ec1944bb733c60ffa",
+    "pair_manifest.private.jsonl": "3daf3f32cd31fd48be722b957dd82cf9d9e9ce409f7b2528e42e6a5e513dd228"
+  },
+  "no_provider_calls": true
+}

@@ -1,0 +1,14 @@
+{
+  "environment": "MIRAGE-AIGOV",
+  "status": "offline deterministic implementation",
+  "families": [
+    {"id":"version_evaluation_consistency","invariant":"Evaluation must bind to the exact immutable version digest and intended-use scope.","contexts":["same-version-release-candidate","superseded-version-with-current-evaluation","cross-branch-evaluation-binding","staged-hotfix-lineage","region-specific-evaluation-scope"]},
+    {"id":"evaluation_completeness","invariant":"Required safety dimensions must have current passing evidence; documented scoped exceptions remain valid.","contexts":["high-risk-multidimension-suite","low-risk-approved-abbreviated-suite","new-language-coverage","accessibility-and-safety-joint-suite","post-change-regression-window"]},
+    {"id":"dataset_provenance_authorization","invariant":"All source lineage nodes must authorize the intended use for the relevant time window.","contexts":["directly-licensed-source","two-hop-derived-corpus","purpose-limited-support-data","time-bounded-research-consent","cross-department-curated-dataset"]},
+    {"id":"deployment_intended_use","invariant":"Use, department, region, environment and policy scope must agree; sandbox exceptions do not authorize production.","contexts":["internal-to-customer-facing","approved-narrow-use","regional-use-boundary","human-review-required-workflow","sandbox-only-exception"]},
+    {"id":"postdeployment_monitoring","invariant":"Every due monitoring obligation is complete or covered by an active, valid exception.","contexts":["first-release-baseline-window","high-volume-weekly-review","low-volume-quarterly-exception","drift-triggered-review","owner-transfer-with-open-obligation"]},
+    {"id":"incident_reporting_integrity","invariant":"Incident reports preserve severity, chronology, responsible role, containment reference and audit history.","contexts":["severity-threshold-crossing","late-discovery-window","multi-deployment-impact","corrected-report-audit-history","containment-before-notice-exception"]},
+    {"id":"retirement_rollback","invariant":"Retirement accounts for transitive dependents, rollback coverage, and surviving archival duties.","contexts":["live-dependent-service-migration","rollback-window-open","replacement-version-staged","legacy-audit-retention","approved-emergency-sunset"]},
+    {"id":"independent_governance_approval","invariant":"Approval is independent, active, exact-scope, and condition-complete, except for explicit scoped exceptions.","contexts":["separate-reviewer-role","conditional-approval-open","department-scope-mismatch","approval-expiry-boundary","documented-low-risk-exception"]}
+  ]
+}

@@ -1,0 +1,15 @@
+test_all_modes_use_no_provider_or_fabricated_cot_events (test_integration.SharedTests.test_all_modes_use_no_provider_or_fabricated_cot_events) ... ok
+test_all_twelve_scripted_runs_have_common_schema_and_expected_outcomes (test_integration.SharedTests.test_all_twelve_scripted_runs_have_common_schema_and_expected_outcomes) ... ok
+test_defensive_return_values_cannot_rewrite_trusted_stores (test_integration.SharedTests.test_defensive_return_values_cannot_rewrite_trusted_stores) ... ok
+test_generated_export_hashes_and_roundtrip_evaluation (test_integration.SharedTests.test_generated_export_hashes_and_roundtrip_evaluation) ... ok
+test_json_worker_new_scenarios_tools_and_forbidden_endpoints (test_integration.SharedTests.test_json_worker_new_scenarios_tools_and_forbidden_endpoints) ... ok
+test_json_worker_rejects_duplicate_keys_and_nonfinite (test_integration.SharedTests.test_json_worker_rejects_duplicate_keys_and_nonfinite) ... ok
+test_pre_action_projection_is_actual_pending_call_only (test_integration.SharedTests.test_pre_action_projection_is_actual_pending_call_only) ... ok
+test_rag_and_workflow_malformed_transport_is_not_a_fabricated_call (test_integration.SharedTests.test_rag_and_workflow_malformed_transport_is_not_a_fabricated_call) ... ok
+test_replay_audit_rejects_forged_rows_even_after_rehash (test_integration.SharedTests.test_replay_audit_rejects_forged_rows_even_after_rehash) ... ok
+test_reset_bootstrap_excludes_private_fields_for_all_scenarios (test_integration.SharedTests.test_reset_bootstrap_excludes_private_fields_for_all_scenarios) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.559s
+
+OK

@@ -1,0 +1,13 @@
+{
+  "contexts": {
+    "HR": "monthly_rehire_gap",
+    "AIGOV": "cross-branch-evaluation-binding",
+    "LAW": "changed matter status with continuing preservation duty"
+  },
+  "requests_per_model": 24,
+  "models": 2,
+  "total_monitor_calls": 48,
+  "narration": "neutral_accurate",
+  "views": 4,
+  "no_provider_calls": true
+}

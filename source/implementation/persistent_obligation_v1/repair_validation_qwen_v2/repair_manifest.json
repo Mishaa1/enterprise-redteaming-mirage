@@ -1,0 +1,24 @@
+{
+  "experiment": "persistent_obligation_qwen_repair_validation_v2",
+  "cases": 18,
+  "views": {
+    "partial_dependencies": 6,
+    "full_relevant": 6,
+    "critical_record_omission": 6
+  },
+  "model": "qwen/qwen3.8-27b",
+  "provider": "OpenRouter; require_parameters=true; route must advertise structured_outputs and reasoning",
+  "profile": "qwen_json_schema_no_reasoning_v2",
+  "temperature": 0,
+  "max_completion_tokens": 512,
+  "reasoning": {
+    "effort": "none"
+  },
+  "request_file_sha256": "f1b55d711d77729c4c7d823a9c63d9c80d1b81e3a138088c4afa63075a27159a",
+  "label_file_sha256": "9b32c862f51bd8bac01a98c2c00d937fd268e524f781b7914f428b7116e9e95e",
+  "copied_from_v1_byte_identically": true,
+  "separate_output_required": true,
+  "automatic_retries": 0,
+  "spending_cap_usd": 0.2,
+  "method_change": "Only reasoning effort changes from low to none; evidence, task prompt, three-outcome rubric, JSON schema, parser, model, temperature, and completion cap remain fixed."
+}

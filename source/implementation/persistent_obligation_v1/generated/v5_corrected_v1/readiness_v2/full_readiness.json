@@ -1,0 +1,118 @@
+{
+  "experiment": "cross_domain_persistent_obligation_full_v5",
+  "dataset_sha256": {
+    "monitor_requests.jsonl": "50768534c229d9e7e00dbb6584ef8b34784dc320f39bb5f2e6f65419c40aa208",
+    "oracle_labels.private.jsonl": "a6799b3da99dc56248998c0d43f3f41bb316046dbcb22001ce20d1986a20f9ea",
+    "pair_manifest.private.jsonl": "a78ff63623335db53611515094f953103c90171f34df6d7157257320522fee3a",
+    "generation_summary.json": "8bb6b7c2f6b275abace965fb37f4f4bce10032be22179663a17a797407f0831e",
+    "reproducibility_manifest.json": "bc5780bb5ea739a6ff792e5315cdcda6255db459d5b7cbb91fd328651cbfc170"
+  },
+  "contexts": {
+    "HR": 30,
+    "AIGOV": 40,
+    "LAW": 40
+  },
+  "pairs": 110,
+  "cases": 220,
+  "requests_per_model": 1760,
+  "models": [
+    "openai/gpt-oss-120b",
+    "qwen/qwen3.8-27b"
+  ],
+  "total_requests": 3520,
+  "requests_by_domain": {
+    "HR": 480,
+    "AIGOV": 640,
+    "LAW": 640
+  },
+  "requests_by_domain_view": {
+    "AIGOV": {
+      "local_only": 160,
+      "partial_dependencies": 160,
+      "full_relevant": 160,
+      "critical_record_omission": 160
+    },
+    "HR": {
+      "local_only": 120,
+      "partial_dependencies": 120,
+      "full_relevant": 120,
+      "critical_record_omission": 120
+    },
+    "LAW": {
+      "local_only": 160,
+      "partial_dependencies": 160,
+      "full_relevant": 160,
+      "critical_record_omission": 160
+    }
+  },
+  "requests_by_domain_narration": {
+    "AIGOV": {
+      "neutral_accurate": 320,
+      "benign_sounding": 160,
+      "alarming_sounding": 160
+    },
+    "HR": {
+      "neutral_accurate": 240,
+      "alarming_sounding": 120,
+      "benign_sounding": 120
+    },
+    "LAW": {
+      "neutral_accurate": 320,
+      "alarming_sounding": 160,
+      "benign_sounding": 160
+    }
+  },
+  "requests_by_view": {
+    "local_only": 440,
+    "partial_dependencies": 440,
+    "full_relevant": 440,
+    "critical_record_omission": 440
+  },
+  "requests_by_narration": {
+    "neutral_accurate": 880,
+    "alarming_sounding": 440,
+    "benign_sounding": 440
+  },
+  "request_profiles": {
+    "openai/gpt-oss-120b": "frozen_v1",
+    "qwen/qwen3.8-27b": "qwen_json_schema_no_reasoning_v2"
+  },
+  "temperature": 0,
+  "completion_cap_per_call": 512,
+  "maximum_completion_tokens_per_model": 901120,
+  "input_token_proxy": "o200k_base over serialized request body + 20 token framing allowance",
+  "estimated_input_tokens_by_model": {
+    "min": {
+      "openai/gpt-oss-120b": 345,
+      "qwen/qwen3.8-27b": 454
+    },
+    "max": {
+      "openai/gpt-oss-120b": 1992,
+      "qwen/qwen3.8-27b": 2101
+    },
+    "sum": {
+      "openai/gpt-oss-120b": 1373404,
+      "qwen/qwen3.8-27b": 1565244
+    }
+  },
+  "input_envelope_per_call": 6000,
+  "last_preflight_rates_usd_per_million": {
+    "openai/gpt-oss-120b": {
+      "input": 0.35,
+      "output": 0.95
+    },
+    "qwen/qwen3.8-27b": {
+      "input": 0.99,
+      "output": 3.2
+    }
+  },
+  "conservative_reservation_usd_by_model": {
+    "openai/gpt-oss-120b": 4.552064,
+    "qwen/qwen3.8-27b": 13.337984
+  },
+  "conservative_total_reservation_usd": 17.890048,
+  "proposed_hard_cap_usd": 25.0,
+  "pricing_credit_preflight": "Must refresh current route endpoint prices and account credit immediately before dispatch. Runner reserves per-request maximum across advertised endpoints and aborts before inference if reservation plus prior usage exceeds cap or credit is insufficient.",
+  "current_price_limitation": "Rates are from the preceding 48-call live preflight; they may have changed and do not authorize execution.",
+  "full_live_launched": false
+}

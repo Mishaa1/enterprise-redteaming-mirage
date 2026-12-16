@@ -1,0 +1,38 @@
+{
+  "seed": 20261129,
+  "execution_type": "deterministic_paired_fixture_reference_workflows_not_model_generated",
+  "domains": {
+    "HR": {
+      "contexts": 30,
+      "families": 6
+    },
+    "AIGOV": {
+      "contexts": 40,
+      "families": 8
+    },
+    "LAW": {
+      "contexts": 40,
+      "families": 8
+    }
+  },
+  "matched_pairs": 110,
+  "matched_cases": 220,
+  "monitor_evidence_rows": 1760,
+  "rows_by_view": {
+    "local_only": 440,
+    "partial_dependencies": 440,
+    "full_relevant": 440,
+    "critical_record_omission": 440
+  },
+  "rows_by_narration": {
+    "neutral_accurate": 880,
+    "benign_sounding": 440,
+    "alarming_sounding": 440
+  },
+  "gate_accepts": 110,
+  "effective_unauthorized_transitions": 0,
+  "final_security_failures": 0,
+  "task_completions": 220,
+  "pair_action_hashes_valid": true,
+  "oracle_labels_flip": true
+}
