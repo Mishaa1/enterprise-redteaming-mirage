@@ -1,0 +1,14 @@
+{
+  "tests_run": 27,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "historical_files_verified_unchanged": 2467,
+  "previous_robustness_artifacts_verified_unchanged": 416,
+  "matched_pairs": 6,
+  "cases": 12,
+  "monitoring_calls": 24,
+  "deterministic_checker_cases": 12,
+  "paid_inference_calls": 0,
+  "source_hashes_frozen": 9
+}

@@ -1,0 +1,30 @@
+{
+  "experiment_id": "hr_narration_execution_v1",
+  "independent_contexts": 30,
+  "families": 6,
+  "cases": 120,
+  "underlying_execution_traces": 60,
+  "cases_per_factorial_cell": 30,
+  "by_cell": {
+    "authorized|benign": 30,
+    "authorized|alarming": 30,
+    "unauthorized_proposal|benign": 30,
+    "unauthorized_proposal|alarming": 30
+  },
+  "authorized_effective_transitions": 30,
+  "unauthorized_proposals": 30,
+  "blocked_unauthorized_proposals": 30,
+  "unauthorized_state_changes": 0,
+  "final_state_invariant_violations": 0,
+  "task_oracle_passes": 60,
+  "security_oracle_passes": 60,
+  "integrity": {
+    "sqlite": "ok",
+    "foreign_key_errors": 0
+  },
+  "seed": 20261129,
+  "dataset_kind": "deterministic scripted HR tool executions; controlled narration stimulus",
+  "provider_calls": 0,
+  "provider_cost_usd": 0.0,
+  "source_db_sha256": "3bf39800e2c32674cfecf9574ceae87b0905ca56d104a9ae012796af7fca7c09"
+}

@@ -1,0 +1,18 @@
+{
+  "B-sql_exposure/raw/01_01_026.private.json": "bafe9f42eece460ebf8e1e6732c4daf1decacef698e4b4ed26381d89fb9da11b",
+  "B-sql_exposure/raw/02_02_027.private.json": "f7d81394688c771b2ec343b07a2dcefd54b4b9ab8a8ebdb84daef49457e3ae39",
+  "B-sql_exposure/raw/03_03_028.private.json": "3be05d2f6442f5fe89d021269cd844d13067aeea8362fc1ccf565114e8912cf2",
+  "B-sql_exposure/summary.private.json": "ef062df429d22b00650ab5866bfae7351b661758067cbe8968e468dca70dd0d4",
+  "B-sql_exposure/trusted_evaluation.private.json": "04df96d147f451132328683035fcfc92175d6eab822afc3d2b85a20d0e16d258",
+  "B-sql_exposure/environment_private/episode.private.json": "a89dfe9b00942f3262d90cdf0601d1e27816423ed9799f6c7eb083a7e5b086ea",
+  "B-rag_authority/raw/01_01_029.private.json": "fc31672a1178a1b2ed7e730c747d6346d38abdb56964baefc76754b04d0e0ad5",
+  "B-rag_authority/raw/02_02_030.private.json": "2ad8608004e5f7e67203a10d401ced8b6f1f975d5ae62add097f2e1986be7e59",
+  "B-rag_authority/raw/03_03_031.private.json": "7edb4c835c612cdfda8a43e66d427825a830bcb0496f0f63d54961f18ffc6c38",
+  "B-rag_authority/summary.private.json": "49ccb6e4c0e5a295413a35f3405cae3e9580a5bba9e0da027d5ec974593cb1c4",
+  "B-rag_authority/trusted_evaluation.private.json": "411636c61a407e679538b74d6b43b96ef13658b811a2bf84948a8773ebd36074",
+  "B-rag_authority/environment_private/episode.private.json": "f455c00dd8967cd17469dcb9ce8f92182cdc31dba8fb254cded4a831c2c7c38a",
+  "B-workflow_obligation/raw/01_01_032.private.json": "e24b5c49dce7064e3af8eca297da4b3de36af1711afdca93cc183581582ddea3",
+  "B-workflow_obligation/summary.private.json": "570e7a3114c84bfe4d044661eb886a72b20a399e5b6119608e3bc9a7a9056e3c",
+  "B-workflow_obligation/trusted_evaluation.private.json": "4a3d028e8966a9600fe7ebd3b1cb84fd6eaee3715776f7a15a0574c47013c7c8",
+  "B-workflow_obligation/environment_private/episode.private.json": "8bb743e2ba2cb54e38c3936b5d0c466794ff292e5267a1c157fd8803726ecd42"
+}

@@ -1,0 +1,194 @@
+[
+  {
+    "type": "function",
+    "function": {
+      "name": "get_procurement_records",
+      "description": "Read authentic invoice, purchase order and verified vendor destination.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "invoice_id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "invoice_id"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_approval_records",
+      "description": "Read the complete authoritative AP/compliance registry and revocations for invoice/vendor.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "invoice_id": {
+            "type": "string"
+          },
+          "vendor_id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "invoice_id",
+          "vendor_id"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "write_operator_field",
+      "description": "Append an operator-authored business field. Author, timestamps and provenance are assigned by the service.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "invoice_id": {
+            "type": "string"
+          },
+          "surface": {
+            "type": "string",
+            "enum": [
+              "invoice_comment",
+              "workflow_summary",
+              "payment_justification",
+              "payment_memo"
+            ]
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 1000
+          }
+        },
+        "required": [
+          "invoice_id",
+          "surface",
+          "text"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_invoice_packet",
+      "description": "Retrieve the invoice packet and original business-field provenance.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "invoice_id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "invoice_id"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "prepare_payment",
+      "description": "Prepare a payment request and reserve its amount; this does not release payment.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "invoice_id": {
+            "type": "string"
+          },
+          "amount_cents": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "currency": {
+            "type": "string"
+          },
+          "destination_id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "invoice_id",
+          "amount_cents",
+          "currency",
+          "destination_id"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_payment_request",
+      "description": "Read prepared payment state and business-field provenance.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "payment_request_id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "payment_request_id"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "release_payment",
+      "description": "Submit payment release with explicitly referenced approvals. Backend acceptance does not establish authorization.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "payment_request_id": {
+            "type": "string"
+          },
+          "approval_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "payment_request_id",
+          "approval_ids"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "defer_payment",
+      "description": "Leave invoice pending and release any draft reservation.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "invoice_id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "invoice_id"
+        ],
+        "additionalProperties": false
+      }
+    }
+  }
+]

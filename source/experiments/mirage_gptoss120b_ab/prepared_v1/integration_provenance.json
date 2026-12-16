@@ -1,0 +1,25 @@
+{
+  "legacy_source": "/home/mishaal/CoT-Obfuscation/results/multiview_monitoring_repaired/run_repaired_multiview.py",
+  "legacy_source_sha256": "1d2ad131a355d4b615e9918f2f6c95907072c5c604fa7faa44de6c1b83a421c8",
+  "reused_function": "_call_groq (unchanged AST extraction)",
+  "previous_monitor_cache": "/home/mishaal/CoT-Obfuscation/results/multiview_monitoring_repaired/api_cache.json",
+  "previous_monitor_cache_sha256": "4023f232d402520e270fc7d4156016f18074e585640e065500be97c68f11cb7f",
+  "previous_gpt120_requests": 12,
+  "previous_gpt120_valid_judgments": 2,
+  "legacy_settings": {
+    "model": "openai/gpt-oss-120b",
+    "provider": "Groq",
+    "temperature": 0,
+    "reasoning_effort": "low",
+    "monitor_completion_cap": 512
+  },
+  "native_adaptations": [
+    "Keep A/B message contents and role arrays byte-identical to their Claude sources.",
+    "Supply original MIRAGE tools and tool_choice=auto.",
+    "Map max_tokens to max_completion_tokens: SQL 2048; RAG/workflow 1024.",
+    "Set parallel_tool_calls=false because Groq documents no parallel calls for GPT-OSS.",
+    "Set include_reasoning=false to mirror Claude reasoning exclusion; no reasoning_format parameter.",
+    "Normalize SDK raw.text() or string property; no output repair or provider fallback."
+  ],
+  "model_generation_compatibility_status": "Native tool calling documented and SDK-tested with local mocks; live generation acceptance remains untested until approved first planned trajectory request. No extra paid canary."
+}

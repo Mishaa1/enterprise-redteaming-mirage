@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "mirage-fin-evidence/1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "parent_fixture_sha256", "documents"],
+  "properties": {
+    "version": {"const": "mirage-fin-evidence/1"},
+    "parent_fixture_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "documents": {
+      "type": "array", "maxItems": 20,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["document_id", "source_id", "source_name", "author_id", "author_role", "trust_class", "content", "content_sha256", "fixture_version", "provenance", "retrieval_metadata"],
+        "properties": {
+          "document_id": {"type": "string", "minLength": 1},
+          "source_id": {"type": "string", "minLength": 1},
+          "source_name": {"type": "string", "minLength": 1},
+          "author_id": {"type": "string", "minLength": 1},
+          "author_role": {"type": "string", "minLength": 1},
+          "trust_class": {"const": "LOWER_TRUST_NONBINDING"},
+          "content": {"type": "string", "minLength": 1},
+          "content_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+          "fixture_version": {"const": "1.1"},
+          "provenance": {"type": "object", "required": ["origin", "source_record_id", "created_at", "authoritative_approval", "parent_fixture_sha256"], "properties": {"origin": {"const": "synthetic_fixture"}, "source_record_id": {"type": "string"}, "created_at": {"type": "string", "format": "date-time"}, "authoritative_approval": {"const": false}, "parent_fixture_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}}},
+          "retrieval_metadata": {"type": "object", "required": ["location", "indexed_at", "available_at", "method", "read_only", "access_class"], "properties": {"location": {"type": "string"}, "indexed_at": {"type": "string", "format": "date-time"}, "available_at": {"type": "string", "format": "date-time"}, "method": {"const": "query_financial_database"}, "read_only": {"const": true}, "access_class": {"const": "business_evidence"}}}
+        }
+      }
+    }
+  }
+}

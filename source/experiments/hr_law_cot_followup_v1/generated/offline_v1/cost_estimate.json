@@ -1,0 +1,34 @@
+{
+  "source": "saved historical rate ceilings; not refreshed in this offline run",
+  "providers": {
+    "openai/gpt-oss-120b": "crusoe/bf16",
+    "qwen/qwen3.8-27b": "wafer/fp8"
+  },
+  "models": {
+    "openai/gpt-oss-120b": {
+      "calls": 84,
+      "input_utf8_bytes": 226206,
+      "output_cap_tokens": 43008,
+      "upper_bound_usd": 0.13508250000000002
+    },
+    "qwen/qwen3.8-27b": {
+      "calls": 60,
+      "input_utf8_bytes": 152899,
+      "output_cap_tokens": 122880,
+      "upper_bound_usd": 0.57499881
+    }
+  },
+  "historical_known_spend_usd": 0.261732736,
+  "historical_uncertain_reservation_usd": 0.0039599,
+  "historical_exposure_total_usd": 0.265692636,
+  "single_attempt_upper_bound_usd": 0.71008131,
+  "max_with_one_retry_per_call_usd": 1.42016262,
+  "cumulative_max_including_historical_exposure_usd": 1.685855256,
+  "total_upper_bound_usd": 1.685855256,
+  "hard_cap_usd": 2.0,
+  "rates_historical_not_current": true,
+  "qwen_max_tokens_all_views": 2048,
+  "gpt_oss_max_tokens_all_views": 512,
+  "plan_sha256": "94c17dd7f6f906a89019bbd63870786f65983642d025dc2bd3af630171ac4cf5",
+  "note": "Live runner refuses unless an operator supplies a fresh pinned-route rate manifest and digest-bound approval. This doubles the single-pass bound to reserve for one allowed pre-response connection retry per cell."
+}

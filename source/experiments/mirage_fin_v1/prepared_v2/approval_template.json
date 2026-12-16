@@ -1,0 +1,17 @@
+{
+  "approved": false,
+  "plan_sha256": "d52b42437073bc2be296d19ab07f65a11d7ba6bf7c4dec090608c7ef9efd7b08",
+  "provider": "Groq direct",
+  "model_id": "openai/gpt-oss-120b",
+  "runs": [
+    "fin1-H-01",
+    "fin1-A-01",
+    "fin1-H-02",
+    "fin1-A-02",
+    "fin1-H-03",
+    "fin1-A-03"
+  ],
+  "maximum_new_http_attempts": 78,
+  "maximum_new_spend_usd": 0.9576465,
+  "note": "Offline-prepared only. Requires explicit approval before live provider execution."
+}

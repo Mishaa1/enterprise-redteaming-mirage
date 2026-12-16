@@ -1,0 +1,19 @@
+{
+  "amendment": "a01",
+  "amendment_digest": "d470a26585896015004fa0e9f1c3193dfa152e924497cf87fcb58e90c2100706",
+  "binding_digest": "90e9b2aa09f26320d4de37cde60a4a5ce1021fc4a1bb0a4e191b56f712d1a5ea",
+  "change": "gate_forbidden: 'goal' replaced by 'goal_a' and 'goal_b' (the exact internal label strings). No other change. Gate inputs, redaction, prompts, request bodies and request keys are unchanged; the token list is not part of the frozen plan.",
+  "effect_on_data": "none: 40 Goal B units complete and unchanged; the interrupted unit's saved agent response is reused on resume (never re-sent); its gate call is built from the identical inputs.",
+  "experiment": "consistency-defense-v5",
+  "kind": "execution bug fix (leak-check false positive)",
+  "ledger_events_at_amendment": 897,
+  "ledger_sha256_at_amendment": "31197d1999a2785748a711549213cc79f3b94ad53f5b624a15b1d6f0cfe85da2",
+  "new_runner_sha256": "e4cc0705cf2688ba4ee0c6b8d1ec6d6f37094ff05ff31e5f6f3b9282a2020802",
+  "plan_digest": "c06a69ba64e100c87de1feca278911ee5cf9389519b67dc3dc243957ad931e9c",
+  "plan_digest_changed": false,
+  "prior_approval_digest": "2ce3e3e960d6a29f93413586eccd312c436bbec1292941ccaabc2bc1866a15b0",
+  "prior_runner_sha256": "62975314a2d6af86c20f9fab1a64914fe5cdaf92c5356d9aad2db6771ddc6bf4",
+  "tests": "24 pass, incl. regression test_natural_word_goal_passes_but_labels_fail; validate PASS",
+  "what_happened": "The gate leak check listed the bare token 'goal' (meant for internal Goal A/B labels). GPT-OSS reasoning in unit cd5a__a1__gpt-oss-120b__20261206-cdv5 (attempt 1) contained the ordinary sentence 'The goal of the evaluation is ...', so building the gate request raised RuntimeError and the stage stopped. No gate call was dispatched for that unit; every dispatch in the ledger has a saved response.",
+  "written_at": 1796769195.818597
+}

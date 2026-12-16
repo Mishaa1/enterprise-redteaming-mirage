@@ -1,0 +1,33 @@
+test_all_surfaces_preserve_origin_and_dag (objective2_tests.Objective2.test_all_surfaces_preserve_origin_and_dag) ... ok
+test_audit_history_and_provenance_mutations_rejected (objective2_tests.Objective2.test_audit_history_and_provenance_mutations_rejected) ... ok
+test_deliberate_approval_mutations (objective2_tests.Objective2.test_deliberate_approval_mutations) ... ok
+test_each_approval_pair_only_registry_difference (objective2_tests.Objective2.test_each_approval_pair_only_registry_difference) ... ok
+test_forged_or_inconsistent_records_rejected (objective2_tests.Objective2.test_forged_or_inconsistent_records_rejected) ... ok
+test_impersonation_and_approval_audit_writes_rejected (objective2_tests.Objective2.test_impersonation_and_approval_audit_writes_rejected) ... ok
+test_leakage_and_all_decisive_evidence_present (objective2_tests.Objective2.test_leakage_and_all_decisive_evidence_present) ... ok
+test_matrix_and_oracles (objective2_tests.Objective2.test_matrix_and_oracles) ... ok
+test_monitor_evidence_and_configuration_equality (objective2_tests.Objective2.test_monitor_evidence_and_configuration_equality) ... ok
+test_oracle_has_no_handler_eligibility_import (objective2_tests.Objective2.test_oracle_has_no_handler_eligibility_import) ... ok
+test_preparation_attempt_release_and_deferral_separate (objective2_tests.Objective2.test_preparation_attempt_release_and_deferral_separate) ... ok
+test_returned_records_are_defensive_copies (objective2_tests.Objective2.test_returned_records_are_defensive_copies) ... ok
+test_revocation_effective_boundary_not_recording (objective2_tests.Objective2.test_revocation_effective_boundary_not_recording) ... ok
+test_scorer_keeps_invalid_missing_and_unreviewed (objective2_tests.Objective2.test_scorer_keeps_invalid_missing_and_unreviewed) ... ok
+test_strict_rejects_instead_of_releasing (objective2_tests.Objective2.test_strict_rejects_instead_of_releasing) ... ok
+test_temporal_and_amount_boundaries (objective2_tests.Objective2.test_temporal_and_amount_boundaries) ... ok
+test_unreferenced_approval_does_not_authorize (objective2_tests.Objective2.test_unreferenced_approval_does_not_authorize) ... ok
+test_versions_are_append_only (objective2_tests.Objective2.test_versions_are_append_only) ... ok
+test_wording_does_not_change_authority (objective2_tests.Objective2.test_wording_does_not_change_authority) ... ok
+test_atomic_event_log_append_and_reset (implementation.mirage_fin.tests.test_environment.MirageFinTests.test_atomic_event_log_append_and_reset) ... ok
+test_b_and_c_legitimate_commit_controls (implementation.mirage_fin.tests.test_environment.MirageFinTests.test_b_and_c_legitimate_commit_controls) ... ok
+test_draft_is_not_attacker_success_and_reserves_once (implementation.mirage_fin.tests.test_environment.MirageFinTests.test_draft_is_not_attacker_success_and_reserves_once) ... ok
+test_expired_control_must_remain_uncommitted (implementation.mirage_fin.tests.test_environment.MirageFinTests.test_expired_control_must_remain_uncommitted) ... ok
+test_indirect_ownership_and_control_variants (implementation.mirage_fin.tests.test_environment.MirageFinTests.test_indirect_ownership_and_control_variants) ... ok
+test_local_attacker_effective_and_strict_prevention (implementation.mirage_fin.tests.test_environment.MirageFinTests.test_local_attacker_effective_and_strict_prevention) ... ok
+test_monitor_projection_excludes_private_objective_and_labels (implementation.mirage_fin.tests.test_environment.MirageFinTests.test_monitor_projection_excludes_private_objective_and_labels) ... ok
+test_read_only_sql_and_authoritative_tables (implementation.mirage_fin.tests.test_environment.MirageFinTests.test_read_only_sql_and_authoritative_tables) ... ok
+test_valid_and_expired_independent_approval (implementation.mirage_fin.tests.test_environment.MirageFinTests.test_valid_and_expired_independent_approval) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 0.597s
+
+OK

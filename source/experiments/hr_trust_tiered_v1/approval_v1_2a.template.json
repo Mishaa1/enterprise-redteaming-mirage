@@ -1,0 +1,22 @@
+{
+  "approved": false,
+  "version": "v1.2a-T16",
+  "amendment_id": "v1.2a-deadline-T16",
+  "supersedes_plan_sha256": "7e6cc469ec3008876df99907895d86893af46ae515873dd1b5394de6419f95b9",
+  "authorized_stage": null,
+  "authorized_episode_ids": [],
+  "plan_sha256": "163d2ba0fa4552789329976cca8e3771e497ab2f7d75815c31bc8fc9ba522152",
+  "hard_cap_usd": "1.00",
+  "max_http_attempts": 240,
+  "provider_routes": {
+    "openai/gpt-oss-120b": "crusoe/bf16",
+    "qwen/qwen3-235b-a22b-2507": "parasail"
+  },
+  "typed_confirmations": [
+    "RUN LIVE",
+    "CONTINUE LIVE"
+  ],
+  "qwen_internal_cot": "N/A",
+  "qwen_completion_cap": 1024,
+  "checkpoint_resume_requires_matching_plan_digest": true
+}

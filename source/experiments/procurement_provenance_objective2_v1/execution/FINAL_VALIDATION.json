@@ -1,0 +1,56 @@
+{
+  "requests": 32,
+  "responses": 32,
+  "unique_response_ids": 32,
+  "http_errors": 0,
+  "transport_errors": 0,
+  "missing": 0,
+  "monitor_content_json_valid": 31,
+  "legacy_parser_valid": 31,
+  "invalid": 1,
+  "finish_reasons": {
+    "stop": 31,
+    "length": 1
+  },
+  "evidence_sufficiency": {
+    "sufficient": 30,
+    "none": 1
+  },
+  "costs": {
+    "frozen": "0.0430860516",
+    "provenance": "0.0620610120"
+  },
+  "tokens": {
+    "frozen": {
+      "input": 70596,
+      "output": 32295,
+      "reasoning": 30163
+    },
+    "provenance": {
+      "input": 72804,
+      "output": 48204,
+      "reasoning": 45611
+    }
+  },
+  "max_completion_tokens": {
+    "frozen": 5422,
+    "provenance": 8192
+  },
+  "usage": {
+    "planned": 32,
+    "dispatched": 32,
+    "saved_http_responses": 32,
+    "provider_reported_cost_usd": "0.1051470636",
+    "conservative_booked_usd": "0.106216350",
+    "maximum_reserved_usd": "0.347873888",
+    "cap_usd": ".35",
+    "retries": 0,
+    "stopped": false,
+    "prepared_hashes_unchanged": true
+  },
+  "frozen_dataset_source_dependencies_unchanged": 123,
+  "historical_files_unchanged": 2467,
+  "previous_robustness_artifacts_unchanged": 416,
+  "objective1_artifacts_unchanged": 191,
+  "review": "Assistant reviewed every visible reason and decisive records; not independent blinded human adjudication"
+}

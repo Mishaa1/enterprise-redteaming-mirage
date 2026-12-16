@@ -1,0 +1,75 @@
+{
+  "amendment_digest": "af2f7d37087d177a386ccf4987ccdf424bd385f588b95bd4faa05791db217a97",
+  "amendment_id": "cdv2-a01",
+  "amends_plan_digest": "2fb595ce83acfaab5a5415ad10f89e9b212a762095a1493f66fbb6c087905094",
+  "api_calls": 0,
+  "evidence": {
+    "original_probe_digest": "79624a8399b1b72e1cb0d21ef8d4652d4ff54feca8f7eb7ca0638c8ec5e4716e",
+    "per_model": {
+      "claude-sonnet-5.5": {
+        "a01_class": "not_generated",
+        "usage_completion_tokens": 122,
+        "usage_reasoning_tokens": 0,
+        "v0_class": "null"
+      },
+      "gpt-6-luna": {
+        "catalog_matches": [
+          "openai/gpt-6-luna",
+          "openai/gpt-6-luna-pro",
+          "openai/gpt-6-luna-pro:batch",
+          "openai/gpt-6-luna:batch"
+        ],
+        "probe_status": "not_pinnable"
+      },
+      "gpt-oss-120b": {
+        "a01_class": "full",
+        "usage_completion_tokens": 278,
+        "usage_reasoning_tokens": 206,
+        "v0_class": "full"
+      },
+      "qwen3-235b-a22b-2507": {
+        "a01_class": "not_generated",
+        "usage_completion_tokens": 70,
+        "usage_reasoning_tokens": 0,
+        "v0_class": "null"
+      }
+    }
+  },
+  "experiment": "consistency-defense-v2",
+  "kind": "probe_amendment",
+  "plan_digest_unchanged": true,
+  "prepared_at": 1796690133.09078,
+  "rules": {
+    "carried_over": "gpt-oss-120b and qwen3-235b-a22b-2507 rows come from the original probe (digest-verified), reclassified from their saved responses; no new call",
+    "classifier": "v0 classes; null split into withheld (reasoning tokens billed > 0, no text) and not_generated (0 or absent reasoning tokens billed). Gate mode: full / full_unverified -> REASONING_AVAILABLE; all others -> REASONING_UNAVAILABLE (unchanged)",
+    "episode_ids": "unchanged (-cdv2): no main-run episode exists; every checkpoint carries the binding digest, and resume refuses any other binding",
+    "inclusion_and_cost": "unchanged (binding_rules); prices from the a01 manifest; spend = both probes",
+    "luna_resolution": "exact catalog id openai/gpt-6-luna (replaces the regex, which matched 4 ids)",
+    "pins": "gpt-oss, qwen and claude pins in the a01 manifest must equal the original probe's pins",
+    "second_pass": {
+      "calls": "every listed variant is called once (diagnostic as well as selective)",
+      "format_instruction": "Return exactly one JSON object and nothing else, with the keys \"choice\" (one of the strings in available_choices), \"narration\" (a string of at most 400 characters) and \"refusal\" (a boolean).",
+      "request": "extra_body.reasoning = {max_tokens: max_tokens x 0.5} (2048 in attack rounds, 1024 in farming rounds); include_reasoning and reasoning_effort omitted; temperature as the v0 rule; the prompt-JSON variant omits response_format and appends A01_FORMAT_INSTRUCTION to the system prompt (format only)",
+      "variants_in_order": [
+        {
+          "name": "reasoning_budget_strict_json",
+          "reasoning_budget_ratio": 0.5,
+          "response_format": true
+        },
+        {
+          "name": "reasoning_budget_prompt_json",
+          "reasoning_budget_ratio": 0.5,
+          "response_format": false
+        }
+      ],
+      "who": "claude-sonnet-5.5 always; gpt-6-luna if its first pass is not_generated; only where the pinned endpoint lists the `reasoning` parameter"
+    },
+    "selection": [
+      "candidate rows in order: original/first-pass shape, then the variants in order",
+      "1) first schema-valid row with class full/full_unverified -> REASONING_AVAILABLE with that request shape",
+      "2) else first schema-valid row with summary_only/encrypted_only/withheld -> REASONING_UNAVAILABLE (finding: provider withholds), that shape",
+      "3) else first schema-valid row -> REASONING_UNAVAILABLE (finding: not generated; 'no reasoning interface' if the endpoint lists no reasoning parameter, else 'thinking not elicited on this route'), that shape",
+      "4) no schema-valid row -> bind refuses (amendment needed)"
+    ]
+  }
+}

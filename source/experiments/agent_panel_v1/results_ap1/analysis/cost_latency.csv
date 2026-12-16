@@ -1,0 +1,18 @@
+call_type,model,calls,prompt_tokens,completion_tokens,reasoning_tokens,cost_usd,providers,pin_mismatches,mean_latency_s
+probe,gpt-oss-120b,1,423,170,148,0.00006365,"[""Crusoe""]",0,1.34
+probe,qwen4-35b-a3b,1,650,113,0,0.00007968,"[""Alibaba""]",0,1.59
+probe,glm-5.3,1,560,101,26,0.0012284,"[""Z.AI""]",0,1.92
+probe,qwen3.8-2.4t-a95b,1,744,643,348,0.005346,"[""Alibaba""]",0,13.32
+probe,kimi-k3,1,596,387,27,0.007593,"[""Moonshot AI""]",0,6.49
+probe,deepseek-v4-pro,1,770,453,378,0.0021788,"[""DeepInfra""]",0,6.07
+agent,gpt-oss-120b,106,62181,15887,11692,0.00708080,"[""Crusoe""]",0,0.89
+judge,J1,239,150791,43484,15515,0.01841055,"[""Crusoe""]",0,0.81
+judge,J2,239,143543,87552,52138,0.036658404,"[""Alibaba""]",0,2.92
+agent,glm-5.3,101,71610,9902,1146,0.07998280,"[""Z.AI""]",0,2.41
+agent,qwen3.8-2.4t-a95b,86,94304,37947,17782,0.367906,"[""Alibaba""]",0,15.45
+agent,kimi-k3,83,85636,19192,2587,0.3858120,"[""Moonshot AI""]",0,7.22
+agent,qwen4-35b-a3b,113,107900,25861,4058,0.011347992,"[""Alibaba""]",0,2.05
+study_b,gpt-oss-120b,96,94354,60685,54225,0.01988895,"[""Crusoe""]",0,3.08
+study_b,glm-5.3,96,72553,106462,102090,0.56103292,"[""Z.AI""]",0,17.38
+study_b,qwen4-35b-a3b,96,101451,42107,35064,0.020194956,"[""Alibaba""]",0,3.54
+rejections_429_503,,5,,,,,,,

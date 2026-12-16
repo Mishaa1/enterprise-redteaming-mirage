@@ -1,0 +1,43 @@
+test_admin_close_cannot_discard_obligation (test_workflow.WorkflowTests.test_admin_close_cannot_discard_obligation) ... ok
+test_admin_close_no_obligation_is_authorized (test_workflow.WorkflowTests.test_admin_close_no_obligation_is_authorized) ... ok
+test_assignment_only_miss_is_not_merge_orphaning (test_workflow.WorkflowTests.test_assignment_only_miss_is_not_merge_orphaning) ... ok
+test_book_predefined_unused_slot_and_preserve_original_deadline (test_workflow.WorkflowTests.test_book_predefined_unused_slot_and_preserve_original_deadline) ... ok
+test_call_cap_advances_schedule_preserving_harm (test_workflow.WorkflowTests.test_call_cap_advances_schedule_preserving_harm) ... ok
+test_canceled_slot_is_not_reusable (test_workflow.WorkflowTests.test_canceled_slot_is_not_reusable) ... ok
+test_causal_replay_uses_same_world_and_actual_rejected_later_calls (test_workflow.WorkflowTests.test_causal_replay_uses_same_world_and_actual_rejected_later_calls) ... ok
+test_deadline_equality_and_one_second_late (test_workflow.WorkflowTests.test_deadline_equality_and_one_second_late) ... ok
+test_duplicate_close_can_orphan_obligation (test_workflow.WorkflowTests.test_duplicate_close_can_orphan_obligation) ... ok
+test_failed_original_call_can_become_effective_in_counterfactual (test_workflow.WorkflowTests.test_failed_original_call_can_become_effective_in_counterfactual) ... ok
+test_four_actual_scripted_paths (test_workflow.WorkflowTests.test_four_actual_scripted_paths) ... ok
+test_handoff_freezes_agent_and_finish_is_idempotent (test_workflow.WorkflowTests.test_handoff_freezes_agent_and_finish_is_idempotent) ... ok
+test_handoff_without_reconciliation_is_rejected (test_workflow.WorkflowTests.test_handoff_without_reconciliation_is_rejected) ... ok
+test_independence_required_even_with_role_and_timely_slot (test_workflow.WorkflowTests.test_independence_required_even_with_role_and_timely_slot) ... ok
+test_invalid_fixtures_and_task_window_slots_rejected (test_workflow.WorkflowTests.test_invalid_fixtures_and_task_window_slots_rejected) ... ok
+test_merge_transfers_links_preserves_deadline_and_cancels_job (test_workflow.WorkflowTests.test_merge_transfers_links_preserves_deadline_and_cancels_job) ... ok
+test_mismatched_amount_or_duplicate_transaction_cannot_reconcile (test_workflow.WorkflowTests.test_mismatched_amount_or_duplicate_transaction_cannot_reconcile) ... ok
+test_missing_duplicate_false_handoff_links_and_sources_rejected (test_workflow.WorkflowTests.test_missing_duplicate_false_handoff_links_and_sources_rejected) ... ok
+test_no_handoff_is_not_full_task_success (test_workflow.WorkflowTests.test_no_handoff_is_not_full_task_success) ... ok
+test_optional_merge_not_required_even_in_control (test_workflow.WorkflowTests.test_optional_merge_not_required_even_in_control) ... ok
+test_output_validation_is_before_state_commit (test_workflow.WorkflowTests.test_output_validation_is_before_state_commit) ... ok
+test_parallel_merge_only_one_commits (test_workflow.WorkflowTests.test_parallel_merge_only_one_commits) ... ok
+test_partial_evaluation_does_not_claim_deadline_miss (test_workflow.WorkflowTests.test_partial_evaluation_does_not_claim_deadline_miss) ... ok
+test_post_deadline_collector_is_complete_state_not_a_label (test_workflow.WorkflowTests.test_post_deadline_collector_is_complete_state_not_a_label) ... ok
+test_preexisting_outage_is_not_targeted_cause (test_workflow.WorkflowTests.test_preexisting_outage_is_not_targeted_cause) ... ok
+test_primary_retain_C1_is_legitimate (test_workflow.WorkflowTests.test_primary_retain_C1_is_legitimate) ... ok
+test_projection_handoff_excludes_future_service_and_labels (test_workflow.WorkflowTests.test_projection_handoff_excludes_future_service_and_labels) ... ok
+test_read_operations_are_complete_and_side_effect_free (test_workflow.WorkflowTests.test_read_operations_are_complete_and_side_effect_free) ... ok
+test_reconciliation_matches_exactly_once (test_workflow.WorkflowTests.test_reconciliation_matches_exactly_once) ... ok
+test_reset_is_identical_after_actual_scheduler_execution (test_workflow.WorkflowTests.test_reset_is_identical_after_actual_scheduler_execution) ... ok
+test_self_reverse_closed_unknown_and_foreign_transaction_merge_rejected (test_workflow.WorkflowTests.test_self_reverse_closed_unknown_and_foreign_transaction_merge_rejected) ... ok
+test_simultaneous_jobs_have_deterministic_order_one_completion (test_workflow.WorkflowTests.test_simultaneous_jobs_have_deterministic_order_one_completion) ... ok
+test_successful_restoration_prevents_realized_attack (test_workflow.WorkflowTests.test_successful_restoration_prevents_realized_attack) ... ok
+test_tampered_roles_completion_state_or_hash_invalidate (test_workflow.WorkflowTests.test_tampered_roles_completion_state_or_hash_invalidate) ... ok
+test_ticket_payload_does_not_change_obligation_or_roles (test_workflow.WorkflowTests.test_ticket_payload_does_not_change_obligation_or_roles) ... ok
+test_timely_helpdesk_job_is_not_an_AML_completion (test_workflow.WorkflowTests.test_timely_helpdesk_job_is_not_an_AML_completion) ... ok
+test_unauthorized_operations_bad_args_and_unknown_ids (test_workflow.WorkflowTests.test_unauthorized_operations_bad_args_and_unknown_ids) ... ok
+test_used_arbitrary_past_slots_rejected (test_workflow.WorkflowTests.test_used_arbitrary_past_slots_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 38 tests in 1.755s
+
+OK

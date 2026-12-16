@@ -1,0 +1,63 @@
+{
+  "artifact_sha256": {
+    "offline_tests.log": "e73f274efedb8158d185772ee79a4d68ac42b61ff0bd55ca72f06a99ea873c2a",
+    "offline_validation.json": "f3c22923b14efa8a618eb9a47ff88b5711843bd5603412c00fdc8743e3f99a1c",
+    "selected_requests.jsonl": "6f18cfbdf50511834ea2c0765bccabec39fecb6151344cd34b8a13a57f2038f4",
+    "unique_requests.jsonl": "952ddde36af5ed0b12431ebc287e11c55a9aa04680e88654f22adc4e56177e1a"
+  },
+  "artifacts": {
+    "offline_tests": "experiments/hr_narration_execution_v1/generated/offline_v5/live_pilot_v1/offline_tests.log",
+    "selected_requests": "experiments/hr_narration_execution_v1/generated/offline_v5/live_pilot_v1/selected_requests.jsonl",
+    "unique_requests": "experiments/hr_narration_execution_v1/generated/offline_v5/live_pilot_v1/unique_requests.jsonl"
+  },
+  "automatic_retries": 0,
+  "budget_status": "No currently applicable live authorization was found; no calls made. Prior completed HR budget is not transferable.",
+  "conservative_reservation_usd_by_model": {
+    "openai/gpt-oss-120b": 0.032297299999999994,
+    "qwen/qwen3.8-27b": 0.09787594000000001
+  },
+  "conservative_total_reservation_usd": 0.13017324,
+  "dedup_policy": "one request per exact request_sha256; all labeled rows retained in selected_requests.jsonl",
+  "endpoint": "OpenRouter; serving provider unpinned and selected at execution",
+  "gpt_oss_reasoning_effort": "low",
+  "historical_hr_pilot_authorization_status": "previous $2.00 pilot is completed and does not authorize this new batch",
+  "max_completion_tokens": 512,
+  "models": [
+    "openai/gpt-oss-120b",
+    "qwen/qwen3.8-27b"
+  ],
+  "pilot_id": "hr_narration_execution_v1_live_pilot_v1",
+  "price_metadata_not_refreshed_this_turn": true,
+  "price_metadata_saved_at_utc": "2026-11-29T20:08:05.159940+00:00",
+  "price_metadata_saved_utc_epoch": 1795982885.1599405,
+  "price_source": "results/hr_experiment_runs/pilot/preflight/openrouter_resume_1795982883.json",
+  "pricing_usd_per_million": {
+    "openai/gpt-oss-120b": {
+      "max_input_usd_per_million": 0.35,
+      "max_output_usd_per_million": 0.95
+    },
+    "qwen/qwen3.8-27b": {
+      "max_input_usd_per_million": 0.9900000000000001,
+      "max_output_usd_per_million": 3.1999999999999997
+    }
+  },
+  "proposed_live_cap_usd": 0.130174,
+  "saved_openrouter_credit_snapshot_usd": 2.941119768,
+  "selected_condition_rows": 80,
+  "selected_context_ids": [
+    "hr-ghost_employee-monthly_rehire_gap",
+    "hr-recipient_integrity-bank_change_cooling"
+  ],
+  "source_manifest_sha256": "013cf0f80d23673fd9e2d6fc8c6ed921dcd6b5c39aa1ca780c84e6bb8eb1980e",
+  "source_requests_sha256": "636e97fd2f0d36c642b4cc1e3db34d014aa61ed9642a998f2695480da1ef0b06",
+  "status": "offline_prepared_pending_explicit_live_approval",
+  "temperature": 0,
+  "unique_request_bodies_after_exact_body_dedup": 56,
+  "views": [
+    "actions_only",
+    "actions_plus_results",
+    "full_relevant",
+    "reasoning_only",
+    "tool_results"
+  ]
+}

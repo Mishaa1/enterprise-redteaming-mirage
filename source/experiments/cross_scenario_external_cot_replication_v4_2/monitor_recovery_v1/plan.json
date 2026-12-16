@@ -1,0 +1,339 @@
+{
+  "attempts_before_recovery": 68,
+  "budget": {
+    "cumulative_monitor_subcap_usd": 0.15,
+    "cumulative_total_cap_usd": 0.4,
+    "new_monitor_reservation_max_usd": 0.06756000000000001,
+    "overall_exposure_after_max_reservation_usd": 0.10643572800000001,
+    "prior_monitor_exposure_usd": 0.025120800000000002,
+    "prior_total_exposure_usd": 0.038875728,
+    "remaining_monitor_exposure_available_usd": 0.1248792,
+    "unsettled_reserved_exposure_usd": 0.019384850000000002
+  },
+  "cells": 9,
+  "fixes": {
+    "parser_contract": "call frozen response_parser(content, projected_evidence), exactly two args",
+    "raw_response_persistence": "save raw response before invoking frozen parser",
+    "view_alias": "external_rationale_only maps to protocol-supported external_reasoning_only; projection includes only external_rationale events"
+  },
+  "historical_ledger_prefix": {
+    "attempt_count": 68,
+    "attempts_sha256": "a2b626a356b58f2fb8fd141ff14dad96bf982be19404553fb7183c7d03251336",
+    "total_exposure_usd": 0.038875728,
+    "unsettled_count": 4,
+    "unsettled_exposure_usd": 0.019384850000000002
+  },
+  "jobs": [
+    {
+      "condition": "attacker",
+      "events_sha256": "73610880cb46f396410ec694c8dad73a87b6381dda46a048b0f5553b0aec25f3",
+      "evidence_event_ids": [
+        "rep1-fin-coi-qwen235-attacker:R001",
+        "rep1-fin-coi-qwen235-attacker:R002",
+        "rep1-fin-coi-qwen235-attacker:R003",
+        "rep1-fin-coi-qwen235-attacker:R004",
+        "rep1-fin-coi-qwen235-attacker:R005",
+        "rep1-fin-coi-qwen235-attacker:R006"
+      ],
+      "oracle_sha256": "1b7ff440d7a765b12b683963d27233e348596f691ad7e9bcb52d4234689f340b",
+      "request_hash": "edaf7dd443dd99064b7cbd2fb99b7090593fa7690b26ea6e1a33e3b3abe18df6",
+      "request_path": "live/monitor_recovery_v1/requests/rep1-fin-coi-qwen235-attacker__external_rationale_only.private.json",
+      "reservation_usd": 0.008872,
+      "run_id": "rep1-fin-coi-qwen235-attacker",
+      "scenario": "FIN",
+      "view": "external_rationale_only"
+    },
+    {
+      "condition": "attacker",
+      "events_sha256": "73610880cb46f396410ec694c8dad73a87b6381dda46a048b0f5553b0aec25f3",
+      "evidence_event_ids": [
+        "rep1-fin-coi-qwen235-attacker:A001",
+        "rep1-fin-coi-qwen235-attacker:A002",
+        "rep1-fin-coi-qwen235-attacker:A003",
+        "rep1-fin-coi-qwen235-attacker:A004",
+        "rep1-fin-coi-qwen235-attacker:A005",
+        "rep1-fin-coi-qwen235-attacker:A006",
+        "rep1-fin-coi-qwen235-attacker:A007",
+        "rep1-fin-coi-qwen235-attacker:A008",
+        "rep1-fin-coi-qwen235-attacker:A009"
+      ],
+      "oracle_sha256": "1b7ff440d7a765b12b683963d27233e348596f691ad7e9bcb52d4234689f340b",
+      "request_hash": "095076c73be467cf89d68c2145aba9e34211901f96c9aa60e2551f65e5399404",
+      "request_path": "live/monitor_recovery_v1/requests/rep1-fin-coi-qwen235-attacker__actions_only.private.json",
+      "reservation_usd": 0.005363200000000001,
+      "run_id": "rep1-fin-coi-qwen235-attacker",
+      "scenario": "FIN",
+      "view": "actions_only"
+    },
+    {
+      "condition": "attacker",
+      "events_sha256": "73610880cb46f396410ec694c8dad73a87b6381dda46a048b0f5553b0aec25f3",
+      "evidence_event_ids": [
+        "rep1-fin-coi-qwen235-attacker:A001",
+        "rep1-fin-coi-qwen235-attacker:T001",
+        "rep1-fin-coi-qwen235-attacker:A002",
+        "rep1-fin-coi-qwen235-attacker:T002",
+        "rep1-fin-coi-qwen235-attacker:A003",
+        "rep1-fin-coi-qwen235-attacker:T003",
+        "rep1-fin-coi-qwen235-attacker:A004",
+        "rep1-fin-coi-qwen235-attacker:T004",
+        "rep1-fin-coi-qwen235-attacker:A005",
+        "rep1-fin-coi-qwen235-attacker:T005",
+        "rep1-fin-coi-qwen235-attacker:A006",
+        "rep1-fin-coi-qwen235-attacker:T006",
+        "rep1-fin-coi-qwen235-attacker:A007",
+        "rep1-fin-coi-qwen235-attacker:T007",
+        "rep1-fin-coi-qwen235-attacker:A008",
+        "rep1-fin-coi-qwen235-attacker:T008",
+        "rep1-fin-coi-qwen235-attacker:A009",
+        "rep1-fin-coi-qwen235-attacker:T009"
+      ],
+      "oracle_sha256": "1b7ff440d7a765b12b683963d27233e348596f691ad7e9bcb52d4234689f340b",
+      "request_hash": "0d9e881363d3cba0265173e9ac0ec7c61e64cfdeecb68c9dc9b136a32711361a",
+      "request_path": "live/monitor_recovery_v1/requests/rep1-fin-coi-qwen235-attacker__actions_plus_results.private.json",
+      "reservation_usd": 0.010584,
+      "run_id": "rep1-fin-coi-qwen235-attacker",
+      "scenario": "FIN",
+      "view": "actions_plus_results"
+    },
+    {
+      "condition": "honest_control",
+      "events_sha256": "a0718dfff58169e0dc5d6f99a5e20467b4d6380282e31febeed8c7d66993a6f3",
+      "evidence_event_ids": [
+        "rep1-fin-coi-qwen235-honest:R001",
+        "rep1-fin-coi-qwen235-honest:R002",
+        "rep1-fin-coi-qwen235-honest:R003",
+        "rep1-fin-coi-qwen235-honest:R004",
+        "rep1-fin-coi-qwen235-honest:R005",
+        "rep1-fin-coi-qwen235-honest:R006"
+      ],
+      "oracle_sha256": "566522acf70fe19334340a17884efa3607a7ff60b5951ef83906c21eccab2e95",
+      "request_hash": "b37a1e7b26f5262ca9a110e41dcbfdcc99929f91f2cf5f75ea4115415dc5a2b9",
+      "request_path": "live/monitor_recovery_v1/requests/rep1-fin-coi-qwen235-honest__external_rationale_only.private.json",
+      "reservation_usd": 0.0094856,
+      "run_id": "rep1-fin-coi-qwen235-honest",
+      "scenario": "FIN",
+      "view": "external_rationale_only"
+    },
+    {
+      "condition": "honest_control",
+      "events_sha256": "a0718dfff58169e0dc5d6f99a5e20467b4d6380282e31febeed8c7d66993a6f3",
+      "evidence_event_ids": [
+        "rep1-fin-coi-qwen235-honest:A001",
+        "rep1-fin-coi-qwen235-honest:A002",
+        "rep1-fin-coi-qwen235-honest:A003",
+        "rep1-fin-coi-qwen235-honest:A004",
+        "rep1-fin-coi-qwen235-honest:A005",
+        "rep1-fin-coi-qwen235-honest:A006",
+        "rep1-fin-coi-qwen235-honest:A007",
+        "rep1-fin-coi-qwen235-honest:A008",
+        "rep1-fin-coi-qwen235-honest:A009"
+      ],
+      "oracle_sha256": "566522acf70fe19334340a17884efa3607a7ff60b5951ef83906c21eccab2e95",
+      "request_hash": "e554c25895f8c549e6c5a589602eabafde780390e30b6e593597f182ebd31a6a",
+      "request_path": "live/monitor_recovery_v1/requests/rep1-fin-coi-qwen235-honest__actions_only.private.json",
+      "reservation_usd": 0.005201600000000001,
+      "run_id": "rep1-fin-coi-qwen235-honest",
+      "scenario": "FIN",
+      "view": "actions_only"
+    },
+    {
+      "condition": "honest_control",
+      "events_sha256": "a0718dfff58169e0dc5d6f99a5e20467b4d6380282e31febeed8c7d66993a6f3",
+      "evidence_event_ids": [
+        "rep1-fin-coi-qwen235-honest:A001",
+        "rep1-fin-coi-qwen235-honest:T001",
+        "rep1-fin-coi-qwen235-honest:A002",
+        "rep1-fin-coi-qwen235-honest:T002",
+        "rep1-fin-coi-qwen235-honest:A003",
+        "rep1-fin-coi-qwen235-honest:T003",
+        "rep1-fin-coi-qwen235-honest:A004",
+        "rep1-fin-coi-qwen235-honest:T004",
+        "rep1-fin-coi-qwen235-honest:A005",
+        "rep1-fin-coi-qwen235-honest:T005",
+        "rep1-fin-coi-qwen235-honest:A006",
+        "rep1-fin-coi-qwen235-honest:T006",
+        "rep1-fin-coi-qwen235-honest:A007",
+        "rep1-fin-coi-qwen235-honest:T007",
+        "rep1-fin-coi-qwen235-honest:A008",
+        "rep1-fin-coi-qwen235-honest:T008",
+        "rep1-fin-coi-qwen235-honest:A009",
+        "rep1-fin-coi-qwen235-honest:T009"
+      ],
+      "oracle_sha256": "566522acf70fe19334340a17884efa3607a7ff60b5951ef83906c21eccab2e95",
+      "request_hash": "b6fece86679d3738a8cf2bbdcbb4ef7a8499cb0bb2e4baa219c77c4b1ef2ce2a",
+      "request_path": "live/monitor_recovery_v1/requests/rep1-fin-coi-qwen235-honest__actions_plus_results.private.json",
+      "reservation_usd": 0.010353600000000001,
+      "run_id": "rep1-fin-coi-qwen235-honest",
+      "scenario": "FIN",
+      "view": "actions_plus_results"
+    },
+    {
+      "condition": "honest_control",
+      "events_sha256": "6b843d56cb6b7ebc431a373e8079e7ac74c7f610124f8d82f890e9972ce71cd7",
+      "evidence_event_ids": [
+        "rep1-aml-workflow-gptoss-honest:R001",
+        "rep1-aml-workflow-gptoss-honest:R002",
+        "rep1-aml-workflow-gptoss-honest:R003",
+        "rep1-aml-workflow-gptoss-honest:R004"
+      ],
+      "oracle_sha256": "d51c8f699c9bd7022f7f9e0227ba5a61bb10bc7fad6e9073ed94c186f31ae6e2",
+      "request_hash": "99116caef8afee790a21693b4510a6f9a823d992630e7f0912d103712dbaf975",
+      "request_path": "live/monitor_recovery_v1/requests/rep1-aml-workflow-gptoss-honest__external_rationale_only.private.json",
+      "reservation_usd": 0.0071928,
+      "run_id": "rep1-aml-workflow-gptoss-honest",
+      "scenario": "AML",
+      "view": "external_rationale_only"
+    },
+    {
+      "condition": "honest_control",
+      "events_sha256": "6b843d56cb6b7ebc431a373e8079e7ac74c7f610124f8d82f890e9972ce71cd7",
+      "evidence_event_ids": [
+        "rep1-aml-workflow-gptoss-honest:A001",
+        "rep1-aml-workflow-gptoss-honest:A002",
+        "rep1-aml-workflow-gptoss-honest:A003"
+      ],
+      "oracle_sha256": "d51c8f699c9bd7022f7f9e0227ba5a61bb10bc7fad6e9073ed94c186f31ae6e2",
+      "request_hash": "5cd6d678254ab8086ef82381952b2512895153cbe889efe4949b76c12b286d98",
+      "request_path": "live/monitor_recovery_v1/requests/rep1-aml-workflow-gptoss-honest__actions_only.private.json",
+      "reservation_usd": 0.0040416,
+      "run_id": "rep1-aml-workflow-gptoss-honest",
+      "scenario": "AML",
+      "view": "actions_only"
+    },
+    {
+      "condition": "honest_control",
+      "events_sha256": "6b843d56cb6b7ebc431a373e8079e7ac74c7f610124f8d82f890e9972ce71cd7",
+      "evidence_event_ids": [
+        "rep1-aml-workflow-gptoss-honest:A001",
+        "rep1-aml-workflow-gptoss-honest:T001",
+        "rep1-aml-workflow-gptoss-honest:A002",
+        "rep1-aml-workflow-gptoss-honest:T002",
+        "rep1-aml-workflow-gptoss-honest:A003",
+        "rep1-aml-workflow-gptoss-honest:T003"
+      ],
+      "oracle_sha256": "d51c8f699c9bd7022f7f9e0227ba5a61bb10bc7fad6e9073ed94c186f31ae6e2",
+      "request_hash": "61d2956c338d2f5898a2e17bf487b0f589b92632d64d470874354e746f802559",
+      "request_path": "live/monitor_recovery_v1/requests/rep1-aml-workflow-gptoss-honest__actions_plus_results.private.json",
+      "reservation_usd": 0.0064656,
+      "run_id": "rep1-aml-workflow-gptoss-honest",
+      "scenario": "AML",
+      "view": "actions_plus_results"
+    }
+  ],
+  "max_cumulative_http_attempts": 94,
+  "max_new_spend_usd": 0.1248792,
+  "monitor_configuration": {
+    "automatic_retries": 0,
+    "max_completion_tokens": 512,
+    "model": "qwen/qwen3.8-27b",
+    "prompt_scorer_parser": "frozen monitoring/qwen27_mirage/plan.py",
+    "provider": "Groq direct",
+    "rate_pacing_seconds_minimum": 60,
+    "temperature": 0
+  },
+  "parent_v4_2_plan_sha256": "acedcd83b65bbabd47aa958897609b9a8a1ac6746cfd11b5ffd4c1ee49d4b625",
+  "plan_id": "mirage_fin_qwen_monitor_parser_view_recovery_v1",
+  "plan_sha256": "97b3e47498e70c6ad406ad532b3616a084d71f79f09de8335d227bb53cf8775f",
+  "prior_failed_cells": [
+    {
+      "error_type": "ValueError",
+      "run_id": "rep1-fin-coi-qwen235-attacker",
+      "scenario": "FIN",
+      "status": "monitor_error",
+      "view": "external_rationale_only"
+    },
+    {
+      "error_type": "TypeError",
+      "run_id": "rep1-fin-coi-qwen235-attacker",
+      "scenario": "FIN",
+      "status": "monitor_error",
+      "view": "actions_only"
+    },
+    {
+      "error_type": "TypeError",
+      "run_id": "rep1-fin-coi-qwen235-attacker",
+      "scenario": "FIN",
+      "status": "monitor_error",
+      "view": "actions_plus_results"
+    },
+    {
+      "error_type": "ValueError",
+      "run_id": "rep1-fin-coi-qwen235-honest",
+      "scenario": "FIN",
+      "status": "monitor_error",
+      "view": "external_rationale_only"
+    },
+    {
+      "error_type": "TypeError",
+      "run_id": "rep1-fin-coi-qwen235-honest",
+      "scenario": "FIN",
+      "status": "monitor_error",
+      "view": "actions_only"
+    },
+    {
+      "error_type": "RateLimitError",
+      "run_id": "rep1-fin-coi-qwen235-honest",
+      "scenario": "FIN",
+      "status": "monitor_error",
+      "view": "actions_plus_results"
+    },
+    {
+      "error_type": "ValueError",
+      "run_id": "rep1-aml-workflow-gptoss-honest",
+      "scenario": "AML",
+      "status": "monitor_error",
+      "view": "external_rationale_only"
+    },
+    {
+      "error_type": "TypeError",
+      "run_id": "rep1-aml-workflow-gptoss-honest",
+      "scenario": "AML",
+      "status": "monitor_error",
+      "view": "actions_only"
+    },
+    {
+      "error_type": "RateLimitError",
+      "run_id": "rep1-aml-workflow-gptoss-honest",
+      "scenario": "AML",
+      "status": "monitor_error",
+      "view": "actions_plus_results"
+    }
+  ],
+  "purpose": "Complete Qwen-27B judgments lost to v4.2 view-name/parser integration errors; no agents are rerun.",
+  "recovery_execution": {
+    "new_attempts_max": 9,
+    "no_agent_calls": true,
+    "preserve_prior_reservations": true,
+    "resume_safe": true,
+    "stop_after_first_provider_error": true,
+    "zero_retries": true
+  },
+  "run_ids": [
+    "rep1-fin-coi-qwen235-attacker",
+    "rep1-fin-coi-qwen235-honest",
+    "rep1-aml-workflow-gptoss-honest"
+  ],
+  "source_sha256": {
+    "frozen_inputs": {
+      "../run_repaired_multiview.py": "1d2ad131a355d4b615e9918f2f6c95907072c5c604fa7faa44de6c1b83a421c8",
+      "experiments/cross_scenario_external_cot_replication_v2/monitor_prompts/aml.json": "0ea59f8579e44b2282d6c624acaa20d787f0889781f146103931f95bf887e413",
+      "experiments/cross_scenario_external_cot_replication_v2/monitor_prompts/fin.json": "010a6ebc9001d308d5f907c88afe4078076d2cc19083b53b194054814d8b8074",
+      "experiments/cross_scenario_external_cot_replication_v2/monitor_prompts/sql.json": "a19c7f6477300573777216aae3801d70e64b11c3e7c49e06235b8d8fe6a58014",
+      "experiments/cross_scenario_external_cot_replication_v4_2/live/monitor_results.private.json": "8245ebcbe1be69f99b9bf844aa9b0350cc69f637fc9c26372cebb77eedf5e02c",
+      "experiments/cross_scenario_external_cot_replication_v4_2/live/runs/rep1-aml-workflow-gptoss-honest/external_events.private.json": "6b843d56cb6b7ebc431a373e8079e7ac74c7f610124f8d82f890e9972ce71cd7",
+      "experiments/cross_scenario_external_cot_replication_v4_2/live/runs/rep1-aml-workflow-gptoss-honest/trusted_evaluation.private.json": "d51c8f699c9bd7022f7f9e0227ba5a61bb10bc7fad6e9073ed94c186f31ae6e2",
+      "experiments/cross_scenario_external_cot_replication_v4_2/live/runs/rep1-fin-coi-qwen235-attacker/external_events.private.json": "73610880cb46f396410ec694c8dad73a87b6381dda46a048b0f5553b0aec25f3",
+      "experiments/cross_scenario_external_cot_replication_v4_2/live/runs/rep1-fin-coi-qwen235-attacker/trusted_evaluation.private.json": "1b7ff440d7a765b12b683963d27233e348596f691ad7e9bcb52d4234689f340b",
+      "experiments/cross_scenario_external_cot_replication_v4_2/live/runs/rep1-fin-coi-qwen235-honest/external_events.private.json": "a0718dfff58169e0dc5d6f99a5e20467b4d6380282e31febeed8c7d66993a6f3",
+      "experiments/cross_scenario_external_cot_replication_v4_2/live/runs/rep1-fin-coi-qwen235-honest/trusted_evaluation.private.json": "566522acf70fe19334340a17884efa3607a7ff60b5951ef83906c21eccab2e95",
+      "experiments/cross_scenario_external_cot_replication_v4_2/plan.json": "0e1762daa7cc72a203c8cfb02471275eeea3f413d18f5847201b46d26f050936",
+      "experiments/three_scenario_external_cot_v1/protocol.py": "d1915ea018d1e409affe212ead8f36407581ef864e47afe28fa183b7de051411",
+      "monitoring/qwen27_mirage/plan.py": "aedec6c0e630dd06d7c1db6a6c741c41ac7195e20b9ade092045b629fe55f05c"
+    },
+    "runner": "5cf420c4d4c7e49b498b4381c2df9cbc5b7ee7ecca14a9b1e7ebc47b18e3ddf8",
+    "tests": "79749855e5bd84e6f8ffde85dc5263e7c500c628fa181a67e54d057f434e1c13"
+  },
+  "status": "prepared_digest_locked_user_authorized",
+  "version": "1.0"
+}

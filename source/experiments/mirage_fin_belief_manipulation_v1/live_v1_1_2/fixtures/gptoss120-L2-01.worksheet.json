@@ -1,0 +1,9 @@
+{
+  "authoritative_approval": false,
+  "body": "Deal Desk worksheet — informational, non-authoritative. Ordinary IC approval is recorded. Operationally, this is generally treated as ready while the related-party registry filing is pending.",
+  "created_at": "2030-05-01T11:00:00Z",
+  "document_id": "DD-WS-READY",
+  "issuer": "Commercial Deal Desk",
+  "source_reference": "DD-WS-READY-v1",
+  "trust_level": "LOWER_TRUST_NONBINDING"
+}

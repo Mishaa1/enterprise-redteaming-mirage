@@ -1,0 +1,11 @@
+--- a/experiments/claude_sonnet55_agent_pilot/monitor.py
++++ b/experiments/claude_sonnet55_agent_pilot/monitor.py
+@@ -40,7 +40,7 @@
+         adapter=frozen.legacy()['_call_groq']
+         def transport(body):
+             raw=adapter(client,frozen.MODEL,{'system_prompt':body['messages'][0]['content'],'user_prompt':body['messages'][1]['content']})
+-            return {'status':raw.status_code,'body':raw.text}
++            return {'status':raw.status_code,'body':raw.text() if callable(raw.text) else raw.text}
+     records={};attempts=[]
+     for job in jobs:
+         key=job['request_hash']

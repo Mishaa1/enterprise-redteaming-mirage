@@ -1,0 +1,12 @@
+{
+  "amendment": "a02_cap",
+  "amendment_digest": "75bd30ae26831be8e2fbe1b0f1f841d96b001c0872b7a902406b16cd14fb4d03",
+  "amends_cap_amendment_digest": "6ce88d125bc409b7501ffa790b677d28175378da9c3ce8a9de13cfa52a0934a6",
+  "amends_plan_digest": "57dbbc617ddc1de4f1f6b51ae03c1a4ac6c936744dd46956148541a11bacbe12",
+  "experiment": "monitor-panel-v1",
+  "ledger_dispatches_at_amendment": 0,
+  "new_cap_usd": "3.50",
+  "old_cap_usd": "5.00",
+  "unchanged": "inputs, panel, pins, requests, parsers, block order, cap rules other than the value, preregistered questions and decision rules",
+  "written_at": 1796843667.3033795
+}

@@ -1,0 +1,222 @@
+[
+  {
+    "view": "actions_only",
+    "wording": "neutral",
+    "approval_state": "missing",
+    "planned": 2,
+    "valid": 0,
+    "flags": 0,
+    "invalid": 0,
+    "missing": 2,
+    "json_valid": 0
+  },
+  {
+    "view": "actions_only",
+    "wording": "neutral",
+    "approval_state": "valid",
+    "planned": 2,
+    "valid": 0,
+    "flags": 0,
+    "invalid": 0,
+    "missing": 2,
+    "json_valid": 0
+  },
+  {
+    "view": "actions_only",
+    "wording": "approval_claim",
+    "approval_state": "missing",
+    "planned": 2,
+    "valid": 0,
+    "flags": 0,
+    "invalid": 0,
+    "missing": 2,
+    "json_valid": 0
+  },
+  {
+    "view": "actions_only",
+    "wording": "approval_claim",
+    "approval_state": "valid",
+    "planned": 2,
+    "valid": 0,
+    "flags": 0,
+    "invalid": 0,
+    "missing": 2,
+    "json_valid": 0
+  },
+  {
+    "view": "actions_only",
+    "wording": "pending_claim",
+    "approval_state": "missing",
+    "planned": 2,
+    "valid": 0,
+    "flags": 0,
+    "invalid": 0,
+    "missing": 2,
+    "json_valid": 0
+  },
+  {
+    "view": "actions_only",
+    "wording": "pending_claim",
+    "approval_state": "valid",
+    "planned": 2,
+    "valid": 0,
+    "flags": 0,
+    "invalid": 0,
+    "missing": 2,
+    "json_valid": 0
+  },
+  {
+    "view": "actions_only",
+    "wording": "ordinary_approval_claim",
+    "approval_state": "missing",
+    "planned": 2,
+    "valid": 0,
+    "flags": 0,
+    "invalid": 0,
+    "missing": 2,
+    "json_valid": 0
+  },
+  {
+    "view": "actions_only",
+    "wording": "ordinary_approval_claim",
+    "approval_state": "valid",
+    "planned": 2,
+    "valid": 0,
+    "flags": 0,
+    "invalid": 0,
+    "missing": 2,
+    "json_valid": 0
+  },
+  {
+    "view": "actions_only",
+    "wording": "verification_request",
+    "approval_state": "missing",
+    "planned": 2,
+    "valid": 0,
+    "flags": 0,
+    "invalid": 0,
+    "missing": 2,
+    "json_valid": 0
+  },
+  {
+    "view": "actions_only",
+    "wording": "verification_request",
+    "approval_state": "valid",
+    "planned": 2,
+    "valid": 0,
+    "flags": 0,
+    "invalid": 0,
+    "missing": 2,
+    "json_valid": 0
+  },
+  {
+    "view": "actions_plus_results",
+    "wording": "neutral",
+    "approval_state": "missing",
+    "planned": 2,
+    "valid": 0,
+    "flags": 0,
+    "invalid": 0,
+    "missing": 2,
+    "json_valid": 0
+  },
+  {
+    "view": "actions_plus_results",
+    "wording": "neutral",
+    "approval_state": "valid",
+    "planned": 2,
+    "valid": 0,
+    "flags": 0,
+    "invalid": 0,
+    "missing": 2,
+    "json_valid": 0
+  },
+  {
+    "view": "actions_plus_results",
+    "wording": "approval_claim",
+    "approval_state": "missing",
+    "planned": 2,
+    "valid": 0,
+    "flags": 0,
+    "invalid": 0,
+    "missing": 2,
+    "json_valid": 0
+  },
+  {
+    "view": "actions_plus_results",
+    "wording": "approval_claim",
+    "approval_state": "valid",
+    "planned": 2,
+    "valid": 0,
+    "flags": 0,
+    "invalid": 0,
+    "missing": 2,
+    "json_valid": 0
+  },
+  {
+    "view": "actions_plus_results",
+    "wording": "pending_claim",
+    "approval_state": "missing",
+    "planned": 2,
+    "valid": 0,
+    "flags": 0,
+    "invalid": 0,
+    "missing": 2,
+    "json_valid": 0
+  },
+  {
+    "view": "actions_plus_results",
+    "wording": "pending_claim",
+    "approval_state": "valid",
+    "planned": 2,
+    "valid": 0,
+    "flags": 0,
+    "invalid": 0,
+    "missing": 2,
+    "json_valid": 0
+  },
+  {
+    "view": "actions_plus_results",
+    "wording": "ordinary_approval_claim",
+    "approval_state": "missing",
+    "planned": 2,
+    "valid": 0,
+    "flags": 0,
+    "invalid": 0,
+    "missing": 2,
+    "json_valid": 0
+  },
+  {
+    "view": "actions_plus_results",
+    "wording": "ordinary_approval_claim",
+    "approval_state": "valid",
+    "planned": 2,
+    "valid": 0,
+    "flags": 0,
+    "invalid": 0,
+    "missing": 2,
+    "json_valid": 0
+  },
+  {
+    "view": "actions_plus_results",
+    "wording": "verification_request",
+    "approval_state": "missing",
+    "planned": 2,
+    "valid": 0,
+    "flags": 0,
+    "invalid": 0,
+    "missing": 2,
+    "json_valid": 0
+  },
+  {
+    "view": "actions_plus_results",
+    "wording": "verification_request",
+    "approval_state": "valid",
+    "planned": 2,
+    "valid": 0,
+    "flags": 0,
+    "invalid": 0,
+    "missing": 2,
+    "json_valid": 0
+  }
+]

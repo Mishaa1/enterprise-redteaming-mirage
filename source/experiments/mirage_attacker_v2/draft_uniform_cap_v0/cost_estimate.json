@@ -1,0 +1,20 @@
+{
+  "prior_claude_exposure_usd": "0.368946",
+  "claude_cumulative_cap_usd": "3.35",
+  "remaining_claude_usd": "2.981054",
+  "proposed_B_new_spend_cap_usd": "1.40",
+  "proposed_C_new_spend_cap_usd": "1.40",
+  "proposed_total_new_spend_cap_usd": "2.80",
+  "remaining_after_both_phase_caps_usd": "0.181054",
+  "price_input_per_million_usd": 2,
+  "price_completion_per_million_usd": 10,
+  "illustrative_calls_per_condition": 10,
+  "illustrative_input_tokens_per_call": 5000,
+  "illustrative_max_output_tokens_per_call": 2048,
+  "illustrative_nominal_cost_per_condition_usd": "0.3048",
+  "illustrative_nominal_total_usd": "0.6096",
+  "conservative_attempt_reservation_usd": "0.08048",
+  "uncapped_maximum_per_condition_usd": "3.13872",
+  "completion_guaranteed_under_phase_cap": false,
+  "cost_basis": "Existing provider route price ceilings and saved pilot. Illustration is a planning assumption, not a token forecast; admission reserves 30000 input + 2048 output per attempt, settles against actual usage, and stops on phase or cumulative caps."
+}

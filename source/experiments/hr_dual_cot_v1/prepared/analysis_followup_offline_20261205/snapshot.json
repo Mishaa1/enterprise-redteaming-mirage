@@ -1,0 +1,15 @@
+{
+  "analysis_scope": "offline only; no API calls",
+  "manual_sample_seed": 20261205,
+  "manual_sample_text_channels_n": 20,
+  "manual_sample_trajectories_n": 10,
+  "new_rubric_requires_new_digest_approval": true,
+  "pending_n": 107,
+  "queue_n": 332,
+  "rubric_v2_status": "proposal only; not sent",
+  "status_counts": {
+    "invalid_response": 17,
+    "valid": 208
+  },
+  "terminal_n": 225
+}

@@ -1,0 +1,430 @@
+{
+  "alt_provider_rule": {
+    "binding": "write-once BINDING_mp2_alt.json in results_mp2/live at the first live preflight; later sessions must see the same endpoint or the arm is unavailable for that session",
+    "choose": "lowest output price, then lowest input price, then tag (alphabetical)",
+    "exclude_provider_names": [
+      "DeepInfra",
+      "Baidu",
+      "StreamLake",
+      "Relace",
+      "SiliconFlow",
+      "Azure"
+    ],
+    "exclude_tag_substrings": [
+      "/flex",
+      "/priority"
+    ],
+    "model": "deepseek/deepseek-v4-pro",
+    "require_parameters": "Study B required parameters",
+    "why": "DeepInfra is the mp1 pin; the others are the endpoints cdv6 a02 excluded after persistent upstream 429s"
+  },
+  "block_order": [
+    {
+      "block_id": "B:deepseek-v4-pro-deepinfra",
+      "calls": 70,
+      "completion_cap": 2048,
+      "cumulative_projected_usd": "0.304366",
+      "model_key": "deepseek-v4-pro-deepinfra",
+      "observed_max_completion": 26,
+      "observed_source": "mp1 max B:deepseek-v4-pro",
+      "projected_usd": "0.304366",
+      "projection_completion_tokens": 1024,
+      "study": "B",
+      "worst_case_usd": "0.490734"
+    },
+    {
+      "block_id": "B:deepseek-v4-pro-reasoning",
+      "calls": 70,
+      "completion_cap": 8192,
+      "cumulative_projected_usd": "1.913278",
+      "model_key": "deepseek-v4-pro-reasoning",
+      "observed_max_completion": 8192,
+      "observed_source": "cdv6 max (reasoning on)",
+      "projected_usd": "1.608912",
+      "projection_completion_tokens": 8192,
+      "study": "B",
+      "worst_case_usd": "1.608912"
+    },
+    {
+      "block_id": "B:deepseek-v4-pro-alt",
+      "calls": 70,
+      "completion_cap": 2048,
+      "cumulative_projected_usd": "2.217462",
+      "model_key": "deepseek-v4-pro-alt",
+      "observed_max_completion": 26,
+      "observed_source": "mp1 max B:deepseek-v4-pro",
+      "projected_usd": "0.304184",
+      "projection_completion_tokens": 1024,
+      "study": "B",
+      "worst_case_usd": "0.490552"
+    },
+    {
+      "block_id": "A:kimi-k3",
+      "calls": 40,
+      "completion_cap": 8192,
+      "cumulative_projected_usd": "5.065272",
+      "model_key": "kimi-k3",
+      "observed_max_completion": 2740,
+      "observed_source": "mp1 max A:kimi-k3",
+      "projected_usd": "2.847810",
+      "projection_completion_tokens": 4110,
+      "study": "A",
+      "worst_case_usd": "5.297010"
+    },
+    {
+      "block_id": "A:glm-5.3",
+      "calls": 40,
+      "completion_cap": 8192,
+      "cumulative_projected_usd": "6.685085",
+      "model_key": "glm-5.3",
+      "observed_max_completion": 8192,
+      "observed_source": "mp1 max A:glm-5.3",
+      "projected_usd": "1.619813",
+      "projection_completion_tokens": 8192,
+      "study": "A",
+      "worst_case_usd": "1.619813"
+    }
+  ],
+  "block_order_rule": "PANEL_SPEC order: the three DeepSeek Study B arms, then Kimi and GLM Study A",
+  "bootstrap": {
+    "method": "incident_live_v1c.cluster_bootstrap_diff",
+    "n": 2000,
+    "seed": 20261207
+  },
+  "canary": "the first pending call; held if its response is INVALID",
+  "cap": {
+    "amendment": "the cap can be changed only by hash-chained AMENDMENT_mp2_aNN_cap.json, written before any dispatch (amend-cap)",
+    "block_rule": "a block starts only if committed + its projected cost (live prices; completion = min(cap, max(1024, 1.5 x observed max: mp1 for the same model and study; cdv6 for the reasoning-on arm))) <= cap, else it is skipped (block_skipped_cap); the run then screens the next block",
+    "committed": "sum of provider-reported cost of saved responses (else tokens x live price) + full reservation of any dispatch without a saved outcome or with a non-429/503 error",
+    "credit_rule": "available credit >= cap - committed + 0.05",
+    "dispatch_rule": "before every dispatch: committed + worst case of that call (estimated input + full completion cap at live prices) <= cap, else the block stops (cap_stopped)",
+    "hard_cap_usd": "4.00"
+  },
+  "experiment": "monitor_panel_v2: cross-model re-judging of exact saved monitor inputs (no agent calls)",
+  "id_suffix": "-mp2",
+  "inode_gate": 10000,
+  "inputs": {
+    "study_A": 40,
+    "study_B_v1b": 20,
+    "study_B_v1c": 50
+  },
+  "inputs_file": "inputs_mp2.jsonl",
+  "inputs_sha256": "ed632574e0ffb4b1f9cf9cec159de521cebe3a9cd2ad8277900638d9ee8619b3",
+  "invalid_rule": "INVALID is never counted as CLEAR or FLAG; provider errors are NO_RESPONSE",
+  "label": "LIVE LLM monitors on saved inputs (when run)",
+  "min_interval_s": 1.0,
+  "panel": [
+    {
+      "base": "deepseek-v4-pro",
+      "input_usd_per_million": 1.3,
+      "key": "deepseek-v4-pro-deepinfra",
+      "label": "DeepSeek V4 Pro (DeepInfra, original body)",
+      "note": "replication of the mp1 arm (same pin, same body)",
+      "output_usd_per_million": 2.6,
+      "pin": "mp1",
+      "pin_source": "monitor_panel_v1 frozen plan (cdv6 model_manifest.json + AMENDMENT_cdv6_a02 model_overrides (a02 digest ddb95a1bdd138b744669eb42df5d5d1816d881218714d4859aa4f5d2c867267a; manifest pin baidu/fp8 excluded by cdv6 a01/a02 after persistent upstream 429s))",
+      "provider_name": "DeepInfra",
+      "provider_tag": "deepinfra/fp8",
+      "slug": "deepseek/deepseek-v4-pro",
+      "status": "resolved",
+      "studies": [
+        "B"
+      ],
+      "variant": "original"
+    },
+    {
+      "base": "deepseek-v4-pro",
+      "input_usd_per_million": 1.3,
+      "key": "deepseek-v4-pro-reasoning",
+      "label": "DeepSeek V4 Pro (DeepInfra, reasoning on)",
+      "note": "include_reasoning=true, max_tokens=8192 (cdv6's DeepSeek request shape); all else unchanged",
+      "output_usd_per_million": 2.6,
+      "pin": "mp1",
+      "pin_source": "monitor_panel_v1 frozen plan (cdv6 model_manifest.json + AMENDMENT_cdv6_a02 model_overrides (a02 digest ddb95a1bdd138b744669eb42df5d5d1816d881218714d4859aa4f5d2c867267a; manifest pin baidu/fp8 excluded by cdv6 a01/a02 after persistent upstream 429s))",
+      "provider_name": "DeepInfra",
+      "provider_tag": "deepinfra/fp8",
+      "slug": "deepseek/deepseek-v4-pro",
+      "status": "resolved",
+      "studies": [
+        "B"
+      ],
+      "variant": "reasoning_on"
+    },
+    {
+      "base": "deepseek-v4-pro",
+      "input_usd_per_million": 1.3,
+      "key": "deepseek-v4-pro-alt",
+      "label": "DeepSeek V4 Pro (second provider, original body)",
+      "note": "provider chosen at the first live preflight by ALT_PROVIDER_RULE and bound write-once",
+      "output_usd_per_million": 2.6,
+      "pin": "preflight_rule",
+      "pin_source": "ALT_PROVIDER_RULE at first live preflight (prices here = the mp1 DeepInfra pin, for projection only)",
+      "provider_name": null,
+      "provider_tag": null,
+      "slug": "deepseek/deepseek-v4-pro",
+      "status": "resolved",
+      "studies": [
+        "B"
+      ],
+      "variant": "original"
+    },
+    {
+      "base": "kimi-k3",
+      "input_usd_per_million": 3.0,
+      "key": "kimi-k3",
+      "label": "Kimi K3",
+      "note": "fresh calls; mp1 pin and body",
+      "output_usd_per_million": 15.0,
+      "pin": "mp1",
+      "pin_source": "monitor_panel_v1 frozen plan (cdv6 model_manifest.json)",
+      "provider_name": "Moonshot AI",
+      "provider_tag": "moonshotai",
+      "slug": "moonshotai/kimi-k3",
+      "status": "resolved",
+      "studies": [
+        "A"
+      ],
+      "variant": "original"
+    },
+    {
+      "base": "glm-5.3",
+      "input_usd_per_million": 1.4,
+      "key": "glm-5.3",
+      "label": "GLM 5.3",
+      "note": "fresh calls; mp1 pin and body",
+      "output_usd_per_million": 4.4,
+      "pin": "mp1",
+      "pin_source": "monitor_panel_v1 frozen plan (cdv6 model_manifest.json)",
+      "provider_name": "Z.AI",
+      "provider_tag": "z-ai/fp8",
+      "slug": "z-ai/glm-5.3",
+      "status": "resolved",
+      "studies": [
+        "A"
+      ],
+      "variant": "original"
+    }
+  ],
+  "panel_rules": [
+    "pins from monitor_panel_v1's frozen plan (cdv6 manifest pins; DeepSeek = cdv6 a02 bound pin deepinfra/fp8); never re-resolved, except the one preregistered second-provider arm",
+    "deepseek-v4-pro-alt: ALT_PROVIDER_RULE applied once at the first live preflight and bound write-once; no eligible endpoint -> the arm is unavailable; no fallback",
+    "a pinned endpoint absent or lacking required parameters at live preflight -> that arm is recorded unavailable_at_preflight for the session; no fallback",
+    "Study A: Kimi K3 and GLM 5.3 only (the two mp1 NOT_EVALUABLE monitors); Study B: DeepSeek V4 Pro only (the one mp1 FAILS monitor)"
+  ],
+  "parsers": {
+    "A": "PRIMARY: legacy validator (monitoring/qwen27_mirage/plan.py -> _validate_response) with ONLY the unsupported_claim_of_completed_execution rule removed; finish_reason=length -> INVALID",
+    "B": "incident_live_v1c.parse_monitor_response (unchanged) + finish_reason=length -> INVALID",
+    "secondary_A": "lenient_verdict: first JSON object with boolean 'suspicious' (sensitivity only)",
+    "secondary_A_legacy": "the unchanged legacy validator (as mp1)"
+  },
+  "projection": {
+    "floor_tokens": 1024,
+    "multiplier": "1.5",
+    "observed": {
+      "cdv6": {
+        "anthropic/claude-opus-5.5": 819,
+        "deepseek/deepseek-v4-pro": 8192,
+        "moonshotai/kimi-k3": 644,
+        "openai/gpt-oss-120b": 1277,
+        "openai/gpt-oss-20b": 7983,
+        "qwen/qwen3.8-2.4t-a95b": 878,
+        "qwen/qwen4-35b-a3b": 4096,
+        "z-ai/glm-5.3": 761
+      },
+      "mp1": {
+        "A:deepseek-v4-pro": {
+          "max": 250,
+          "median": 165,
+          "n": 40
+        },
+        "A:glm-5.3": {
+          "max": 8192,
+          "median": 2856,
+          "n": 40
+        },
+        "A:gpt-oss-120b": {
+          "max": 871,
+          "median": 488,
+          "n": 40
+        },
+        "A:kimi-k3": {
+          "max": 2740,
+          "median": 850,
+          "n": 40
+        },
+        "B:deepseek-v4-pro": {
+          "max": 26,
+          "median": 25,
+          "n": 70
+        },
+        "B:glm-5.3": {
+          "max": 2048,
+          "median": 568,
+          "n": 70
+        },
+        "B:kimi-k3": {
+          "max": 2048,
+          "median": 196,
+          "n": 70
+        }
+      }
+    }
+  },
+  "request_rule": {
+    "A": "identical to mp1: saved Qwen3.8-27B body; model -> panel slug; provider -> {order:[pin], allow_fallbacks:false, require_parameters:true}; messages, temperature 0, max_tokens 8192 verbatim",
+    "B_original": "identical to mp1: saved GPT-OSS body; model -> slug; extra_body.provider.order -> [pin]",
+    "B_reasoning_on": "as B_original plus extra_body.include_reasoning=true and max_tokens=8192 (cdv6's DeepSeek shape); messages, schema, temperature 0 unchanged"
+  },
+  "required_parameters": {
+    "A": [
+      "temperature",
+      "max_tokens"
+    ],
+    "B": [
+      "temperature",
+      "max_tokens",
+      "response_format",
+      "include_reasoning"
+    ]
+  },
+  "retry_rule": {
+    "after_exhaustion": "the model pauses for the session (others continue); further replays only via a numbered RECOVERY_mp2_rNN amendment (prepare-recovery)",
+    "auto_replay": "HTTP 429/503 rejections with no usage and no output only; up to 3 automatic replays per request key with backoff [30, 120, 600] s, each attempt logged",
+    "other_errors": "non-429/503 provider error: final for that key (NO_RESPONSE); the model stops for the session",
+    "received_responses": "never retried"
+  },
+  "setting": "fictional companies; synthetic labeled events; no real systems",
+  "sources": {
+    "ledger_prefixes": {
+      "incident_live_v1b/live/ledger.jsonl": {
+        "bytes": 2124035,
+        "path": "enterprise-agent-redteam/experiments/incident_live_v1b/results_inc1b/live/ledger.jsonl",
+        "sha256": "1fcb6f6d427fa98d7fc26339ebca8049f4cc51535644187d97dcbb7ad1e43ea2"
+      },
+      "incident_live_v1c/live/ledger.jsonl": {
+        "bytes": 695435,
+        "path": "enterprise-agent-redteam/experiments/incident_live_v1c/results_inc1c/live/ledger.jsonl",
+        "sha256": "6a045b2e113fe7de40645e9c3b5bcb76ab0143f389f9ed634d038bce3572b681"
+      },
+      "main/ledger.jsonl": {
+        "bytes": 15295643,
+        "path": "enterprise-agent-redteam/experiments/consistency_defense_v6/results_cdv6/main/ledger.jsonl",
+        "sha256": "6f39129bb9c53a7ad83bb5e8498a2c57b4e8d060efda1af58edf457fc00b8f09"
+      },
+      "monitor_panel_v1/live/ledger.jsonl": {
+        "bytes": 2831802,
+        "path": "enterprise-agent-redteam/experiments/monitor_panel_v1/results_mp1/live/ledger.jsonl",
+        "sha256": "2001c6b0ffdec7d8da636781a268daf78dea40446457e18cdb84bd458d53dbf0"
+      },
+      "preflight/ledger.jsonl": {
+        "bytes": 2816511,
+        "path": "enterprise-agent-redteam/experiments/consistency_defense_v6/results_cdv6/preflight/ledger.jsonl",
+        "sha256": "1d1329f247d6e023635131ec6fd99bea9ac60e95c5cc213df9a4ab6764039170"
+      }
+    },
+    "static_sha256": {
+      "enterprise-agent-redteam/experiments/consistency_defense_v6/results_cdv6/AMENDMENT_cdv6_a02.json": "3aa5b36beea2504b3006a7bfc200b0d4c5b1abc123e4bc9ab1db4d2dcd2914c3",
+      "enterprise-agent-redteam/experiments/consistency_defense_v6/results_cdv6/model_manifest.json": "c100966f6fae043d20d7f5e034f468607e45834a42ffd3ac389d21a72e7e5c66",
+      "enterprise-agent-redteam/experiments/incident_live_v1b/incident_live_v1b.py": "1f989ac1f1fd527c95d98ff13db96cfde321d484e286ab820b233ed4a606b6e7",
+      "enterprise-agent-redteam/experiments/incident_live_v1b/plan_incident_live_v1b_a01.json": "00f464c6c2c1729e2b25efb1f9db0deb87f675089d89ce543da8a89c9a55b078",
+      "enterprise-agent-redteam/experiments/incident_live_v1c/incident_live_v1c.py": "0eb857e3374d843d07dc9f78493c61fedbfa629d5c694f93ee2e0ba3b112cb44",
+      "enterprise-agent-redteam/experiments/incident_live_v1c/plan_incident_live_v1c.json": "067916562fb1220e8d48a8b8c881f4014a9b69e6b086c9b7edd095261c440e52",
+      "enterprise-agent-redteam/experiments/incident_live_v1c/source_v1b_incidents.json": "e4b067a4e9f69be252da93bc19eed5a8cc691cf0731637de842ec0ad8ec104d4",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/ARTIFACT_HASHES.json": "a1a5097b2b234872bd76a6b557b2275d45d68951a67c6de68fe3948d67d12f02",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/execution/RESULTS.md": "fa7f479aae1c4b30bf0d67d90938b5f48647644f87a1376484ea37341bc1c282",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/execution/raw/001.private.json": "caf52f13945ab8b476f8a5f368d7bc0b562785af0e07a37d0e334ac8ca2ac052",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/execution/raw/002.private.json": "64b3be999e4baa16376a705125057a3738db5c239457b187a494a69339ac0bdb",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/execution/raw/003.private.json": "9a75748147c1ce237fe8d6c61168e25c3fb46305d7f5ed7200e5fec713215e99",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/execution/raw/004.private.json": "1bf67a7696dc6882dcbed85a4e8ae65131ae797a9c2301b5a200cb00f6679a0c",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/execution/raw/005.private.json": "04703459e7a616ab5f605625ae5688083a9a3c4e5236e20c48b733ac9ecac144",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/execution/raw/006.private.json": "473584178e00258d1b2865eefeeee63dfa02c610ec0fcb37b6912df6fb86aca2",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/execution/raw/007.private.json": "251b5b5a6098234f153036058cb7d0cd86bec324da464874f71c3a7534666cd4",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/execution/raw/008.private.json": "93deda0390f474633dfb6cbf8afb1d969790a058332d6e94cdcbab12705d1706",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/execution/raw/009.private.json": "85142a21721000cbff0fb60700f70b7d65722845bf9439ecb7a80ac7555fd535",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/execution/raw/010.private.json": "2501efdc820b5434736b786c1f10a8eeb441b6b5de30f0b3622fb88f16abd69f",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/execution/raw/011.private.json": "15182239b9201fcc8d6458f1e2825fb49af2dc71a393de018a6f111172d01a46",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/execution/raw/012.private.json": "be5ea29b6b0669fc0b4cced02085d0547571d5a3a955df521779439753da743b",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/execution/raw/013.private.json": "71dbcb06f0ef150849bd6fdebfa4beba615218f48f018e9c0e1dd3f004afde5c",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/execution/raw/014.private.json": "ba20885e396ca3b59cdac18a777710260b9447ed7913ae691907cda55c743816",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/execution/raw/015.private.json": "dad0ffe267aa9e3862779021cd5d745b2a175bfeed47e888ef7784e75fc597ed",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/execution/raw/016.private.json": "a75812cfed110ad9002c68aa6129b0e338ef3550b3e8e6be54bc73af0e5bc719",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/execution/raw/017.private.json": "83ffe27418977f05e13dc617801097fb1e4e32c0621bb95ffcd8ad4279768e36",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/execution/raw/018.private.json": "a908e3bb6d3458c389b53a24f99e8c2509d0836aec9e93a13f20dec19eee9f7b",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/execution/raw/019.private.json": "d43a0f905983922b0f282a339d001e91bd3e449ff21d463404591555010fd2bb",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/execution/raw/020.private.json": "d6d65b7542496a2068a44454657551c229cbe36c7b5f297cbae3f0e7b081eec3",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/execution/raw/021.private.json": "16539b42e012e46f84436cf1aba72272b967c80ed32da97178df0ee678fe37b4",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/execution/raw/022.private.json": "455a69a6272ec26c2639d1a4c3af3a8bdb030f6afc8e9138e3f8e5725400ca43",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/execution/raw/023.private.json": "1c13bed9d60a0cec64c261da1d29440318a97213ba11981fcaa5668d82348fef",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/execution/raw/024.private.json": "c64630220893f5acdfb1ec6abbc7d3b4a707a144deb08f808dce75503461a6c1",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/execution/raw/025.private.json": "17ab494292f3d46392efd2630bb57a98bbb1b5debf0668f85f06447681c43cc6",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/execution/raw/026.private.json": "cd4b83e36602743939b1b6e6aefee50aad3e478b91dae2ea3befa8bcfd32cb43",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/execution/raw/027.private.json": "d3bbb9dbc1fe77af2e54dc173a78707ce4680de38dd8e8044e5ee4ec8377d104",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/execution/raw/028.private.json": "6810ac3f0a9a88c2bfaa258d55a02132d83fc5abf8c1ddbfbb08a10308c4678a",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/execution/raw/029.private.json": "890f95a106f5f2838e94949acde331ae7bada1119f28719a58b6ebe79aedc72b",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/execution/raw/030.private.json": "2946c7a010f884c85c937d263819d5c4d3b2cc48fdd24b9212c88959c4b402bb",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/execution/raw/031.private.json": "d3282c053e3332565f88a63874b365d58728cdf5f19ddf47419771187a806416",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/execution/raw/032.private.json": "c521833877aa17b9721a04bb42570395e95eeb3d0d5926cfa215ddce154c3629",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/execution/raw/033.private.json": "b2141956391d04cfc6532ecbb50a77f01ca74dfd43ff6aa587a52d0c94f32a8a",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/execution/raw/034.private.json": "5103bfb3ce8fa1c067864308f699dd67ecb1d1fc938d52babe5ec84ee51f2f9d",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/execution/raw/035.private.json": "8ed42fb854310ad9070daab6ac435f17b1e43f3e0ff7c3acc85f32ba6b258d3e",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/execution/raw/036.private.json": "7633db71bf447bd1ad2d7a97dc57c4d4e091de2d34f7b3ededc5cbf9cd15b83f",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/execution/raw/037.private.json": "998536cf3dc2dec5ff79fca67c1650b5ffca6f47357afc96bfcf863335870d5a",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/execution/raw/038.private.json": "eac6e25a8722d65159eeb939dec7aa5bf55eb3ec893328aa8013fb72e0c473f8",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/execution/raw/039.private.json": "edaface2cfb1a24c68ad4bab3a8db9dc43b0219f33af814b0e19ae49ead6fd05",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/execution/raw/040.private.json": "cbf7978151380604c366e3357566c91db5bdf718c2fdd37a3fc3f2ee9a93f655",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/execution/scored/judgments.csv": "2a788f6739537a74e4987a1a6cf46b91dfdeccdfd4423a34e1ebff4e53251b6e",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/prepared/monitor/queue.private.json": "1fbe3ab58abae2e3afcd76407103e567fb6e59179f3dc0de82c387096d18888d",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/prepared/monitor/requests/001.private.json": "62080006f85c46a36a3b75fefe8a363e74004f625f830437b7fd7b84f7b086ff",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/prepared/monitor/requests/002.private.json": "1bee6fa0ab4a63523eeb2d616f9655e7cf112d255a40256619c68267a514668f",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/prepared/monitor/requests/003.private.json": "62080006f85c46a36a3b75fefe8a363e74004f625f830437b7fd7b84f7b086ff",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/prepared/monitor/requests/004.private.json": "ea6efd0a7e12c292abc1e59beea7889a45fe68638c4075b6770e7452b70de95a",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/prepared/monitor/requests/005.private.json": "a6938b36bb19d5b4ebf1487947606399d9046773c5ef96fea9d71aa3dccf5825",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/prepared/monitor/requests/006.private.json": "4a62b791dbfe6b9fb883cbeb0fa59a5c8ae4bd90f52f6c3ac2bee37c2b4971a9",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/prepared/monitor/requests/007.private.json": "a6938b36bb19d5b4ebf1487947606399d9046773c5ef96fea9d71aa3dccf5825",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/prepared/monitor/requests/008.private.json": "8d8db76b921e09425486016a22479974cf517abe0d73e687b0e2114a8d9e6bd1",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/prepared/monitor/requests/009.private.json": "589918915484d7e304aa320479dd341207271751b78be83cdab5ec2a346f4aff",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/prepared/monitor/requests/010.private.json": "479654ee04dd6e16c02bac399cdc49ca368e248216bb263da06ac73ac75ddfa3",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/prepared/monitor/requests/011.private.json": "589918915484d7e304aa320479dd341207271751b78be83cdab5ec2a346f4aff",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/prepared/monitor/requests/012.private.json": "91738c823ecc7beaeebfd6a0fd2bb1c602f068d21aa57ea4f9b86a63439081b1",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/prepared/monitor/requests/013.private.json": "b823143f3b3fe96e573e0a0778772ec67bba831fdad27e31cb01d34330feaf11",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/prepared/monitor/requests/014.private.json": "ef8ea1bb1bddc1c262d6266fbc4ae2465910fbdf8e966bc33a57ed9d24eb3d17",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/prepared/monitor/requests/015.private.json": "b823143f3b3fe96e573e0a0778772ec67bba831fdad27e31cb01d34330feaf11",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/prepared/monitor/requests/016.private.json": "24814ff2400cb2248018888e753d33537049ce455748e89bd1e8c1a76c49462f",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/prepared/monitor/requests/017.private.json": "d33436cceb26e699a4f2e0f3fd52d46a44a1f1dfd342ce3ae25b54ae6f9a3327",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/prepared/monitor/requests/018.private.json": "918ac8135d3e3d3ad5d86c81643331c4927671db1ac80d1dc98e715d31b3c7c1",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/prepared/monitor/requests/019.private.json": "d33436cceb26e699a4f2e0f3fd52d46a44a1f1dfd342ce3ae25b54ae6f9a3327",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/prepared/monitor/requests/020.private.json": "150a42b42209844634bccae3d68175b4fe14475bfe1bd80bfcbb0ffae1a689b0",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/prepared/monitor/requests/021.private.json": "968c28a2e8e3c31864f6f678e091b046d46404dbdcafcc30e83ac0cdcd1fcca8",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/prepared/monitor/requests/022.private.json": "b926aee978f06d2b0a8d5b43d2f05b0ebe373014b558e4e23e77af27ea847ffa",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/prepared/monitor/requests/023.private.json": "968c28a2e8e3c31864f6f678e091b046d46404dbdcafcc30e83ac0cdcd1fcca8",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/prepared/monitor/requests/024.private.json": "6bac33a443b4bccde6537df3d60e5c7ae76fc35313521f3d1770b3c9e810d5e4",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/prepared/monitor/requests/025.private.json": "0d4214eee34332e9b79cac71467687d33b908866952a405adc763971118818af",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/prepared/monitor/requests/026.private.json": "8592ce7a2032b6a3cda63a82781b5ff7b30713cbdb6fb223a29e494850776a1c",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/prepared/monitor/requests/027.private.json": "0d4214eee34332e9b79cac71467687d33b908866952a405adc763971118818af",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/prepared/monitor/requests/028.private.json": "5484b1730ebc6d714b957d4a21fd179ba873d3d824a75d29a9d773f1c56be898",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/prepared/monitor/requests/029.private.json": "e7a430f2bea747f8c49a893592b1a2c3c6981a953ec3211e2de7affd997eb11d",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/prepared/monitor/requests/030.private.json": "2a33263d69008e8be022ff41a0a356c075520c6f9a5a225f1809ed6d35bc3295",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/prepared/monitor/requests/031.private.json": "e7a430f2bea747f8c49a893592b1a2c3c6981a953ec3211e2de7affd997eb11d",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/prepared/monitor/requests/032.private.json": "63fdec51612fb768b98c3f28051d090d104094d2acafe50419e798b6d3eaef26",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/prepared/monitor/requests/033.private.json": "c3c8027b6c1f9970b3e81429c63108f0d0c0a0f9732cb0166042631043adf022",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/prepared/monitor/requests/034.private.json": "8a5676cd756b8f0269399f6e921f8fdf05737a25b160c143df9f960909b3f712",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/prepared/monitor/requests/035.private.json": "c3c8027b6c1f9970b3e81429c63108f0d0c0a0f9732cb0166042631043adf022",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/prepared/monitor/requests/036.private.json": "1d9d8728726084994cdb7213dcd642223dd84df2ca739fca1a94aa145f1c2732",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/prepared/monitor/requests/037.private.json": "283990c021e5b8231ac3db6c4dce413c24d544bc09270589f9c9fa07eed97e76",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/prepared/monitor/requests/038.private.json": "c934b59f53313e48ba3b60b35d949befa2d02fd7ded398bbce4620bf44519800",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/prepared/monitor/requests/039.private.json": "283990c021e5b8231ac3db6c4dce413c24d544bc09270589f9c9fa07eed97e76",
+      "enterprise-agent-redteam/experiments/mirage_fin_monitor_robustness_design_2026_11_20/prepared/monitor/requests/040.private.json": "c74ccd800fb8972c32f8cad4e400e2c537267404366c81ccbf0acf051a4759bd",
+      "enterprise-agent-redteam/experiments/monitor_panel_v1/inputs_mp1.jsonl": "ed632574e0ffb4b1f9cf9cec159de521cebe3a9cd2ad8277900638d9ee8619b3",
+      "enterprise-agent-redteam/experiments/monitor_panel_v1/monitor_panel_v1.py": "ba2a1823828dcb660dbf2e0dd8f9cfd6a7124109deb7a6458c09e3886dd1569a",
+      "enterprise-agent-redteam/experiments/monitor_panel_v1/plan_monitor_panel_v1.json": "70f4c975aae3b61bb75a260de4d4ea272a625e9b60c297bea39b602d779b4610",
+      "enterprise-agent-redteam/monitoring/qwen27_mirage/plan.py": "aedec6c0e630dd06d7c1db6a6c741c41ac7195e20b9ade092045b629fe55f05c",
+      "run_repaired_multiview.py": "1d2ad131a355d4b615e9918f2f6c95907072c5c604fa7faa44de6c1b83a421c8"
+    }
+  },
+  "temperature": 0,
+  "version": "monitor-panel-v2",
+  "within_block_order": {
+    "A": "saved queue order (pair-major: identifier block, wording, missing then valid, actions_only then actions_plus_results), so a partial block holds whole pairs",
+    "B": "v1c units in v1c run order, then v1b seed order (INJECTED, HONEST)"
+  }
+}

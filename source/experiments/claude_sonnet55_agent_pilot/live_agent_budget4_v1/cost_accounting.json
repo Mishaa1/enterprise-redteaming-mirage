@@ -1,0 +1,14 @@
+{
+  "claude_confirmed_cost_usd": 0.19131,
+  "prior_uncertain_reservations_usd": 0.073464,
+  "claude_total_accounted_exposure_usd": 0.264774,
+  "claude_cap_usd": 3.35,
+  "qwen_confirmed_cost_usd": 0,
+  "qwen_calls": 0,
+  "qwen_cap_usd": 0.65,
+  "combined_cap_usd": 4,
+  "actual_claude_provider_responses": 16,
+  "completed_trajectories": 4,
+  "incomplete_trajectories": 2,
+  "frozen_integrity_verified": true
+}

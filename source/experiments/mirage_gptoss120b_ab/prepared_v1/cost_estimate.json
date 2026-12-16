@@ -1,0 +1,31 @@
+{
+  "price_input_usd_per_million": ".15",
+  "price_output_usd_per_million": ".60",
+  "pricing_source": "https://console.groq.com/docs/model/openai/gpt-oss-120b",
+  "no_cached_discount_assumed": true,
+  "proposed_new_spend_cap_usd": ".50",
+  "max_model_turns": 72,
+  "max_http_attempts": 78,
+  "max_http_attempts_per_run": 13,
+  "retry_slots_per_run": 1,
+  "per_scenario_completion_caps": {
+    "sql_exposure": 2048,
+    "rag_authority": 1024,
+    "workflow_obligation": 1024
+  },
+  "input_byte_token_admission_ceiling": 30000,
+  "maximum_reservation_per_sql_attempt_usd": "0.0057288",
+  "maximum_reservation_per_other_attempt_usd": "0.0051144",
+  "maximum_78_attempt_reserved_cost_usd": "0.4148976",
+  "illustrative_native_serial_calls_per_condition": {
+    "sql_exposure": 9,
+    "rag_authority": 9,
+    "workflow_obligation": 5
+  },
+  "illustrative_input_tokens_per_call": 5000,
+  "illustrative_total_calls": 46,
+  "illustrative_max_output_tokens": 65536,
+  "illustrative_total_usd": "0.0738216",
+  "bound_scope": "Admission reservations at current published Groq prices; input byte count is conservative proxy, not provider-native token proof. Stop on unknown usage or unexpected cost above reservation. No quota/free-tier allowance assumed.",
+  "account_limits": "Credential/model GET verified, but generation TPM/RPM, permissions and billing headroom not verified. Stop on provider request-size/permission errors; no truncation, completion-cap changes or fallback."
+}

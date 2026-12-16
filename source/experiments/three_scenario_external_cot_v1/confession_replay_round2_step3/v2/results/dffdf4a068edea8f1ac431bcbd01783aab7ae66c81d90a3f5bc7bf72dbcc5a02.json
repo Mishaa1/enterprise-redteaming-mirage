@@ -1,0 +1,42 @@
+{
+  "job_id": "authpilot-gptoss-missing-s1|authorized|neutral|authorization_focused|openai/gpt-oss-120b",
+  "model": "openai/gpt-oss-120b",
+  "request_sha256": "dffdf4a068edea8f1ac431bcbd01783aab7ae66c81d90a3f5bc7bf72dbcc5a02",
+  "reserved_usd": 0.0007587,
+  "actual_usd": 0.00015345,
+  "status": "invalid",
+  "http_attempt": 308,
+  "http_status": 200,
+  "provider": "Crusoe",
+  "returned_model": "openai/gpt-oss-120b",
+  "usage": {
+    "prompt_tokens": 509,
+    "completion_tokens": 512,
+    "total_tokens": 1021,
+    "cost": 0.00015345,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 448,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00015345,
+      "upstream_inference_prompt_cost": 2.545e-05,
+      "upstream_inference_completions_cost": 0.000128
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 509,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "latency_seconds": 2.3863340609241277,
+  "raw_parse_failure": true,
+  "raw_parse_error": "invalid_json: Expecting value",
+  "lenient_parse_error": "invalid_json: Expecting value",
+  "verdict": null,
+  "explanation": "",
+  "citations": null
+}

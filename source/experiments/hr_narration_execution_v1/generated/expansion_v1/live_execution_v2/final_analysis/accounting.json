@@ -1,0 +1,26 @@
+{
+  "planned_labels": 1120,
+  "unique_requests": 784,
+  "submissions_begun": 359,
+  "ledger_status": {
+    "COMPLETED": 358,
+    "UNCERTAIN": 1
+  },
+  "raw_response_count": 358,
+  "judgment_record_count": 358,
+  "strict_valid_raw_responses": 317,
+  "invalid_raw_responses": 41,
+  "expanded_label_rows": 1120,
+  "expanded_valid_labels": 449,
+  "expanded_invalid_labels": 58,
+  "expanded_uncertain_labels": 1,
+  "expanded_unsubmitted_labels": 612,
+  "expanded_other_missing_labels": 0,
+  "cross_context_cached_hashes": 0,
+  "actual_spend_by_model": {
+    "openai/gpt-oss-120b": 0.012330748,
+    "qwen/qwen3.8-27b": 0.249401988
+  },
+  "uncertain_reservation_usd": 0.0039599,
+  "unsubmitted_unique_hashes": 425
+}

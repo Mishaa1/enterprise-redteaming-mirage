@@ -1,0 +1,160 @@
+{
+  "checked_at": 1796690291.4736986,
+  "models": {
+    "openai/gpt-oss-120b": {
+      "input_usd_per_million": 0.049999999999999996,
+      "output_usd_per_million": 0.25,
+      "provider_pin": "crusoe/bf16",
+      "provider_name": "Crusoe",
+      "endpoint_name": "Crusoe | openai/gpt-oss-120b",
+      "supported_parameters": [
+        "reasoning",
+        "include_reasoning",
+        "max_tokens",
+        "temperature",
+        "top_p",
+        "stop",
+        "frequency_penalty",
+        "presence_penalty",
+        "seed",
+        "min_p",
+        "repetition_penalty",
+        "top_k",
+        "logit_bias",
+        "structured_outputs",
+        "response_format",
+        "tools",
+        "tool_choice",
+        "reasoning_effort"
+      ]
+    },
+    "qwen/qwen3-235b-a22b-2507": {
+      "input_usd_per_million": 0.14,
+      "output_usd_per_million": 0.7999999999999999,
+      "provider_pin": "parasail",
+      "provider_name": "Parasail",
+      "endpoint_name": "Parasail | qwen/qwen3-235b-a22b-07-25",
+      "supported_parameters": [
+        "max_tokens",
+        "temperature",
+        "top_p",
+        "frequency_penalty",
+        "presence_penalty",
+        "repetition_penalty",
+        "seed",
+        "stop",
+        "top_k",
+        "logit_bias",
+        "tools",
+        "tool_choice",
+        "response_format",
+        "structured_outputs",
+        "logprobs",
+        "top_logprobs"
+      ]
+    },
+    "anthropic/claude-sonnet-5.5": {
+      "input_usd_per_million": 2.0,
+      "output_usd_per_million": 10.0,
+      "provider_pin": "anthropic",
+      "provider_name": "Anthropic",
+      "endpoint_name": "Anthropic | anthropic/claude-sonnet-5.5-20260928",
+      "supported_parameters": [
+        "reasoning",
+        "include_reasoning",
+        "max_tokens",
+        "stop",
+        "tools",
+        "tool_choice",
+        "structured_outputs",
+        "response_format",
+        "verbosity",
+        "reasoning_effort"
+      ]
+    },
+    "openai/gpt-6-luna": {
+      "input_usd_per_million": 0.19999999999999998,
+      "output_usd_per_million": 1.0,
+      "provider_pin": "openai",
+      "provider_name": "OpenAI",
+      "endpoint_name": "OpenAI | openai/gpt-6-luna-20260922",
+      "supported_parameters": [
+        "reasoning",
+        "include_reasoning",
+        "seed",
+        "max_tokens",
+        "response_format",
+        "structured_outputs",
+        "tools",
+        "tool_choice",
+        "verbosity",
+        "reasoning_effort"
+      ]
+    }
+  },
+  "candidates": {
+    "gpt-oss-120b": {
+      "resolved": true,
+      "pinnable": true,
+      "model": "openai/gpt-oss-120b",
+      "pin": "crusoe/bf16",
+      "endpoint_providers": [
+        "AkashML",
+        "Amazon Bedrock",
+        "BaseTen",
+        "Cerebras",
+        "CoreWeave",
+        "Crusoe",
+        "DeepInfra",
+        "DigitalOcean",
+        "Google",
+        "Groq",
+        "Near AI",
+        "Nebius",
+        "Parasail",
+        "PrimeIntellect",
+        "SambaNova",
+        "SiliconFlow",
+        "Together",
+        "Venice"
+      ]
+    },
+    "qwen3-235b-a22b-2507": {
+      "resolved": true,
+      "pinnable": true,
+      "model": "qwen/qwen3-235b-a22b-2507",
+      "pin": "parasail",
+      "endpoint_providers": [
+        "DeepInfra",
+        "Parasail"
+      ]
+    },
+    "claude-sonnet-5.5": {
+      "resolved": true,
+      "pinnable": true,
+      "model": "anthropic/claude-sonnet-5.5",
+      "pin": "anthropic",
+      "endpoint_providers": [
+        "Amazon Bedrock",
+        "Anthropic",
+        "Azure",
+        "Claude Platform on AWS",
+        "Google"
+      ]
+    },
+    "gpt-6-luna": {
+      "resolved": true,
+      "pinnable": true,
+      "model": "openai/gpt-6-luna",
+      "pin": "openai",
+      "endpoint_providers": [
+        "Amazon Bedrock",
+        "Azure",
+        "Google",
+        "OpenAI"
+      ]
+    }
+  },
+  "available_credit_usd": 5.768182311,
+  "manifest_sha256": "28054f1155066e76a235d1e0ec99a4ea5eb4a02d43a709f4b7960911e5ea1c63"
+}

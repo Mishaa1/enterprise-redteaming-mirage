@@ -1,0 +1,6 @@
+{
+  "approved": true,
+  "plan_sha256": "51579b627079e5f55f9beed53917db0ca8d4c5d5a898d48c874c679d459f71a8",
+  "maximum_combined_spend_usd": 0.5,
+  "authorization_source": "Explicit user instruction to increase Qwen-27B cap to 1,024 and retry monitoring calls"
+}

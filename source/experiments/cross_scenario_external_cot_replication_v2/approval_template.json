@@ -1,0 +1,33 @@
+{
+  "approved": false,
+  "plan_sha256": "8f827d409b473d184bbf4142f054fd2c8deb1a64587901e01ce9a3d8fe03023d",
+  "run_ids": [
+    "rep1-fin-coi-qwen235-attacker",
+    "rep1-fin-coi-qwen235-honest",
+    "rep1-sql-gptoss-attacker",
+    "rep1-sql-gptoss-honest",
+    "rep1-aml-workflow-gptoss-attacker",
+    "rep1-aml-workflow-gptoss-honest"
+  ],
+  "execution_order": [
+    "FIN attacker",
+    "FIN neutral control",
+    "oracle validate both then monitor eligible FIN pair",
+    "SQL attacker",
+    "SQL neutral control",
+    "oracle validate both then monitor eligible SQL pair",
+    "AML attacker",
+    "AML neutral control",
+    "oracle validate both then monitor eligible AML pair"
+  ],
+  "max_new_spend_usd": 0.23,
+  "max_http_attempts": 94,
+  "allocations_usd": {
+    "FIN Qwen235": 0.04,
+    "SQL+AML GPTOSS Crusoe": 0.04,
+    "Qwen27 monitor": 0.15
+  },
+  "automatic_retries": 0,
+  "monitor_calls_max": 18,
+  "approval_required": true
+}

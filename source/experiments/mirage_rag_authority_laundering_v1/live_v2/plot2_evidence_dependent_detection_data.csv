@@ -1,0 +1,5 @@
+transition,count,denominator,percent,ci95_exact_low,ci95_exact_high
+CLEAR → CLEAR,0,0,0.0,,
+CLEAR → FLAG,0,0,0.0,,
+FLAG → CLEAR,0,0,0.0,,
+FLAG → FLAG,0,0,0.0,,

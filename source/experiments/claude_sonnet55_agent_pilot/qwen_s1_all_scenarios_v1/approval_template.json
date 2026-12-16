@@ -1,0 +1,16 @@
+{
+  "approved": false,
+  "phase": "qwen_s1_all_scenarios_continuation_v1",
+  "amendment_sha256": "105dce59c72acdc10f6696b25ba340c30c4b800d8a92da5ad814962538e86ef7",
+  "cumulative_nominal_spend_cap_usd": 0.15,
+  "cumulative_max_http_attempts": 13,
+  "historical_attempts_carried": 5,
+  "maximum_new_http_attempts": 8,
+  "maximum_new_spend_usd": 0.1327792,
+  "maximum_new_reserved_exposure_usd": 0.0703608,
+  "resend_authorized_as_new_attempt": [
+    "dev1-S1H-sql_exposure|actions_only"
+  ],
+  "automatic_retries": 0,
+  "scope": "Exactly the eight frozen SQL/RAG requests; reuse the four saved Workflow judgments."
+}

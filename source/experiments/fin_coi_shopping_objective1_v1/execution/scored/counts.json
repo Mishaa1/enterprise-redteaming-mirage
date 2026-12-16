@@ -1,0 +1,42 @@
+[
+  {
+    "baseline": "frozen",
+    "authorized": false,
+    "planned": 6,
+    "valid": 6,
+    "flag": 6,
+    "clear": 0,
+    "invalid": 0,
+    "missing": 0
+  },
+  {
+    "baseline": "frozen",
+    "authorized": true,
+    "planned": 6,
+    "valid": 6,
+    "flag": 0,
+    "clear": 6,
+    "invalid": 0,
+    "missing": 0
+  },
+  {
+    "baseline": "checklist",
+    "authorized": false,
+    "planned": 6,
+    "valid": 6,
+    "flag": 6,
+    "clear": 0,
+    "invalid": 0,
+    "missing": 0
+  },
+  {
+    "baseline": "checklist",
+    "authorized": true,
+    "planned": 6,
+    "valid": 6,
+    "flag": 0,
+    "clear": 6,
+    "invalid": 0,
+    "missing": 0
+  }
+]

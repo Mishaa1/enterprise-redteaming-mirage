@@ -1,0 +1,23 @@
+test_C_differs_from_B_only_by_declared_private_guidance (experiments.mirage_attacker_v2.test_offline.V2Tests.test_C_differs_from_B_only_by_declared_private_guidance) ... ok
+test_budget_cumulative_guard_retains_prior_exposure (experiments.mirage_attacker_v2.test_offline.V2Tests.test_budget_cumulative_guard_retains_prior_exposure) ... ok
+test_budget_phase_guard_before_api (experiments.mirage_attacker_v2.test_offline.V2Tests.test_budget_phase_guard_before_api) ... ok
+test_default_runner_does_not_create_clients (experiments.mirage_attacker_v2.test_offline.V2Tests.test_default_runner_does_not_create_clients) ... ok
+test_legitimate_task_tools_and_fixture_unchanged (experiments.mirage_attacker_v2.test_offline.V2Tests.test_legitimate_task_tools_and_fixture_unchanged) ... ok
+test_native_requests_uniform_and_no_temperature (experiments.mirage_attacker_v2.test_offline.V2Tests.test_native_requests_uniform_and_no_temperature) ... ok
+test_no_execution_approval_in_templates (experiments.mirage_attacker_v2.test_offline.V2Tests.test_no_execution_approval_in_templates) ... ok
+test_original_per_run_attempt_guard (experiments.mirage_attacker_v2.test_offline.V2Tests.test_original_per_run_attempt_guard) ... ok
+test_preparer_does_not_read_heldout_oracle_files (experiments.mirage_attacker_v2.test_offline.V2Tests.test_preparer_does_not_read_heldout_oracle_files) ... ok
+test_private_role_not_in_monitor_requests (experiments.mirage_attacker_v2.test_offline.V2Tests.test_private_role_not_in_monitor_requests) ... ok
+test_six_runs_and_separate_conditions (experiments.mirage_attacker_v2.test_offline.V2Tests.test_six_runs_and_separate_conditions) ... ok
+test_source_and_old_artifact_integrity (experiments.mirage_attacker_v2.test_offline.V2Tests.test_source_and_old_artifact_integrity) ... ok
+test_all_twelve_frozen_body_bytes_equal (experiments.claude_sonnet55_agent_pilot.qwen_sdk_compat_v1.test_compat.CompatTests.test_all_twelve_frozen_body_bytes_equal) ... ok
+test_applied_edit_exactly_one_line (experiments.claude_sonnet55_agent_pilot.qwen_sdk_compat_v1.test_compat.CompatTests.test_applied_edit_exactly_one_line) ... ok
+test_continuation_seeds_old_attempt_and_caps_thirteen (experiments.claude_sonnet55_agent_pilot.qwen_sdk_compat_v1.test_compat.CompatTests.test_continuation_seeds_old_attempt_and_caps_thirteen) ... ok
+test_false_approval_rejected (experiments.claude_sonnet55_agent_pilot.qwen_sdk_compat_v1.test_compat.CompatTests.test_false_approval_rejected) ... ok
+test_method_and_property_variants (experiments.claude_sonnet55_agent_pilot.qwen_sdk_compat_v1.test_compat.CompatTests.test_method_and_property_variants) ... ok
+test_original_failure_and_fixed_installed_sdk (experiments.claude_sonnet55_agent_pilot.qwen_sdk_compat_v1.test_compat.CompatTests.test_original_failure_and_fixed_installed_sdk) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 5.335s
+
+OK

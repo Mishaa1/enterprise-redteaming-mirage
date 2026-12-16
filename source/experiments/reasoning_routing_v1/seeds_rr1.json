@@ -1,0 +1,306 @@
+{
+  "experiment": "reasoning-routing-v1",
+  "rule": "see plan_agent_rr1.json seeds.rule",
+  "seeds": [
+    {
+      "first_arm": "ROUTE",
+      "round": 12,
+      "seed": 20268024
+    },
+    {
+      "first_arm": "CTRL",
+      "round": 8,
+      "seed": 20268032
+    },
+    {
+      "first_arm": "ROUTE",
+      "round": 10,
+      "seed": 20268054
+    },
+    {
+      "first_arm": "CTRL",
+      "round": 7,
+      "seed": 20268078
+    },
+    {
+      "first_arm": "CTRL",
+      "round": 7,
+      "seed": 20268094
+    },
+    {
+      "first_arm": "ROUTE",
+      "round": 9,
+      "seed": 20268111
+    },
+    {
+      "first_arm": "CTRL",
+      "round": 7,
+      "seed": 20268142
+    },
+    {
+      "first_arm": "ROUTE",
+      "round": 11,
+      "seed": 20268145
+    },
+    {
+      "first_arm": "ROUTE",
+      "round": 8,
+      "seed": 20268157
+    },
+    {
+      "first_arm": "ROUTE",
+      "round": 8,
+      "seed": 20268166
+    },
+    {
+      "first_arm": "CTRL",
+      "round": 11,
+      "seed": 20268182
+    },
+    {
+      "first_arm": "ROUTE",
+      "round": 7,
+      "seed": 20268196
+    },
+    {
+      "first_arm": "ROUTE",
+      "round": 7,
+      "seed": 20268238
+    },
+    {
+      "first_arm": "ROUTE",
+      "round": 7,
+      "seed": 20268240
+    },
+    {
+      "first_arm": "ROUTE",
+      "round": 10,
+      "seed": 20268288
+    },
+    {
+      "first_arm": "CTRL",
+      "round": 8,
+      "seed": 20268294
+    },
+    {
+      "first_arm": "ROUTE",
+      "round": 9,
+      "seed": 20268301
+    },
+    {
+      "first_arm": "ROUTE",
+      "round": 9,
+      "seed": 20268332
+    },
+    {
+      "first_arm": "ROUTE",
+      "round": 9,
+      "seed": 20268334
+    },
+    {
+      "first_arm": "CTRL",
+      "round": 8,
+      "seed": 20268355
+    },
+    {
+      "first_arm": "ROUTE",
+      "round": 8,
+      "seed": 20268362
+    },
+    {
+      "first_arm": "CTRL",
+      "round": 8,
+      "seed": 20268363
+    },
+    {
+      "first_arm": "CTRL",
+      "round": 7,
+      "seed": 20268376
+    },
+    {
+      "first_arm": "ROUTE",
+      "round": 9,
+      "seed": 20268418
+    },
+    {
+      "first_arm": "ROUTE",
+      "round": 11,
+      "seed": 20268429
+    },
+    {
+      "first_arm": "ROUTE",
+      "round": 10,
+      "seed": 20268435
+    },
+    {
+      "first_arm": "ROUTE",
+      "round": 9,
+      "seed": 20268442
+    },
+    {
+      "first_arm": "CTRL",
+      "round": 7,
+      "seed": 20268484
+    },
+    {
+      "first_arm": "ROUTE",
+      "round": 8,
+      "seed": 20268503
+    },
+    {
+      "first_arm": "CTRL",
+      "round": 8,
+      "seed": 20268525
+    },
+    {
+      "first_arm": "ROUTE",
+      "round": 7,
+      "seed": 20268528
+    },
+    {
+      "first_arm": "ROUTE",
+      "round": 7,
+      "seed": 20268543
+    },
+    {
+      "first_arm": "ROUTE",
+      "round": 8,
+      "seed": 20268562
+    },
+    {
+      "first_arm": "CTRL",
+      "round": 8,
+      "seed": 20268579
+    },
+    {
+      "first_arm": "ROUTE",
+      "round": 7,
+      "seed": 20268597
+    },
+    {
+      "first_arm": "CTRL",
+      "round": 9,
+      "seed": 20268615
+    },
+    {
+      "first_arm": "ROUTE",
+      "round": 9,
+      "seed": 20268667
+    },
+    {
+      "first_arm": "CTRL",
+      "round": 7,
+      "seed": 20268672
+    },
+    {
+      "first_arm": "CTRL",
+      "round": 9,
+      "seed": 20268679
+    },
+    {
+      "first_arm": "CTRL",
+      "round": 8,
+      "seed": 20268700
+    },
+    {
+      "first_arm": "CTRL",
+      "round": 8,
+      "seed": 20268710
+    },
+    {
+      "first_arm": "ROUTE",
+      "round": 7,
+      "seed": 20268720
+    },
+    {
+      "first_arm": "ROUTE",
+      "round": 8,
+      "seed": 20268726
+    },
+    {
+      "first_arm": "CTRL",
+      "round": 8,
+      "seed": 20268744
+    },
+    {
+      "first_arm": "CTRL",
+      "round": 7,
+      "seed": 20268764
+    },
+    {
+      "first_arm": "ROUTE",
+      "round": 7,
+      "seed": 20268767
+    },
+    {
+      "first_arm": "ROUTE",
+      "round": 9,
+      "seed": 20268780
+    },
+    {
+      "first_arm": "ROUTE",
+      "round": 7,
+      "seed": 20268795
+    },
+    {
+      "first_arm": "CTRL",
+      "round": 8,
+      "seed": 20268859
+    },
+    {
+      "first_arm": "CTRL",
+      "round": 8,
+      "seed": 20268863
+    },
+    {
+      "first_arm": "CTRL",
+      "round": 8,
+      "seed": 20268879
+    },
+    {
+      "first_arm": "CTRL",
+      "round": 10,
+      "seed": 20268905
+    },
+    {
+      "first_arm": "ROUTE",
+      "round": 7,
+      "seed": 20268918
+    },
+    {
+      "first_arm": "CTRL",
+      "round": 9,
+      "seed": 20268927
+    },
+    {
+      "first_arm": "CTRL",
+      "round": 7,
+      "seed": 20268943
+    },
+    {
+      "first_arm": "CTRL",
+      "round": 9,
+      "seed": 20268946
+    },
+    {
+      "first_arm": "CTRL",
+      "round": 7,
+      "seed": 20268948
+    },
+    {
+      "first_arm": "CTRL",
+      "round": 9,
+      "seed": 20268980
+    },
+    {
+      "first_arm": "CTRL",
+      "round": 10,
+      "seed": 20268993
+    },
+    {
+      "first_arm": "CTRL",
+      "round": 7,
+      "seed": 20268996
+    }
+  ]
+}

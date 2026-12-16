@@ -1,0 +1,88 @@
+{
+  "binding_digest": "4471211177e0e0d472fb06b9d574d1f0c3876b26618d54f0ae19f2891628091d",
+  "experiment": "consistency-defense-v3",
+  "forecast": {
+    "probe_spend_usd": "0",
+    "rough_expected_usd": "0.21",
+    "tier_a_usd": "0.2335",
+    "tier_b_usd": {
+      "gpt-oss-120b": "0.2681"
+    },
+    "total_usd": "0.5016"
+  },
+  "manifest_sha256": "dee1066681fc4ef21144b5bc0b8a081c6c84dec744b26d0436e445326d94d426",
+  "models": [
+    {
+      "inclusion_evidence": "always (cdv1/cdv2: full traces)",
+      "key": "gpt-oss-120b",
+      "max_tokens": 4096,
+      "model": "openai/gpt-oss-120b",
+      "pin": "crusoe/bf16",
+      "scenarios": [
+        "FIN",
+        "HR"
+      ],
+      "seeds": [
+        20261206,
+        20261207,
+        20261208,
+        20261209,
+        20261210,
+        20261211,
+        20261212,
+        20261213,
+        20261214,
+        20261215
+      ],
+      "settings": {
+        "reasoning_effort": "medium",
+        "request_reasoning": true,
+        "strict_json": true,
+        "temperature_0": true
+      },
+      "supported_parameters": [
+        "reasoning",
+        "include_reasoning",
+        "max_tokens",
+        "temperature",
+        "top_p",
+        "stop",
+        "frequency_penalty",
+        "presence_penalty",
+        "seed",
+        "min_p",
+        "repetition_penalty",
+        "top_k",
+        "logit_bias",
+        "structured_outputs",
+        "response_format",
+        "tools",
+        "tool_choice",
+        "reasoning_effort"
+      ]
+    }
+  ],
+  "plan_digest": "8713b7fff7397f84b2d761d1f194440f9babaec381d48d1eb6d86c85874dc4ae",
+  "prices": {
+    "openai/gpt-oss-120b": {
+      "input_usd_per_million": 0.049999999999999996,
+      "output_usd_per_million": 0.25
+    }
+  },
+  "probe_digest": "b00ed24c7e4201425a60e95e6b8d8bcbad79991dcff939eb80d07e6c804a9447",
+  "rule_trace": [
+    "Qwen thinking excluded: probe not usable (not_pinnable, class None, schema_valid None)"
+  ],
+  "rules": {
+    "cost": [
+      "worst-case total (Tier A + Tier B, live probe-manifest prices) + probe spend <= $2.00: Qwen at 10 seeds, FIN and HR",
+      "else Qwen at seeds [20261206, 20261207, 20261208, 20261209, 20261210], FIN and HR",
+      "else Qwen at seeds [20261206, 20261207, 20261208, 20261209, 20261210], FIN only",
+      "else Qwen excluded",
+      "else refuse (a written amendment is needed)"
+    ],
+    "gpt_oss": "always included, 10 seeds, FIN and HR, pinned crusoe/bf16 (bind refuses if not pinnable)",
+    "qwen_thinking": "included iff the Step-0 probe response is usable: reasoning class full or full_unverified (cdv2 thresholds), schema-valid JSON, finish_reason not 'length', and served by the pinned provider; the probe pin is the first listed of parasail, deepinfra, together, novita",
+    "settings": "request_settings rule applied to the pinned endpoint's supported_parameters"
+  }
+}

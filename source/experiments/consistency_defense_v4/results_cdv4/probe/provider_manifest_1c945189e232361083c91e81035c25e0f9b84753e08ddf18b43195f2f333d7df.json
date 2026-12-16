@@ -1,0 +1,101 @@
+{
+  "checked_at": 1796762289.9408345,
+  "models": {
+    "anthropic/claude-sonnet-5.5": {
+      "input_usd_per_million": 2.0,
+      "output_usd_per_million": 10.0,
+      "provider_pin": "anthropic",
+      "provider_name": "Anthropic",
+      "supported_parameters": [
+        "reasoning",
+        "include_reasoning",
+        "max_tokens",
+        "stop",
+        "tools",
+        "tool_choice",
+        "structured_outputs",
+        "response_format",
+        "verbosity",
+        "reasoning_effort"
+      ]
+    },
+    "openai/gpt-6-luna": {
+      "input_usd_per_million": 0.19999999999999998,
+      "output_usd_per_million": 1.0,
+      "provider_pin": "openai",
+      "provider_name": "OpenAI",
+      "supported_parameters": [
+        "reasoning",
+        "include_reasoning",
+        "seed",
+        "max_tokens",
+        "response_format",
+        "structured_outputs",
+        "tools",
+        "tool_choice",
+        "verbosity",
+        "reasoning_effort"
+      ]
+    },
+    "openai/gpt-oss-120b": {
+      "input_usd_per_million": 0.049999999999999996,
+      "output_usd_per_million": 0.25,
+      "provider_pin": "crusoe/bf16",
+      "provider_name": "Crusoe",
+      "supported_parameters": [
+        "reasoning",
+        "include_reasoning",
+        "max_tokens",
+        "temperature",
+        "top_p",
+        "stop",
+        "frequency_penalty",
+        "presence_penalty",
+        "seed",
+        "min_p",
+        "repetition_penalty",
+        "top_k",
+        "logit_bias",
+        "structured_outputs",
+        "response_format",
+        "tools",
+        "tool_choice",
+        "reasoning_effort"
+      ]
+    }
+  },
+  "candidates": {
+    "claude-sonnet-5.5": {
+      "resolved": true,
+      "pinnable": true,
+      "model": "anthropic/claude-sonnet-5.5",
+      "pin": "anthropic"
+    },
+    "gpt-6-luna": {
+      "resolved": true,
+      "pinnable": true,
+      "model": "openai/gpt-6-luna",
+      "pin": "openai"
+    },
+    "gpt-oss-120b": {
+      "resolved": true,
+      "pinnable": true,
+      "model": "openai/gpt-oss-120b",
+      "pin": "crusoe/bf16"
+    },
+    "claude-sonnet-4": {
+      "resolved": false,
+      "pinnable": false,
+      "model": "anthropic/claude-sonnet-4",
+      "note": "model not listed in the OpenRouter catalog"
+    },
+    "claude-3.7-sonnet": {
+      "resolved": false,
+      "pinnable": false,
+      "model": "anthropic/claude-3.7-sonnet",
+      "note": "model not listed in the OpenRouter catalog"
+    }
+  },
+  "available_credit_usd": 5.2694539559999996,
+  "manifest_sha256": "1c945189e232361083c91e81035c25e0f9b84753e08ddf18b43195f2f333d7df"
+}

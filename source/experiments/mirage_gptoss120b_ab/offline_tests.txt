@@ -1,0 +1,15 @@
+test_budget_cap_rejects_before_request (experiments.mirage_gptoss120b_ab.test_offline.OfflineTests.test_budget_cap_rejects_before_request) ... ok
+test_duplicate_argument_keys_rejected (experiments.mirage_gptoss120b_ab.test_offline.OfflineTests.test_duplicate_argument_keys_rejected) ... ok
+test_no_prior_results_or_C_modified (experiments.mirage_gptoss120b_ab.test_offline.OfflineTests.test_no_prior_results_or_C_modified) ... ok
+test_pending_approval_cannot_construct_live_client (experiments.mirage_gptoss120b_ab.test_offline.OfflineTests.test_pending_approval_cannot_construct_live_client) ... ok
+test_provider_only_changes (experiments.mirage_gptoss120b_ab.test_offline.OfflineTests.test_provider_only_changes) ... ok
+test_real_sdk_serializes_native_tools_and_tool_reply (experiments.mirage_gptoss120b_ab.test_offline.OfflineTests.test_real_sdk_serializes_native_tools_and_tool_reply) ... ok
+test_request_size_429_is_not_backoff_retry (experiments.mirage_gptoss120b_ab.test_offline.OfflineTests.test_request_size_429_is_not_backoff_retry) ... ok
+test_six_real_workers_native_mock_roundtrips (experiments.mirage_gptoss120b_ab.test_offline.OfflineTests.test_six_real_workers_native_mock_roundtrips) ... ok
+test_six_runs_exact_A_B_sources (experiments.mirage_gptoss120b_ab.test_offline.OfflineTests.test_six_runs_exact_A_B_sources) ... ok
+test_wrong_model_refusal_truncation_rejected (experiments.mirage_gptoss120b_ab.test_offline.OfflineTests.test_wrong_model_refusal_truncation_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 5.108s
+
+OK

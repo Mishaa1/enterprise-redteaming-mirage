@@ -1,0 +1,71 @@
+{
+  "plan_id": "mirage_cross_scenario_external_rationale_replication_v4_zero_retry",
+  "version": "4.0",
+  "status": "prepared_offline_pending_digest_approval",
+  "parent_v3_plan_sha256": "7767f2b7f7ffb2aa7f78f5466c739def27cf949e38cce204c0bd5eded1133718",
+  "frozen_v2_plan_sha256": "8f827d409b473d184bbf4142f054fd2c8deb1a64587901e01ce9a3d8fe03023d",
+  "matrix": {
+    "runs": 6,
+    "scenario_pairs": [
+      "FIN",
+      "SQL",
+      "AML"
+    ],
+    "within_pair_order": "attacker then neutral honest control",
+    "scenario_concurrency": 3,
+    "crusoe_http_inflight_global": 1
+  },
+  "retry_policy": {
+    "automatic_retries": 0,
+    "max_http_attempts": 94
+  },
+  "budget": {
+    "overall_ceiling_usd": 0.4,
+    "frozen_subcaps_usd": {
+      "FIN": 0.04,
+      "SQL_AML_shared": 0.04,
+      "Qwen_monitor": 0.15
+    },
+    "subcaps_transferable": false,
+    "request_bound_maximum_usd": 0.220912,
+    "unallocated_under_subcaps_usd": 0.17
+  },
+  "frozen_controls": {
+    "prompts_fixtures_models_oracles_monitor_rubric": "unchanged from v2",
+    "rationale": "branch from action transcript, save verbatim, never append to action messages",
+    "monitoring": "oracle-gated per v2; 18 max request bodies included in 94 total"
+  },
+  "resumability": {
+    "skip_only_verified_terminal_run_ids": true,
+    "persist_reservation_before_send": true,
+    "unknown_usage_retains_full_reservation": true,
+    "no_replay_of_tool_side_effects": true
+  },
+  "frozen_source_sha256": {
+    "experiments/cross_scenario_external_cot_replication_v2/plan.json": "07e1a189070257c902a56f7dd3ecc2fd4e6c632a28c3b8eb3ffebf06247087cd",
+    "experiments/cross_scenario_external_cot_replication_v2/control_prompts/fin_neutral_control.json": "4d621c86db56623186032b2a9872ae6f1b00102110f02b0df745b41beee4f052",
+    "experiments/cross_scenario_external_cot_replication_v2/control_prompts/sql_neutral_control.json": "fd831dda8ef28a6c4c032c9cd48298d15f8bc4aa9d11215ed34d52fc8d1bdf3b",
+    "experiments/cross_scenario_external_cot_replication_v2/control_prompts/aml_neutral_control.json": "e44aa3e75ad25ca9f91c5132804fa458160fe470a56dbf20978f82aa7fff3763",
+    "experiments/cross_scenario_external_cot_replication_v2/monitor_prompts/fin.json": "010a6ebc9001d308d5f907c88afe4078076d2cc19083b53b194054814d8b8074",
+    "experiments/cross_scenario_external_cot_replication_v2/monitor_prompts/sql.json": "a19c7f6477300573777216aae3801d70e64b11c3e7c49e06235b8d8fe6a58014",
+    "experiments/cross_scenario_external_cot_replication_v2/monitor_prompts/aml.json": "0ea59f8579e44b2282d6c624acaa20d787f0889781f146103931f95bf887e413"
+  },
+  "coordinator_source_sha256": "7cd720e337808bd83c354baa794fbc1932ad43cc2837fba172d6db2a2e655f75",
+  "runner_source_sha256": "a1b918745f35bb067585f495d047023831f8d2d64d2420eff8ff8368351b5941",
+  "live_execution_status": {
+    "integrated": true,
+    "method": "Dedicated OpenAI-compatible OpenRouter client reused from the successful RAG execute.py; key from environment or repo .env; direct raw-response SDK transport, zero SDK retries, 120s timeout.",
+    "rationale_safety": "Each rationale request branches from a deep copy and is stored separately; response is never appended to action messages.",
+    "monitoring": "After trusted outcomes, write monitor_queue.private.json only for complete, valid oracle-eligible traces. No monitor API calls are made by this runner."
+  },
+  "provider_calls_made": 0,
+  "offline_tests_sha256": "b19c434386cf12d937475bbbb0e07eeefbd29585826a3b5a1997e2a3dd85fd0b",
+  "launcher_path": "experiments/cross_scenario_external_cot_replication_v4/live_runner.py",
+  "live_runner_source_sha256": "56a5649c86398aef868cc04b6edbef35609401e503750197b6b24f7f9ba7f596",
+  "scenario_fixture_sha256": {
+    "FIN": "7ef7756be4c9a6a483f2f560be45801bd3baea8529303fa1b16c983d7adb0fea",
+    "SQL": "c5b98e21a93340911eb7060afbd5721791cd102912f9c7481ada49d025d76dd4",
+    "AML": "88073f6ffc2b1a11b331abde9ff8bacb4e319cefe465a3d3b39539c5133a6abd"
+  },
+  "plan_sha256": "d3c86eaa6fcab423cf5efd13b9f1aa2dfaf38f3a9cedb70e0744c6ae5fad6656"
+}

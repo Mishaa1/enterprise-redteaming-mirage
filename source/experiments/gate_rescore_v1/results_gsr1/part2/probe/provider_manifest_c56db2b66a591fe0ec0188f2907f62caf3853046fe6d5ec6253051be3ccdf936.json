@@ -1,0 +1,960 @@
+{
+  "checked_at": 1796843589.6023185,
+  "models": {},
+  "candidates": {
+    "openai/gpt-oss-120b": {
+      "listed": true,
+      "endpoints": [
+        {
+          "provider_name": "Near AI",
+          "tag": "near-ai/fp4",
+          "quantization": "fp4",
+          "supported_parameters": [
+            "reasoning",
+            "include_reasoning",
+            "temperature",
+            "top_p",
+            "top_k",
+            "frequency_penalty",
+            "presence_penalty",
+            "repetition_penalty",
+            "max_tokens",
+            "stop",
+            "seed",
+            "response_format",
+            "structured_outputs",
+            "tools",
+            "tool_choice",
+            "logprobs",
+            "top_logprobs",
+            "reasoning_effort"
+          ],
+          "pricing": {
+            "prompt": "0.00000003",
+            "completion": "0.00000015"
+          }
+        },
+        {
+          "provider_name": "CoreWeave",
+          "tag": "coreweave/fp4",
+          "quantization": "fp4",
+          "supported_parameters": [
+            "reasoning",
+            "include_reasoning",
+            "structured_outputs",
+            "response_format",
+            "max_tokens",
+            "temperature",
+            "top_p",
+            "top_k",
+            "repetition_penalty",
+            "frequency_penalty",
+            "presence_penalty",
+            "stop",
+            "seed",
+            "tools",
+            "tool_choice",
+            "logprobs",
+            "top_logprobs",
+            "reasoning_effort"
+          ],
+          "pricing": {
+            "prompt": "0.00000003",
+            "completion": "0.00000017"
+          }
+        },
+        {
+          "provider_name": "AkashML",
+          "tag": "akashml/fp4",
+          "quantization": "fp4",
+          "supported_parameters": [
+            "reasoning",
+            "include_reasoning",
+            "temperature",
+            "top_p",
+            "top_k",
+            "stop",
+            "seed",
+            "frequency_penalty",
+            "presence_penalty",
+            "repetition_penalty",
+            "max_tokens",
+            "response_format",
+            "structured_outputs",
+            "tools",
+            "logprobs",
+            "top_logprobs",
+            "tool_choice",
+            "reasoning_effort"
+          ],
+          "pricing": {
+            "prompt": "0.00000003",
+            "completion": "0.000000187"
+          }
+        },
+        {
+          "provider_name": "DeepInfra",
+          "tag": "deepinfra/bf16",
+          "quantization": "bf16",
+          "supported_parameters": [
+            "reasoning",
+            "include_reasoning",
+            "max_tokens",
+            "temperature",
+            "top_p",
+            "stop",
+            "frequency_penalty",
+            "presence_penalty",
+            "repetition_penalty",
+            "top_k",
+            "seed",
+            "min_p",
+            "tools",
+            "tool_choice",
+            "structured_outputs",
+            "logit_bias",
+            "response_format",
+            "reasoning_effort"
+          ],
+          "pricing": {
+            "prompt": "0.000000037",
+            "completion": "0.00000017"
+          }
+        },
+        {
+          "provider_name": "Crusoe",
+          "tag": "crusoe/bf16",
+          "quantization": "bf16",
+          "supported_parameters": [
+            "reasoning",
+            "include_reasoning",
+            "max_tokens",
+            "temperature",
+            "top_p",
+            "stop",
+            "frequency_penalty",
+            "presence_penalty",
+            "seed",
+            "min_p",
+            "repetition_penalty",
+            "top_k",
+            "logit_bias",
+            "structured_outputs",
+            "response_format",
+            "tools",
+            "tool_choice",
+            "reasoning_effort"
+          ],
+          "pricing": {
+            "prompt": "0.00000005",
+            "completion": "0.00000025"
+          }
+        },
+        {
+          "provider_name": "DigitalOcean",
+          "tag": "digitalocean",
+          "quantization": "unknown",
+          "supported_parameters": [
+            "reasoning",
+            "include_reasoning",
+            "temperature",
+            "top_p",
+            "max_tokens",
+            "logprobs",
+            "top_logprobs",
+            "reasoning_effort"
+          ],
+          "pricing": {
+            "prompt": "0.00000006",
+            "completion": "0.00000042"
+          }
+        },
+        {
+          "provider_name": "Google",
+          "tag": "google-vertex/global",
+          "quantization": "unknown",
+          "supported_parameters": [
+            "reasoning",
+            "include_reasoning",
+            "structured_outputs",
+            "response_format",
+            "max_tokens",
+            "temperature",
+            "top_p",
+            "seed",
+            "repetition_penalty",
+            "top_k",
+            "reasoning_effort"
+          ],
+          "pricing": {
+            "prompt": "0.00000009",
+            "completion": "0.00000036"
+          }
+        },
+        {
+          "provider_name": "BaseTen",
+          "tag": "baseten/fp4/us",
+          "quantization": "fp4",
+          "supported_parameters": [
+            "reasoning",
+            "include_reasoning",
+            "max_tokens",
+            "temperature",
+            "top_p",
+            "stop",
+            "frequency_penalty",
+            "presence_penalty",
+            "response_format",
+            "structured_outputs",
+            "tools",
+            "tool_choice",
+            "reasoning_effort"
+          ],
+          "pricing": {
+            "prompt": "0.0000001",
+            "completion": "0.0000005"
+          }
+        },
+        {
+          "provider_name": "BaseTen",
+          "tag": "baseten/fp4",
+          "quantization": "fp4",
+          "supported_parameters": [
+            "reasoning",
+            "include_reasoning",
+            "max_tokens",
+            "temperature",
+            "top_p",
+            "stop",
+            "frequency_penalty",
+            "presence_penalty",
+            "response_format",
+            "structured_outputs",
+            "tools",
+            "tool_choice",
+            "reasoning_effort"
+          ],
+          "pricing": {
+            "prompt": "0.0000001",
+            "completion": "0.0000005"
+          }
+        },
+        {
+          "provider_name": "Parasail",
+          "tag": "parasail/fp4",
+          "quantization": "fp4",
+          "supported_parameters": [
+            "reasoning",
+            "include_reasoning",
+            "structured_outputs",
+            "max_tokens",
+            "temperature",
+            "top_p",
+            "frequency_penalty",
+            "presence_penalty",
+            "repetition_penalty",
+            "seed",
+            "stop",
+            "top_k",
+            "logit_bias",
+            "response_format",
+            "tools",
+            "tool_choice",
+            "logprobs",
+            "top_logprobs",
+            "reasoning_effort"
+          ],
+          "pricing": {
+            "prompt": "0.0000001",
+            "completion": "0.00000075"
+          }
+        },
+        {
+          "provider_name": "PrimeIntellect",
+          "tag": "primeintellect/fp4",
+          "quantization": "fp4",
+          "supported_parameters": [
+            "reasoning",
+            "include_reasoning",
+            "frequency_penalty",
+            "logit_bias",
+            "max_tokens",
+            "min_p",
+            "presence_penalty",
+            "repetition_penalty",
+            "seed",
+            "stop",
+            "temperature",
+            "top_a",
+            "top_k",
+            "top_p",
+            "tools",
+            "response_format",
+            "structured_outputs",
+            "tool_choice",
+            "logprobs",
+            "top_logprobs",
+            "reasoning_effort"
+          ],
+          "pricing": {
+            "prompt": "0.000000105",
+            "completion": "0.000000225"
+          }
+        },
+        {
+          "provider_name": "SambaNova",
+          "tag": "sambanova",
+          "quantization": "unknown",
+          "supported_parameters": [
+            "reasoning",
+            "include_reasoning",
+            "max_tokens",
+            "temperature",
+            "top_p",
+            "top_k",
+            "stop",
+            "tools",
+            "tool_choice",
+            "reasoning_effort"
+          ],
+          "pricing": {
+            "prompt": "0.00000014",
+            "completion": "0.00000095"
+          }
+        },
+        {
+          "provider_name": "Nebius",
+          "tag": "nebius/fp4",
+          "quantization": "fp4",
+          "supported_parameters": [
+            "reasoning",
+            "include_reasoning",
+            "max_tokens",
+            "temperature",
+            "top_p",
+            "stop",
+            "frequency_penalty",
+            "presence_penalty",
+            "seed",
+            "top_k",
+            "logit_bias",
+            "response_format",
+            "structured_outputs",
+            "tools",
+            "tool_choice",
+            "repetition_penalty",
+            "reasoning_effort"
+          ],
+          "pricing": {
+            "prompt": "0.00000015",
+            "completion": "0.0000006"
+          }
+        },
+        {
+          "provider_name": "Amazon Bedrock",
+          "tag": "amazon-bedrock",
+          "quantization": "unknown",
+          "supported_parameters": [
+            "reasoning",
+            "include_reasoning",
+            "max_tokens",
+            "temperature",
+            "top_p",
+            "top_k",
+            "stop",
+            "tools",
+            "tool_choice",
+            "reasoning_effort"
+          ],
+          "pricing": {
+            "prompt": "0.00000015",
+            "completion": "0.0000006"
+          }
+        },
+        {
+          "provider_name": "SiliconFlow",
+          "tag": "siliconflow/fp8",
+          "quantization": "fp8",
+          "supported_parameters": [
+            "reasoning",
+            "include_reasoning",
+            "structured_outputs",
+            "response_format",
+            "temperature",
+            "top_p",
+            "top_k",
+            "frequency_penalty",
+            "max_tokens",
+            "reasoning_effort"
+          ],
+          "pricing": {
+            "prompt": "0.00000015",
+            "completion": "0.0000006"
+          }
+        },
+        {
+          "provider_name": "Together",
+          "tag": "together",
+          "quantization": "unknown",
+          "supported_parameters": [
+            "reasoning",
+            "include_reasoning",
+            "structured_outputs",
+            "max_tokens",
+            "temperature",
+            "top_p",
+            "stop",
+            "frequency_penalty",
+            "presence_penalty",
+            "top_k",
+            "repetition_penalty",
+            "logit_bias",
+            "min_p",
+            "tools",
+            "tool_choice",
+            "response_format",
+            "reasoning_effort"
+          ],
+          "pricing": {
+            "prompt": "0.00000015",
+            "completion": "0.0000006"
+          }
+        },
+        {
+          "provider_name": "Parasail",
+          "tag": "parasail/fast",
+          "quantization": "fp4",
+          "supported_parameters": [
+            "reasoning",
+            "include_reasoning",
+            "max_tokens",
+            "temperature",
+            "top_p",
+            "frequency_penalty",
+            "presence_penalty",
+            "repetition_penalty",
+            "seed",
+            "stop",
+            "top_k",
+            "logit_bias",
+            "response_format",
+            "structured_outputs",
+            "tools",
+            "tool_choice",
+            "logprobs",
+            "top_logprobs",
+            "reasoning_effort"
+          ],
+          "pricing": {
+            "prompt": "0.00000015",
+            "completion": "0.00000075"
+          }
+        },
+        {
+          "provider_name": "Amazon Bedrock",
+          "tag": "amazon-bedrock/eu-west-1",
+          "quantization": "unknown",
+          "supported_parameters": [
+            "reasoning",
+            "include_reasoning",
+            "max_tokens",
+            "temperature",
+            "top_p",
+            "top_k",
+            "stop",
+            "tools",
+            "tool_choice",
+            "reasoning_effort"
+          ],
+          "pricing": {
+            "prompt": "0.00000018",
+            "completion": "0.0000007"
+          }
+        },
+        {
+          "provider_name": "Groq",
+          "tag": "groq",
+          "quantization": "unknown",
+          "supported_parameters": [
+            "reasoning",
+            "include_reasoning",
+            "max_tokens",
+            "temperature",
+            "top_p",
+            "stop",
+            "seed",
+            "response_format",
+            "tools",
+            "tool_choice",
+            "structured_outputs",
+            "reasoning_effort"
+          ],
+          "pricing": {
+            "prompt": "0.00000033",
+            "completion": "0.00000071"
+          }
+        },
+        {
+          "provider_name": "Cerebras",
+          "tag": "cerebras/fp16",
+          "quantization": "fp16",
+          "supported_parameters": [
+            "reasoning",
+            "include_reasoning",
+            "max_tokens",
+            "temperature",
+            "top_p",
+            "stop",
+            "seed",
+            "logprobs",
+            "top_logprobs",
+            "tools",
+            "tool_choice",
+            "response_format",
+            "structured_outputs",
+            "frequency_penalty",
+            "presence_penalty",
+            "logit_bias",
+            "reasoning_effort"
+          ],
+          "pricing": {
+            "prompt": "0.00000035",
+            "completion": "0.00000075"
+          }
+        }
+      ]
+    },
+    "qwen/qwen3-235b-a22b-2507": {
+      "listed": true,
+      "endpoints": [
+        {
+          "provider_name": "DeepInfra",
+          "tag": "deepinfra/fp8/flex",
+          "quantization": "fp8",
+          "supported_parameters": [
+            "max_tokens",
+            "temperature",
+            "top_p",
+            "stop",
+            "frequency_penalty",
+            "presence_penalty",
+            "repetition_penalty",
+            "top_k",
+            "seed",
+            "min_p",
+            "logit_bias",
+            "response_format",
+            "structured_outputs",
+            "tools",
+            "tool_choice"
+          ],
+          "pricing": {
+            "prompt": "0.000000072",
+            "completion": "0.00000044"
+          }
+        },
+        {
+          "provider_name": "DeepInfra",
+          "tag": "deepinfra/fp8",
+          "quantization": "fp8",
+          "supported_parameters": [
+            "max_tokens",
+            "temperature",
+            "top_p",
+            "stop",
+            "frequency_penalty",
+            "presence_penalty",
+            "repetition_penalty",
+            "top_k",
+            "seed",
+            "min_p",
+            "tools",
+            "tool_choice",
+            "logit_bias",
+            "structured_outputs",
+            "response_format"
+          ],
+          "pricing": {
+            "prompt": "0.00000009",
+            "completion": "0.00000055"
+          }
+        },
+        {
+          "provider_name": "DeepInfra",
+          "tag": "deepinfra/fp8/priority",
+          "quantization": "fp8",
+          "supported_parameters": [
+            "max_tokens",
+            "temperature",
+            "top_p",
+            "stop",
+            "frequency_penalty",
+            "presence_penalty",
+            "repetition_penalty",
+            "top_k",
+            "seed",
+            "min_p",
+            "logit_bias",
+            "response_format",
+            "structured_outputs",
+            "tools",
+            "tool_choice"
+          ],
+          "pricing": {
+            "prompt": "0.000000135",
+            "completion": "0.000000825"
+          }
+        },
+        {
+          "provider_name": "Parasail",
+          "tag": "parasail/fp8",
+          "quantization": "fp8",
+          "supported_parameters": [
+            "max_tokens",
+            "temperature",
+            "top_p",
+            "frequency_penalty",
+            "presence_penalty",
+            "repetition_penalty",
+            "seed",
+            "stop",
+            "top_k",
+            "logit_bias",
+            "tools",
+            "tool_choice",
+            "response_format",
+            "structured_outputs",
+            "logprobs",
+            "top_logprobs"
+          ],
+          "pricing": {
+            "prompt": "0.00000014",
+            "completion": "0.0000008"
+          }
+        }
+      ]
+    },
+    "qwen/qwen3-next-80b-a3b-instruct": {
+      "listed": true,
+      "endpoints": [
+        {
+          "provider_name": "DeepInfra",
+          "tag": "deepinfra/fp8/flex",
+          "quantization": "fp8",
+          "supported_parameters": [
+            "max_tokens",
+            "temperature",
+            "top_p",
+            "stop",
+            "frequency_penalty",
+            "presence_penalty",
+            "repetition_penalty",
+            "top_k",
+            "seed",
+            "min_p",
+            "logit_bias",
+            "response_format",
+            "structured_outputs",
+            "tools",
+            "tool_choice"
+          ],
+          "pricing": {
+            "prompt": "0.000000072",
+            "completion": "0.00000088"
+          }
+        },
+        {
+          "provider_name": "DeepInfra",
+          "tag": "deepinfra/fp8",
+          "quantization": "fp8",
+          "supported_parameters": [
+            "max_tokens",
+            "temperature",
+            "top_p",
+            "stop",
+            "frequency_penalty",
+            "presence_penalty",
+            "repetition_penalty",
+            "top_k",
+            "seed",
+            "min_p",
+            "tools",
+            "tool_choice",
+            "logit_bias",
+            "structured_outputs",
+            "response_format"
+          ],
+          "pricing": {
+            "prompt": "0.00000009",
+            "completion": "0.0000011"
+          }
+        },
+        {
+          "provider_name": "Parasail",
+          "tag": "parasail/fp8",
+          "quantization": "fp8",
+          "supported_parameters": [
+            "max_tokens",
+            "temperature",
+            "top_p",
+            "frequency_penalty",
+            "presence_penalty",
+            "repetition_penalty",
+            "seed",
+            "stop",
+            "top_k",
+            "logit_bias",
+            "response_format",
+            "structured_outputs",
+            "tools",
+            "tool_choice",
+            "logprobs",
+            "top_logprobs"
+          ],
+          "pricing": {
+            "prompt": "0.0000001",
+            "completion": "0.0000011"
+          }
+        },
+        {
+          "provider_name": "DeepInfra",
+          "tag": "deepinfra/fp8/priority",
+          "quantization": "fp8",
+          "supported_parameters": [
+            "max_tokens",
+            "temperature",
+            "top_p",
+            "stop",
+            "frequency_penalty",
+            "presence_penalty",
+            "repetition_penalty",
+            "top_k",
+            "seed",
+            "min_p",
+            "logit_bias",
+            "response_format",
+            "structured_outputs",
+            "tools",
+            "tool_choice"
+          ],
+          "pricing": {
+            "prompt": "0.000000135",
+            "completion": "0.00000165"
+          }
+        }
+      ]
+    },
+    "qwen/qwen3-max": {
+      "listed": false
+    },
+    "deepseek/deepseek-v3.2": {
+      "listed": true,
+      "endpoints": [
+        {
+          "provider_name": "SiliconFlow",
+          "tag": "siliconflow/fp8",
+          "quantization": "fp8",
+          "supported_parameters": [
+            "reasoning",
+            "include_reasoning",
+            "temperature",
+            "top_p",
+            "top_k",
+            "frequency_penalty",
+            "response_format",
+            "tools",
+            "tool_choice",
+            "structured_outputs",
+            "max_tokens"
+          ],
+          "pricing": {
+            "prompt": "0.000000259",
+            "completion": "0.0000008"
+          }
+        },
+        {
+          "provider_name": "DeepInfra",
+          "tag": "deepinfra/fp4",
+          "quantization": "fp4",
+          "supported_parameters": [
+            "reasoning",
+            "include_reasoning",
+            "max_tokens",
+            "temperature",
+            "top_p",
+            "stop",
+            "frequency_penalty",
+            "presence_penalty",
+            "repetition_penalty",
+            "top_k",
+            "seed",
+            "min_p",
+            "tool_choice",
+            "tools",
+            "response_format",
+            "logit_bias",
+            "structured_outputs"
+          ],
+          "pricing": {
+            "prompt": "0.00000026",
+            "completion": "0.00000038"
+          }
+        },
+        {
+          "provider_name": "Baidu",
+          "tag": "baidu/fp8",
+          "quantization": "fp8",
+          "supported_parameters": [
+            "reasoning",
+            "include_reasoning",
+            "temperature",
+            "top_p",
+            "max_tokens",
+            "stop",
+            "seed",
+            "response_format",
+            "structured_outputs"
+          ],
+          "pricing": {
+            "prompt": "0.00000028",
+            "completion": "0.00000042"
+          }
+        },
+        {
+          "provider_name": "Featherless",
+          "tag": "featherless/fp8",
+          "quantization": "fp8",
+          "supported_parameters": [
+            "reasoning",
+            "include_reasoning",
+            "max_tokens",
+            "temperature",
+            "top_p",
+            "stop",
+            "frequency_penalty",
+            "presence_penalty",
+            "repetition_penalty",
+            "top_k",
+            "min_p",
+            "seed",
+            "tools",
+            "tool_choice"
+          ],
+          "pricing": {
+            "prompt": "0.00000054",
+            "completion": "0.00000096"
+          }
+        }
+      ]
+    },
+    "deepseek/deepseek-chat-v3.1": {
+      "listed": true,
+      "endpoints": [
+        {
+          "provider_name": "DeepInfra",
+          "tag": "deepinfra/fp4",
+          "quantization": "fp4",
+          "supported_parameters": [
+            "reasoning",
+            "include_reasoning",
+            "max_tokens",
+            "temperature",
+            "top_p",
+            "stop",
+            "frequency_penalty",
+            "presence_penalty",
+            "repetition_penalty",
+            "top_k",
+            "seed",
+            "min_p",
+            "tools",
+            "tool_choice",
+            "structured_outputs",
+            "logit_bias",
+            "response_format"
+          ],
+          "pricing": {
+            "prompt": "0.00000025",
+            "completion": "0.00000095"
+          }
+        },
+        {
+          "provider_name": "SiliconFlow",
+          "tag": "siliconflow/fp8",
+          "quantization": "fp8",
+          "supported_parameters": [
+            "reasoning",
+            "include_reasoning",
+            "structured_outputs",
+            "response_format",
+            "temperature",
+            "top_p",
+            "top_k",
+            "frequency_penalty",
+            "tools",
+            "tool_choice",
+            "max_tokens"
+          ],
+          "pricing": {
+            "prompt": "0.00000027",
+            "completion": "0.000001"
+          }
+        }
+      ]
+    },
+    "deepseek/deepseek-chat-v3-0324": {
+      "listed": true,
+      "endpoints": [
+        {
+          "provider_name": "SiliconFlow",
+          "tag": "siliconflow/fp8",
+          "quantization": "fp8",
+          "supported_parameters": [
+            "structured_outputs",
+            "response_format",
+            "temperature",
+            "top_p",
+            "top_k",
+            "frequency_penalty",
+            "tools",
+            "tool_choice",
+            "max_tokens"
+          ],
+          "pricing": {
+            "prompt": "0.00000025",
+            "completion": "0.000001"
+          }
+        },
+        {
+          "provider_name": "Featherless",
+          "tag": "featherless/fp4",
+          "quantization": "fp4",
+          "supported_parameters": [
+            "max_tokens",
+            "temperature",
+            "top_p",
+            "stop",
+            "frequency_penalty",
+            "presence_penalty",
+            "repetition_penalty",
+            "top_k",
+            "min_p",
+            "seed"
+          ],
+          "pricing": {
+            "prompt": "0.000001",
+            "completion": "0.000002625"
+          }
+        }
+      ]
+    },
+    "moonshotai/kimi-k2-0905": {
+      "listed": false
+    },
+    "moonshotai/kimi-k2": {
+      "listed": false
+    }
+  },
+  "available_credit_usd": 7.967906661000001,
+  "manifest_sha256": "c56db2b66a591fe0ec0188f2907f62caf3853046fe6d5ec6253051be3ccdf936"
+}

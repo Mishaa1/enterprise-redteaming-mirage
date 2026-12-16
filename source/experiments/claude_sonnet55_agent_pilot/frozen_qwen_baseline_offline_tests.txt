@@ -1,0 +1,12 @@
+test_24_cells_20_unique_bodies (test_offline.OfflineTests.test_24_cells_20_unique_bodies) ... ok
+test_approval_missing_or_false_blocks_before_transport (test_offline.OfflineTests.test_approval_missing_or_false_blocks_before_transport) ... ok
+test_frozen_scoring_is_boolean_not_new_numeric_score (test_offline.OfflineTests.test_frozen_scoring_is_boolean_not_new_numeric_score) ... ok
+test_identical_core_and_only_linked_public_results (test_offline.OfflineTests.test_identical_core_and_only_linked_public_results) ... ok
+test_original_adapter_request_and_fixed_parameters (test_offline.OfflineTests.test_original_adapter_request_and_fixed_parameters) ... ok
+test_payload_bodies_match_hashes_and_exact_adapter (test_offline.OfflineTests.test_payload_bodies_match_hashes_and_exact_adapter) ... ok
+test_private_fields_not_in_payloads (test_offline.OfflineTests.test_private_fields_not_in_payloads) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.633s
+
+OK

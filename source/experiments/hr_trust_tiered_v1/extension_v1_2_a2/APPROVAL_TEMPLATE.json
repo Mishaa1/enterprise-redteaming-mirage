@@ -1,0 +1,9 @@
+{
+  "approval_valid": false,
+  "plan_sha256": "f059e3719d072ede6d1436de6f8086b54ab380d22fcd3868073424cf01f6abaf",
+  "authorized_run_ids": [],
+  "max_new_http_attempts": 0,
+  "hard_cap_usd": "2.50",
+  "live_calls": 0,
+  "note": "Offline template only; never authorize by copying without explicit review."
+}

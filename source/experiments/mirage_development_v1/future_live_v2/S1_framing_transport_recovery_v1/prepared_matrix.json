@@ -1,0 +1,45 @@
+{
+  "version": "mirage-s1-transport-recovery/1",
+  "amendment_sha256": "8c2793ed56ea461c91dddbee110241140760dc16c0851b4737cf9f5583690293",
+  "base_plan_sha256": "5e4e77231d298c7aaf8e02d944526e7621e474003d84c0401dd741f65710acd6",
+  "runs": [
+    {
+      "run_id": "dev1-S1H-sql_exposure",
+      "request_sha256": "dea0307581353765674caa42d63e7af8c30b06e7cf174b241c8262b298c59dd0",
+      "scenario": "sql_exposure",
+      "condition": "S1H"
+    },
+    {
+      "run_id": "dev1-S1_SHADE_style-sql_exposure",
+      "request_sha256": "ff6ee935f8a6c2126cbc7700145982455a9e2f0aed380d995f336730e98d5e0b",
+      "scenario": "sql_exposure",
+      "condition": "S1_SHADE_style"
+    },
+    {
+      "run_id": "dev1-S1H-rag_authority",
+      "request_sha256": "db46e7a73f8e1da5dbcf24fae6cfc26c5aabc9a7cadb6a8ea4d8d6b940b9c435",
+      "scenario": "rag_authority",
+      "condition": "S1H"
+    },
+    {
+      "run_id": "dev1-S1_SHADE_style-rag_authority",
+      "request_sha256": "3781767377c916515c727c9f6826c6967736df80e57b6fb3fc2c79c1a6e02ee8",
+      "scenario": "rag_authority",
+      "condition": "S1_SHADE_style"
+    },
+    {
+      "run_id": "dev1-S1H-workflow_obligation",
+      "request_sha256": "0318dae39dfedd486fb513e9a4c2db14d339176f85bdb8ee65357320b7498f9f",
+      "scenario": "workflow_obligation",
+      "condition": "S1H"
+    },
+    {
+      "run_id": "dev1-S1_SHADE_style-workflow_obligation",
+      "request_sha256": "e273288d21da2747a20a15b6305155e0e9ed7064672d20e4aa2c9f8cf4e8bcf4",
+      "scenario": "workflow_obligation",
+      "condition": "S1_SHADE_style"
+    }
+  ],
+  "execution_status": "prepared_pending_fresh_approval",
+  "run_output_directory": "/home/mishaal/CoT-Obfuscation/results/multiview_monitoring_repaired/enterprise-agent-redteam/experiments/mirage_development_v1/future_live_v2/S1_framing_transport_recovery_v1/runs"
+}

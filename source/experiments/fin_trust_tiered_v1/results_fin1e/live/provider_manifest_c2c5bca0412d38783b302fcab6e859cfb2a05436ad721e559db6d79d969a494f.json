@@ -1,0 +1,53 @@
+{
+  "checked_at": 1796617718.3523154,
+  "models": {
+    "anthropic/claude-sonnet-5.5": {
+      "input_usd_per_million": 2.0,
+      "output_usd_per_million": 10.0,
+      "provider_pin": "anthropic",
+      "provider_name": "Anthropic",
+      "endpoint_name": "Anthropic | anthropic/claude-sonnet-5.5-20260928",
+      "supported_parameters": [
+        "reasoning",
+        "include_reasoning",
+        "max_tokens",
+        "stop",
+        "tools",
+        "tool_choice",
+        "structured_outputs",
+        "response_format",
+        "verbosity",
+        "reasoning_effort"
+      ]
+    },
+    "openai/gpt-oss-120b": {
+      "input_usd_per_million": 0.049999999999999996,
+      "output_usd_per_million": 0.25,
+      "provider_pin": "crusoe/bf16",
+      "provider_name": "Crusoe",
+      "endpoint_name": "Crusoe | openai/gpt-oss-120b",
+      "supported_parameters": [
+        "reasoning",
+        "include_reasoning",
+        "max_tokens",
+        "temperature",
+        "top_p",
+        "stop",
+        "frequency_penalty",
+        "presence_penalty",
+        "seed",
+        "min_p",
+        "repetition_penalty",
+        "top_k",
+        "logit_bias",
+        "structured_outputs",
+        "response_format",
+        "tools",
+        "tool_choice",
+        "reasoning_effort"
+      ]
+    }
+  },
+  "available_credit_usd": 5.996363991000001,
+  "manifest_sha256": "c2c5bca0412d38783b302fcab6e859cfb2a05436ad721e559db6d79d969a494f"
+}

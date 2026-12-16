@@ -1,0 +1,11 @@
+{
+  "approved": false,
+  "plan_sha256": "94c17dd7f6f906a89019bbd63870786f65983642d025dc2bd3af630171ac4cf5",
+  "queue_sha256": "9f03c0727f2ab767fe3fc689582ee4b3ca93eb0f3c08a74ffba73b65a12c2918",
+  "hard_cap_usd": 2.0,
+  "max_http_attempts": 288,
+  "historical_exposure_total_usd": 0.265692636,
+  "authorized_by": "",
+  "approved_at_utc": "",
+  "note": "User completes this file before live execution."
+}

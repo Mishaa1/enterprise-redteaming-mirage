@@ -1,0 +1,11 @@
+test_frozen_sources_and_all_saved_evidence_bodies_preserved (experiments.claude_sonnet55_agent_pilot.attacker_setup_review_v1.test_qwen_compat.CompatibilityTests.test_frozen_sources_and_all_saved_evidence_bodies_preserved) ... ok
+test_installed_sdk_method_serializes (experiments.claude_sonnet55_agent_pilot.attacker_setup_review_v1.test_qwen_compat.CompatibilityTests.test_installed_sdk_method_serializes) ... ok
+test_legacy_string_property_supported (experiments.claude_sonnet55_agent_pilot.attacker_setup_review_v1.test_qwen_compat.CompatibilityTests.test_legacy_string_property_supported) ... ok
+test_non_text_rejected_without_output_repair (experiments.claude_sonnet55_agent_pilot.attacker_setup_review_v1.test_qwen_compat.CompatibilityTests.test_non_text_rejected_without_output_repair) ... ok
+test_proposed_patch_changes_only_response_access (experiments.claude_sonnet55_agent_pilot.attacker_setup_review_v1.test_qwen_compat.CompatibilityTests.test_proposed_patch_changes_only_response_access) ... ok
+test_reproduce_original_error (experiments.claude_sonnet55_agent_pilot.attacker_setup_review_v1.test_qwen_compat.CompatibilityTests.test_reproduce_original_error) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.779s
+
+OK

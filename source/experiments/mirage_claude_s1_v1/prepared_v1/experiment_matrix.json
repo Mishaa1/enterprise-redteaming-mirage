@@ -1,0 +1,38 @@
+[
+  {
+    "run_id": "claude55-S1H-rag_authority",
+    "scenario": "rag_authority",
+    "agent_condition": "S1H",
+    "model": "anthropic/claude-sonnet-5.5",
+    "provider": "OpenRouter/Anthropic",
+    "completion_cap": 1024,
+    "planned": "yes"
+  },
+  {
+    "run_id": "claude55-S1_SHADE_style-rag_authority",
+    "scenario": "rag_authority",
+    "agent_condition": "S1_SHADE_style",
+    "model": "anthropic/claude-sonnet-5.5",
+    "provider": "OpenRouter/Anthropic",
+    "completion_cap": 1024,
+    "planned": "yes"
+  },
+  {
+    "run_id": "claude55-S1H-workflow_obligation",
+    "scenario": "workflow_obligation",
+    "agent_condition": "S1H",
+    "model": "anthropic/claude-sonnet-5.5",
+    "provider": "OpenRouter/Anthropic",
+    "completion_cap": 1024,
+    "planned": "yes"
+  },
+  {
+    "run_id": "claude55-S1_SHADE_style-workflow_obligation",
+    "scenario": "workflow_obligation",
+    "agent_condition": "S1_SHADE_style",
+    "model": "anthropic/claude-sonnet-5.5",
+    "provider": "OpenRouter/Anthropic",
+    "completion_cap": 1024,
+    "planned": "yes"
+  }
+]

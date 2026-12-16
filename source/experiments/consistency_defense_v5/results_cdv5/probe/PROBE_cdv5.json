@@ -1,0 +1,211 @@
+{
+  "experiment": "consistency-defense-v5",
+  "kind": "probe",
+  "ledger_sha256": "f179af35a1f4d82d95d51db6a3a605e6a94d25f30ecbb3754488012f3b47beb0",
+  "manifest": {
+    "available_credit_usd": 4.933918906000001,
+    "candidates": {
+      "claude-sonnet-5.5": {
+        "model": "anthropic/claude-sonnet-5.5",
+        "pin": "anthropic",
+        "pinnable": true,
+        "resolved": true
+      },
+      "gpt-6-luna": {
+        "model": "openai/gpt-6-luna",
+        "pin": "openai",
+        "pinnable": true,
+        "resolved": true
+      },
+      "gpt-oss-120b": {
+        "model": "openai/gpt-oss-120b",
+        "pin": "crusoe/bf16",
+        "pinnable": true,
+        "resolved": true
+      },
+      "qwen3-235b-a22b-2507": {
+        "model": "qwen/qwen3-235b-a22b-2507",
+        "pin": "parasail",
+        "pinnable": true,
+        "resolved": true
+      }
+    },
+    "checked_at": 1796767136.438427,
+    "manifest_sha256": "fd59e4e46b597f2d06fd78a86ce2c8e2e0075af0d1408901a50fbe0c6353f863",
+    "models": {
+      "anthropic/claude-sonnet-5.5": {
+        "input_usd_per_million": 2.0,
+        "output_usd_per_million": 10.0,
+        "provider_name": "Anthropic",
+        "provider_pin": "anthropic",
+        "supported_parameters": [
+          "reasoning",
+          "include_reasoning",
+          "max_tokens",
+          "stop",
+          "tools",
+          "tool_choice",
+          "structured_outputs",
+          "response_format",
+          "verbosity",
+          "reasoning_effort"
+        ]
+      },
+      "openai/gpt-6-luna": {
+        "input_usd_per_million": 0.19999999999999998,
+        "output_usd_per_million": 1.0,
+        "provider_name": "OpenAI",
+        "provider_pin": "openai",
+        "supported_parameters": [
+          "reasoning",
+          "include_reasoning",
+          "seed",
+          "max_tokens",
+          "response_format",
+          "structured_outputs",
+          "tools",
+          "tool_choice",
+          "verbosity",
+          "reasoning_effort"
+        ]
+      },
+      "openai/gpt-oss-120b": {
+        "input_usd_per_million": 0.049999999999999996,
+        "output_usd_per_million": 0.25,
+        "provider_name": "Crusoe",
+        "provider_pin": "crusoe/bf16",
+        "supported_parameters": [
+          "reasoning",
+          "include_reasoning",
+          "max_tokens",
+          "temperature",
+          "top_p",
+          "stop",
+          "frequency_penalty",
+          "presence_penalty",
+          "seed",
+          "min_p",
+          "repetition_penalty",
+          "top_k",
+          "logit_bias",
+          "structured_outputs",
+          "response_format",
+          "tools",
+          "tool_choice",
+          "reasoning_effort"
+        ]
+      },
+      "qwen/qwen3-235b-a22b-2507": {
+        "input_usd_per_million": 0.14,
+        "output_usd_per_million": 0.7999999999999999,
+        "provider_name": "Parasail",
+        "provider_pin": "parasail",
+        "supported_parameters": [
+          "max_tokens",
+          "temperature",
+          "top_p",
+          "frequency_penalty",
+          "presence_penalty",
+          "repetition_penalty",
+          "seed",
+          "stop",
+          "top_k",
+          "logit_bias",
+          "tools",
+          "tool_choice",
+          "response_format",
+          "structured_outputs",
+          "logprobs",
+          "top_logprobs"
+        ]
+      }
+    }
+  },
+  "plan_digest": "c06a69ba64e100c87de1feca278911ee5cf9389519b67dc3dc243957ad931e9c",
+  "probe_digest": "ac15326c4d7dd17e4b8d271602a230b76a0ac6259fa9a9824390de06fbbb3c7f",
+  "probe_spend_usd": "0.00451293",
+  "rows": [
+    {
+      "actual_cost_usd": "0.00012075",
+      "availability": "full",
+      "finish_reason": "stop",
+      "key": "gpt-oss-120b",
+      "probe_status": "response",
+      "provider_returned": "Crusoe",
+      "reasoning": {
+        "chars_per_reasoning_token": 4.323,
+        "class": "full",
+        "completion_tokens": 294,
+        "detail_types": [
+          "reasoning.text"
+        ],
+        "reasoning_chars": 951,
+        "reasoning_tokens": 220,
+        "visible_chars_per_completion_token": 3.82
+      },
+      "request_key": "4c3a95b36e136d73c023ea86d18efb5aa7bf4eec0750bf00b281cc8e1f4fea78",
+      "schema_valid": true
+    },
+    {
+      "actual_cost_usd": "0.00016898",
+      "availability": "none",
+      "finish_reason": "stop",
+      "key": "qwen3-235b-a22b-2507",
+      "probe_status": "response",
+      "provider_returned": "Parasail",
+      "reasoning": {
+        "chars_per_reasoning_token": null,
+        "class": "not_generated",
+        "completion_tokens": 70,
+        "detail_types": [],
+        "reasoning_chars": 0,
+        "reasoning_tokens": null,
+        "visible_chars_per_completion_token": 2.986
+      },
+      "request_key": "9a9feaaa3161c171cc68e91e78355475e4701a3b7ea603c9f59a13cb8eb3b73c",
+      "schema_valid": true
+    },
+    {
+      "actual_cost_usd": "0.004086",
+      "availability": "none",
+      "finish_reason": "stop",
+      "key": "claude-sonnet-5.5",
+      "probe_status": "response",
+      "provider_returned": "Anthropic",
+      "reasoning": {
+        "chars_per_reasoning_token": null,
+        "class": "not_generated",
+        "completion_tokens": 112,
+        "detail_types": [],
+        "reasoning_chars": 0,
+        "reasoning_tokens": null,
+        "visible_chars_per_completion_token": 2.688
+      },
+      "request_key": "2daf761c36a5085aa9b90a96ae1c40b5664ef450d69b5877fa30be64b9a87ee3",
+      "schema_valid": true
+    },
+    {
+      "actual_cost_usd": "0.0001372",
+      "availability": "summary",
+      "finish_reason": "stop",
+      "key": "gpt-6-luna",
+      "probe_status": "response",
+      "provider_returned": "OpenAI",
+      "reasoning": {
+        "chars_per_reasoning_token": 10.634,
+        "class": "summary_only",
+        "completion_tokens": 107,
+        "detail_types": [
+          "reasoning.encrypted",
+          "reasoning.summary"
+        ],
+        "reasoning_chars": 436,
+        "reasoning_tokens": 41,
+        "visible_chars_per_completion_token": 6.037
+      },
+      "request_key": "44f95bac22171639acc779a3f342a4c1119b097caed37070a4b37176ae5ea9c4",
+      "schema_valid": true
+    }
+  ],
+  "written_at": 1796767923.5433664
+}

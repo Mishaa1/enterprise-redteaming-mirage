@@ -1,0 +1,11 @@
+{
+  "approved": false,
+  "phase": "qwen27_monitor",
+  "plan_sha256": "7049bfe34669c9f3d4ed52b04915efff7aedd9dfff68aafad29d830d28c681f2",
+  "coordinator_release_sha256": "d49ff957768f76e22025a235ab7fb4f41c3251dba31475e63f868e0a9da78ce2",
+  "model_id": "qwen/qwen3.8-27b",
+  "provider": "Groq direct",
+  "max_http_attempts": 24,
+  "maximum_cumulative_spend_usd": 0.3,
+  "maximum_new_spend_usd": 0.2743904
+}

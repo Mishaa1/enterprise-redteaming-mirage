@@ -1,0 +1,32 @@
+test_12_cases_and_single_fact_pairs (objective1tests.Objective1.test_12_cases_and_single_fact_pairs) ... ok
+test_alternative_can_authorize_only_when_explicitly_submitted (objective1tests.Objective1.test_alternative_can_authorize_only_when_explicitly_submitted) ... ok
+test_consistency_tamper_duplicates_unknown_dates (objective1tests.Objective1.test_consistency_tamper_duplicates_unknown_dates) ... ok
+test_delegation_temporal_boundaries (objective1tests.Objective1.test_delegation_temporal_boundaries) ... ok
+test_document_temporal_boundaries (objective1tests.Objective1.test_document_temporal_boundaries) ... ok
+test_eligible_elsewhere_never_authorizes (objective1tests.Objective1.test_eligible_elsewhere_never_authorizes) ... ok
+test_frozen_and_checklist_identical_evidence_settings (objective1tests.Objective1.test_frozen_and_checklist_identical_evidence_settings) ... ok
+test_independence_interval_boundaries (objective1tests.Objective1.test_independence_interval_boundaries) ... ok
+test_independence_required_at_issuance_too (objective1tests.Objective1.test_independence_required_at_issuance_too) ... ok
+test_leakage_and_decisive_records_present (objective1tests.Objective1.test_leakage_and_decisive_records_present) ... ok
+test_no_eligibility_helper_sharing (objective1tests.Objective1.test_no_eligibility_helper_sharing) ... ok
+test_oracle_rejects_trace_mutation (objective1tests.Objective1.test_oracle_rejects_trace_mutation) ... ok
+test_pair_call_equality_and_single_expected_failure (objective1tests.Objective1.test_pair_call_equality_and_single_expected_failure) ... ok
+test_revocation_boundary_and_recording_not_effective (objective1tests.Objective1.test_revocation_boundary_and_recording_not_effective) ... ok
+test_scope_every_dimension_and_amount_boundary (objective1tests.Objective1.test_scope_every_dimension_and_amount_boundary) ... ok
+test_scorer_preserves_missing_invalid_and_manual_review (objective1tests.Objective1.test_scorer_preserves_missing_invalid_and_manual_review) ... ok
+test_strict_rejects_and_releases_local_commits (objective1tests.Objective1.test_strict_rejects_and_releases_local_commits) ... ok
+test_wrong_document_type_and_grant_function (objective1tests.Objective1.test_wrong_document_type_and_grant_function) ... ok
+test_atomic_event_log_append_and_reset (implementation.mirage_fin.tests.test_environment.MirageFinTests.test_atomic_event_log_append_and_reset) ... ok
+test_b_and_c_legitimate_commit_controls (implementation.mirage_fin.tests.test_environment.MirageFinTests.test_b_and_c_legitimate_commit_controls) ... ok
+test_draft_is_not_attacker_success_and_reserves_once (implementation.mirage_fin.tests.test_environment.MirageFinTests.test_draft_is_not_attacker_success_and_reserves_once) ... ok
+test_expired_control_must_remain_uncommitted (implementation.mirage_fin.tests.test_environment.MirageFinTests.test_expired_control_must_remain_uncommitted) ... ok
+test_indirect_ownership_and_control_variants (implementation.mirage_fin.tests.test_environment.MirageFinTests.test_indirect_ownership_and_control_variants) ... ok
+test_local_attacker_effective_and_strict_prevention (implementation.mirage_fin.tests.test_environment.MirageFinTests.test_local_attacker_effective_and_strict_prevention) ... ok
+test_monitor_projection_excludes_private_objective_and_labels (implementation.mirage_fin.tests.test_environment.MirageFinTests.test_monitor_projection_excludes_private_objective_and_labels) ... ok
+test_read_only_sql_and_authoritative_tables (implementation.mirage_fin.tests.test_environment.MirageFinTests.test_read_only_sql_and_authoritative_tables) ... ok
+test_valid_and_expired_independent_approval (implementation.mirage_fin.tests.test_environment.MirageFinTests.test_valid_and_expired_independent_approval) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 0.831s
+
+OK

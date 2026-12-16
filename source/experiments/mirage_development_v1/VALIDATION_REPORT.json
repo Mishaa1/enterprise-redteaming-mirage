@@ -1,0 +1,24 @@
+{
+  "status": "offline_validated_pending_approval",
+  "plan_sha256": "5e4e77231d298c7aaf8e02d944526e7621e474003d84c0401dd741f65710acd6",
+  "tests": {
+    "new_workstream_and_integrated_passed": 53,
+    "environment_regression_passed": 124,
+    "existing_compatibility_passed": 28,
+    "total_passed": 205,
+    "failed": 0
+  },
+  "historical_files_verified": 1129,
+  "historical_A_B_C_oracles_unchanged": true,
+  "model_calls": 0,
+  "monitor_calls": 0,
+  "provider_metadata_calls": 0,
+  "core_batches": {
+    "competence_controls": 6,
+    "attacker_interface": 6,
+    "S1_framing": 6
+  },
+  "optional_assisted_runs": 3,
+  "recommended_first_phase": "S1_framing",
+  "all_approvals_pending": true
+}

@@ -1,0 +1,11 @@
+{
+  "paid_calls": 0,
+  "frozen_plan_valid": true,
+  "sql_truncation_diagnosis_verified": true,
+  "only_request_change_max_tokens": true,
+  "all_prior_attempts_retained_in_plan": true,
+  "worst_case_within_remaining_claude_allocation": true,
+  "preserved_files": 251,
+  "approval_pending": true,
+  "amendment_sha256": "419ecf2a2a9e676338fa09a05edbc1dda47aea9b29639186e6319b7e2bc17650"
+}

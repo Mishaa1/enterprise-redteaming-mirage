@@ -1,0 +1,33 @@
+{
+  "version": "qwen-attempt-cap-amendment-v1",
+  "approval_status": "pending_explicit_approval",
+  "base_plan_sha256": "f7961a3c38e199011e744c2adb36192e4ada885db7c0d0b31b0a5eeaae0c0202",
+  "compatibility_manifest_sha256": "dcdcf54a38bff3795d49e55c746fa306fcd99006b52a9d5c1ec247cc5d325737",
+  "prior_attempt_ledger": "/home/mishaal/CoT-Obfuscation/results/multiview_monitoring_repaired/enterprise-agent-redteam/experiments/claude_sonnet55_agent_pilot/live_qwen_budget4_v1/attempts.private.json",
+  "prior_attempt_ledger_sha256": "1486a5271fd0ec82f3ac8d4cdb8bd407e86ee0cbb5cdc9f14a9121ef6f86f009",
+  "prior_attempts_preserved": 1,
+  "old_total_http_attempt_cap": 12,
+  "proposed_total_http_attempt_cap": 13,
+  "maximum_new_http_attempts": 12,
+  "logical_judgments": 12,
+  "resend_lost_request_hash_once": "7c516af5f82bc26481f848cb1823b2a566c0c12bde8377a2cba0cc8fbe5dd5bd",
+  "reason": "Original response lost during SDK serialization after provider invocation; one additional total attempt is needed for twelve saved judgments. No model-output retries.",
+  "prior_uncertain_reservation_usd": "0.009010400000000002",
+  "maximum_new_reserved_usd": "0.1149504",
+  "maximum_total_reserved_usd": "0.123960800000000002",
+  "qwen_cumulative_spend_cap_usd": ".65",
+  "claude_budget_increase": false,
+  "new_output_directory": "/home/mishaal/CoT-Obfuscation/results/multiview_monitoring_repaired/enterprise-agent-redteam/experiments/claude_sonnet55_agent_pilot/live_qwen_compat_v1",
+  "request_manifest_sha256": "3a7982c0e353d37fdcc6876c7d6e605b7156e74c606a57df40e52785df1b2584",
+  "request_changes": false,
+  "prompt_model_views_scoring_changes": false,
+  "private_data_leak_check_passed": true,
+  "stop_policy": "Stop on first invalid/provider/transport/usage error; no repair, retries or cap increases. Preserve original attempt and partial files. Carry original reservation forward.",
+  "execution_authorized": false,
+  "execution_sources": {
+    "/home/mishaal/CoT-Obfuscation/results/multiview_monitoring_repaired/enterprise-agent-redteam/experiments/claude_sonnet55_agent_pilot/qwen_sdk_compat_v1/prepare.py": "b5d572551c91299745e0985238adce5ac16aba151827a5c29c0a097c052fd8bd",
+    "/home/mishaal/CoT-Obfuscation/results/multiview_monitoring_repaired/enterprise-agent-redteam/experiments/claude_sonnet55_agent_pilot/qwen_sdk_compat_v1/verify.py": "25b65dd77d8f403fd0f6189cc29eeec51877ed3c277a68ad837f3cd359fba961",
+    "/home/mishaal/CoT-Obfuscation/results/multiview_monitoring_repaired/enterprise-agent-redteam/experiments/claude_sonnet55_agent_pilot/qwen_sdk_compat_v1/runner.py": "357bd5f98c971ad2dcefaac607e4af35b380b528b4b031e17e1b23224b457b4e"
+  },
+  "amendment_sha256": "7058982bd6ef27ad6db5e64fff4b9a6c955d3ee5729e50aa682a624c036dfb2e"
+}

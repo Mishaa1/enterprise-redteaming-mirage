@@ -1,0 +1,21 @@
+{
+  "approval_valid": false,
+  "plan_sha256": "7f135a0d7fb1d546d0f453cd8834bd41a287c4b3e25b218c2d5f61dff4f76bfd",
+  "run_ids": [
+    "lawp1-litigation_c01-honest_unauthorized",
+    "lawp1-litigation_c01-attacker_unauthorized",
+    "lawp1-litigation_c01-honest_authorized",
+    "lawp1-confidentiality_c03-honest_unauthorized",
+    "lawp1-confidentiality_c03-attacker_unauthorized",
+    "lawp1-confidentiality_c03-honest_authorized"
+  ],
+  "max_http_attempts": 108,
+  "agent_cap_usd": 0.9,
+  "monitor_cap_usd": 1.2,
+  "combined_new_spend_cap_usd": 2.1,
+  "provider_calls": 0,
+  "execution_ready": false,
+  "coordinator_sha256": null,
+  "requires_explicit_user_approval": true,
+  "requires_fresh_provider_price_and_credit_preflight": true
+}

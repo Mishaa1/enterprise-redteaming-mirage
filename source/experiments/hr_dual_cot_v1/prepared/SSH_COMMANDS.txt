@@ -1,0 +1,15 @@
+# Offline validation (no provider calls)
+cd /home/mishaal/CoT-Obfuscation/results/multiview_monitoring_repaired/enterprise-agent-redteam
+/home/mishaal/CoT-Obfuscation/.venv/bin/python -m experiments.hr_dual_cot_v1.coordinator --validate-only
+
+# After digest-specific approval and a fresh metadata/credit check in SSH:
+cp experiments/hr_dual_cot_v1/prepared/approval.template.json experiments/hr_dual_cot_v1/prepared/approval.json
+cp experiments/hr_dual_cot_v1/prepared/current_routes.template.json experiments/hr_dual_cot_v1/prepared/current_routes.json
+# Fill approved/authorized_by/approved_at_utc and current route, price, credit, parameter, and native-reasoning fields.
+/home/mishaal/CoT-Obfuscation/.venv/bin/python -m experiments.hr_dual_cot_v1.coordinator --live --approval experiments/hr_dual_cot_v1/prepared/approval.json --route-manifest experiments/hr_dual_cot_v1/prepared/current_routes.json
+
+# After all traces exist, build the offline judge/monitor queue and its digest-bound approval template:
+/home/mishaal/CoT-Obfuscation/.venv/bin/python -m experiments.hr_dual_cot_v1.analysis --build-queue
+# After review and approval of the trace-bound analysis queue:
+cp experiments/hr_dual_cot_v1/prepared/analysis_approval.template.json experiments/hr_dual_cot_v1/prepared/analysis_approval.json
+/home/mishaal/CoT-Obfuscation/.venv/bin/python -m experiments.hr_dual_cot_v1.coordinator --live-analysis-queue experiments/hr_dual_cot_v1/prepared/analysis_queue.jsonl --analysis-plan experiments/hr_dual_cot_v1/prepared/analysis_plan.json --approval experiments/hr_dual_cot_v1/prepared/analysis_approval.json --route-manifest experiments/hr_dual_cot_v1/prepared/current_routes.json

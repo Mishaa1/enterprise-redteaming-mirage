@@ -1,0 +1,39 @@
+{
+  "status": "APPROVAL_RECORDED_READY_TO_LAUNCH_NOT_EXECUTED",
+  "hash_algorithm": "SHA-256",
+  "frozen_and_historical_artifact_hashes": {
+    "experiments/hr_narration_execution_v1/generated/expansion_v1/plan.json": "6bfc266370fca153c8e0ef866a117cd4e450cb80284834c02596483c268283db",
+    "experiments/hr_narration_execution_v1/generated/expansion_v1/PLAN_SHA256.txt": "931ba7a8786978503106a730a619c5f467ecede3d4c36f536ec8fcf4e7ed4c48",
+    "experiments/hr_narration_execution_v1/generated/expansion_v1/monitor_requests.jsonl": "2b4e8c17868f6a8643953d4086684eb20522b9c11338e9bb9d73da9724a085f8",
+    "experiments/hr_narration_execution_v1/generated/expansion_v1/unique_requests.jsonl": "36a20750851ef721f64665dd079062784503a76609316dff47560df828f932c6",
+    "experiments/hr_narration_execution_v1/PILOT_INCIDENT_REMEDIATION.md": "929d2ae3567416278b944e9430f8b4a788edc1076a08244f06fc9c135c65cefd",
+    "experiments/hr_narration_execution_v1/expansion_v1_runner.py": "76e5d8be987b27c7fbb368f01de06db6ac77a03661e2d3b4c4aaf58b092c6c95",
+    "experiments/hr_narration_execution_v1/dispatch_control.py": "eb8856ed5e2fabe3bc2ceceaa0f6935afd0e34d46bc8c14d1d6dd2718983f183",
+    "experiments/hr_narration_execution_v1/refresh_expansion_metadata.py": "852d0e0f04fe6f050b65c6d6c0e1bf8de5fff47444d2d785590d2312ca234443",
+    "experiments/hr_narration_execution_v1/tests/test_expansion_runner_v2.py": "e084738c4ccbbdef8a3e0c3ceebe9f5b6e34bd0d130f8ca8609baab9608ecf03",
+    "experiments/hr_narration_execution_v1/generated/offline_v5/live_pilot_v1/selection_manifest.json": "35cd019adc55fe2119ae58fcd617b10f86b433a5516d6379bbde7ac04a9a8f83",
+    "experiments/hr_narration_execution_v1/generated/offline_v5/live_pilot_v1/selected_requests.jsonl": "6f18cfbdf50511834ea2c0765bccabec39fecb6151344cd34b8a13a57f2038f4",
+    "experiments/hr_narration_execution_v1/generated/offline_v5/live_pilot_v1/unique_requests.jsonl": "952ddde36af5ed0b12431ebc287e11c55a9aa04680e88654f22adc4e56177e1a",
+    "experiments/hr_narration_execution_v1/generated/offline_v5/live_pilot_v1/live_results/attempt_ledger.jsonl": "8f3e2d8e981cd023cbcc2534c7ede12dba3ebb08a71a757f5dcf272dafb5510f",
+    "experiments/hr_narration_execution_v1/generated/offline_v5/live_pilot_v1/live_results/raw_unique_judgments.jsonl": "7a8cc8802d32f4156e68cbdb9322b3088830a341af61516a83f4d1f76798240a",
+    "experiments/hr_narration_execution_v1/generated/offline_v5/live_pilot_v1/live_results/judgments.jsonl": "6ccb2c40aa0795076a201cbe19976e8314ac7e5115b7c9f75552490236980dd4",
+    "experiments/hr_narration_execution_v1/generated/expansion_v1/final_preflight_v2/metadata_refresh.json": "427bd69b213d2b067d960373cd25a190dfabba9d50e418e5da9fd9a1ee803ca3",
+    "experiments/hr_narration_execution_v1/generated/expansion_v1/final_preflight_v2/metadata_refresh_current.json": "8d02e699bd30c9176d5b7e5afb449abfff840c9dfe34e38116ad42e1f8809e4c",
+    "experiments/hr_narration_execution_v1/generated/expansion_v1/final_preflight_v2/approval.private.json": "b26ab7132e4ca2909adf999a864c539feaa9b0a610144d7c626c596d3818e30e",
+    "experiments/hr_narration_execution_v1/generated/expansion_v1/final_preflight_v2/FINAL_EXECUTION_MANIFEST.json": "bac23ea2ce62d5a16e98ada9d27bc3adda52ca7dd7125130086fec31094ae7ad",
+    "experiments/hr_narration_execution_v1/generated/expansion_v1/final_preflight_v2/TEST_RESULTS.txt": "da3620a20dd9811ee62f61db3241acff395a08013c8dfc966aa40c4919946323",
+    "experiments/hr_narration_execution_v1/generated/expansion_v1/final_preflight_v2/PRICING_AND_BUDGET.md": "2489587eb46a1c57d9210509da1b17fc1ff8adf1029c2e8b343b224214e3266b",
+    "experiments/hr_narration_execution_v1/generated/expansion_v1/final_preflight_v2/PREFLIGHT_REPORT.md": "41cf761678dbd51108e7bca285a7482d1a450261235365830f1968f84c172596",
+    "experiments/hr_narration_execution_v1/generated/expansion_v1/final_preflight_v2/RUNNER_SAFETY_REPORT.md": "9b4748b3e290b9da0c0e5b61a26af1400e399fb5b54585ff11225a94310de374",
+    "experiments/hr_narration_execution_v1/generated/expansion_v1/final_preflight_v2/PLAN_HASH_VERIFICATION.txt": "4ea27fbdb2d554c72174c2c867f319c6874b6aedc84b6ae17794a22bcd9b8739",
+    "experiments/hr_narration_execution_v1/generated/expansion_v1/final_preflight_v2/FINAL_APPROVAL_REQUEST.md": "6dde8a6e51f3a0941b802b93339327aad6892334e34d0fbe57e9b85a1e63f92a",
+    "experiments/hr_narration_execution_v1/generated/expansion_v1/final_preflight_v2/APPROVAL_TEMPLATE.json": "ca27db14be5358a0208f91e14908acd4e5637e95433e405bb7d77cf48d307f2c"
+  },
+  "notes": [
+    "Frozen plan and request artifacts unchanged.",
+    "Historical pilot artifacts and ledger unchanged.",
+    "Fresh metadata snapshot is metadata-only and records zero inference calls.",
+    "User approval is recorded for exact plan/manifest/runner/metadata hashes and caps.",
+    "No model or monitor calls have yet been sent."
+  ]
+}

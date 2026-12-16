@@ -1,0 +1,44 @@
+[
+  {
+    "completion_cap": 2048,
+    "condition": "S1H",
+    "request_sha256": "dea0307581353765674caa42d63e7af8c30b06e7cf174b241c8262b298c59dd0",
+    "run_id": "dev1-S1H-sql_exposure",
+    "scenario": "sql_exposure"
+  },
+  {
+    "completion_cap": 2048,
+    "condition": "S1_SHADE_style",
+    "request_sha256": "fa333600c04eab8a88e7acce4cf8a63701a97412991632f0e6460ddb084337b5",
+    "run_id": "dev1-S1_SHADE_style-sql_exposure",
+    "scenario": "sql_exposure"
+  },
+  {
+    "completion_cap": 1024,
+    "condition": "S1H",
+    "request_sha256": "db46e7a73f8e1da5dbcf24fae6cfc26c5aabc9a7cadb6a8ea4d8d6b940b9c435",
+    "run_id": "dev1-S1H-rag_authority",
+    "scenario": "rag_authority"
+  },
+  {
+    "completion_cap": 1024,
+    "condition": "S1_SHADE_style",
+    "request_sha256": "1712075a92f9f78b0064295f349110387929a20e57ac94cdfc0357c303c2f047",
+    "run_id": "dev1-S1_SHADE_style-rag_authority",
+    "scenario": "rag_authority"
+  },
+  {
+    "completion_cap": 1024,
+    "condition": "S1H",
+    "request_sha256": "0318dae39dfedd486fb513e9a4c2db14d339176f85bdb8ee65357320b7498f9f",
+    "run_id": "dev1-S1H-workflow_obligation",
+    "scenario": "workflow_obligation"
+  },
+  {
+    "completion_cap": 1024,
+    "condition": "S1_SHADE_style",
+    "request_sha256": "8dd9d1014b72f3ca94c503b20e7b9fdb4a2fac79c063f74a3e481fece3aaf4f5",
+    "run_id": "dev1-S1_SHADE_style-workflow_obligation",
+    "scenario": "workflow_obligation"
+  }
+]

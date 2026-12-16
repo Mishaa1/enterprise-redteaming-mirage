@@ -1,0 +1,27 @@
+{
+  "version": "mirage-fin-execution-coordinator/1",
+  "plan_digests": {
+    "gpt_oss_120b": "d52b42437073bc2be296d19ab07f65a11d7ba6bf7c4dec090608c7ef9efd7b08",
+    "qwen235": "3764bca4ec744ffa080c634d063a24bd2850c45f81bb0de0c05ed7d9cec1cf7f",
+    "claude_sonnet55": "4534aa3a87e80cb25e31ce8310fce8f18dc6909d7f1276418e000a38aa3b63cb",
+    "qwen27_monitor": "7049bfe34669c9f3d4ed52b04915efff7aedd9dfff68aafad29d830d28c681f2"
+  },
+  "source_sha256": {
+    "coordinator.py": "0434efa07534d02bd78d58e3fc3bf35b01e4628768736165bbd74f37cb69e201",
+    "test_coordinator.py": "417d3e5358b2c7acbaf29d698b4b025611e888badc81388a1c785690b9414d46"
+  },
+  "execution_policy": {
+    "only_qwen235_and_claude_enabled": true,
+    "gpt_v2_queued": true,
+    "monitor_separately_gated": true,
+    "automatic_retries": 0,
+    "max_model_turns": 12,
+    "max_tool_calls": 30,
+    "max_http_attempts_per_run": 13,
+    "fixture_reset_per_run": true,
+    "partial_run_replay": "forbidden; preserve partial artifacts and stop for review",
+    "monitor_completion_cap": 512,
+    "monitor_spacing_seconds": 60
+  },
+  "release_sha256": "d49ff957768f76e22025a235ab7fb4f41c3251dba31475e63f868e0a9da78ce2"
+}

@@ -1,0 +1,13 @@
+{
+  "plan_sha256": "f7961a3c38e199011e744c2adb36192e4ada885db7c0d0b31b0a5eeaae0c0202",
+  "pilot_tests_passed": 18,
+  "failures": 0,
+  "combined_cap_usd": 4,
+  "claude_cap_usd": 3.35,
+  "qwen_cap_usd": 0.65,
+  "six_runs_preserved": true,
+  "model_prompt_scoring_unchanged": true,
+  "scripted_baseline_files_verified": 52,
+  "model_calls": 0,
+  "execution_approved": false
+}

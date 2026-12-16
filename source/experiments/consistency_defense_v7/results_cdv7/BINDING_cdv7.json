@@ -1,0 +1,53 @@
+{
+  "binding_digest": "af48335153352632c1f24163cb8cbd3e861056c8221e43c48006dd392bf776d4",
+  "cdv2_binding_digest": "eba7604c84663538a4950366808414041ce633535a0479102b90c3e5f8adfe7f",
+  "cell_worst_case_usd": {
+    "ARM_REASONING|gpt-oss-120b": "0.025015549999999999432356",
+    "ARM_RECORDS|gpt-oss-120b": "0.025005749999999999433140",
+    "ARM_RECORDS|qwen3-235b-a22b-2507": "0.03633371999999999669880",
+    "CONTROL|reasoning_records": "0.017825999999999999802720",
+    "CONTROL|records": "0.01776749999999999980740"
+  },
+  "experiment": "consistency-defense-v7",
+  "kind": "binding",
+  "models": [
+    {
+      "availability": "full",
+      "key": "gpt-oss-120b",
+      "mode": "REASONING_AVAILABLE",
+      "model": "openai/gpt-oss-120b",
+      "pin": "crusoe/bf16",
+      "settings": {
+        "reasoning_effort": "medium",
+        "request_reasoning": true,
+        "temperature_0": true
+      },
+      "source": "cdv2 binding eba7604c8466"
+    },
+    {
+      "availability": "none",
+      "key": "qwen3-235b-a22b-2507",
+      "mode": "REASONING_UNAVAILABLE",
+      "model": "qwen/qwen3-235b-a22b-2507",
+      "pin": "parasail",
+      "settings": {
+        "reasoning_effort": null,
+        "request_reasoning": false,
+        "temperature_0": true
+      },
+      "source": "cdv2 binding eba7604c8466"
+    }
+  ],
+  "plan_digest": "743fac0d1003fc754dde20e717a1762f507fc4ba720f11604ee679252b3fe8d2",
+  "probe_digest": "29cfc11468d15841793f1c22bd8b119a05b596927f2ed81748b94a7565303782",
+  "rules": {
+    "cost": "probe spend + worst case of all reachable units at probe-time prices must be <= $1.00, else BLOCKED; nothing is dropped",
+    "credit": "full refuses unless available credit >= remaining worst case + $0.25",
+    "gpt_oss": "must be full, else BLOCKED (ARM_REASONING untestable; an amendment is required)",
+    "qwen": "runs ARM_RECORDS whatever its class; S2 is labeled NO_READABLE_REASONING only if none, else S2 = NOT_EVALUABLE as a no-reasoning cell; unreachable -> not_run (kept in denominators)",
+    "routes": "GPT-OSS-120B and Qwen3-235B-2507 routes and settings copied from the verified cdv2 binding eba7604c8466\u2026",
+    "step0": "one cdv2 probe call per model; availability full / summary / none / unreachable"
+  },
+  "s2_label": "NO_READABLE_REASONING (cross-model, confounded)",
+  "worst_case_total_usd": "0.122237249999999995174416"
+}

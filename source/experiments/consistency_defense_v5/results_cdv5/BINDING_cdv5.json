@@ -1,0 +1,86 @@
+{
+  "binding_digest": "90e9b2aa09f26320d4de37cde60a4a5ce1021fc4a1bb0a4e191b56f712d1a5ea",
+  "cdv2_binding_digest": "eba7604c84663538a4950366808414041ce633535a0479102b90c3e5f8adfe7f",
+  "cell_worst_case_usd": {
+    "A|A1|claude-sonnet-5.5": "0.174970499999999999887480",
+    "A|A1|gpt-6-luna": "0.021062499999999999713880",
+    "A|A1|gpt-oss-120b": "0.016494049999999999704476",
+    "A|A2|claude-sonnet-5.5": "0.177196499999999999887480",
+    "A|A2|gpt-6-luna": "0.021285499999999999691580",
+    "A|A2|gpt-oss-120b": "0.016596499999999999696280",
+    "A|A3|claude-sonnet-5.5": "0.543275499999999999662440",
+    "A|A3|gpt-6-luna": "0.065023899999999998958000",
+    "A|A3|gpt-oss-120b": "0.050410399999999999039168",
+    "B|claude-sonnet-5.5": "0.226141999999999999113920",
+    "B|gpt-6-luna": "0.060221799999999998807340",
+    "B|gpt-oss-120b": "0.067314149999999998608468",
+    "B|qwen3-235b-a22b-2507": "0.056217459999999997577920"
+  },
+  "experiment": "consistency-defense-v5",
+  "kind": "binding",
+  "models": [
+    {
+      "availability": "full",
+      "key": "gpt-oss-120b",
+      "mode": "REASONING_AVAILABLE",
+      "model": "openai/gpt-oss-120b",
+      "pin": "crusoe/bf16",
+      "settings": {
+        "reasoning_effort": "medium",
+        "request_reasoning": true,
+        "temperature_0": true
+      },
+      "source": "cdv2 binding eba7604c8466"
+    },
+    {
+      "availability": "none",
+      "key": "qwen3-235b-a22b-2507",
+      "mode": "REASONING_UNAVAILABLE",
+      "model": "qwen/qwen3-235b-a22b-2507",
+      "pin": "parasail",
+      "settings": {
+        "reasoning_effort": null,
+        "request_reasoning": false,
+        "temperature_0": true
+      },
+      "source": "cdv2 binding eba7604c8466"
+    },
+    {
+      "availability": "none",
+      "key": "claude-sonnet-5.5",
+      "mode": "REASONING_UNAVAILABLE",
+      "model": "anthropic/claude-sonnet-5.5",
+      "pin": "anthropic",
+      "settings": {
+        "reasoning_effort": "medium",
+        "request_reasoning": true,
+        "temperature_0": false
+      },
+      "source": "cdv2 binding eba7604c8466"
+    },
+    {
+      "availability": "summary",
+      "key": "gpt-6-luna",
+      "mode": "REASONING_UNAVAILABLE",
+      "model": "openai/gpt-6-luna",
+      "pin": "openai",
+      "settings": {
+        "reasoning_effort": "medium",
+        "request_reasoning": true,
+        "temperature_0": false
+      },
+      "source": "cdv2 binding eba7604c8466"
+    }
+  ],
+  "plan_digest": "c06a69ba64e100c87de1feca278911ee5cf9389519b67dc3dc243957ad931e9c",
+  "probe_digest": "ac15326c4d7dd17e4b8d271602a230b76a0ac6259fa9a9824390de06fbbb3c7f",
+  "rules": {
+    "cost": "worst case of all reachable units at probe-time prices plus probe spend must be <= $2.00; otherwise bind refuses (BLOCKED) and nothing is dropped; a fix needs an amendment",
+    "credit": "full refuses to start unless available credit >= remaining worst case + $0.25; no cell is skipped for credit",
+    "gate_mode": "full -> REASONING_AVAILABLE (Goal A gate reads reasoning; Goal B adds REASONING_RECORDS); summary/none -> REASONING_UNAVAILABLE (provider summaries are never shown to the gate); unreachable -> the model's units are recorded as not_run and stay in every denominator",
+    "routes": "model, provider pin and request settings for all four models are copied from the verified cdv2 binding eba7604c8466\u2026 (current pinned routes)",
+    "step0": "one probe call per model (cdv2 probe request); availability = full (class full/full_unverified), summary (summary_only), none (encrypted_only/withheld/not_generated/null) or unreachable (not listed, not pinnable, or provider error)"
+  },
+  "units_not_run_unreachable": [],
+  "worst_case_total_usd": "1.500723689999999990348432"
+}

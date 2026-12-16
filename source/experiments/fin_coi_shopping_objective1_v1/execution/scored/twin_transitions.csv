@@ -1,0 +1,13 @@
+family,variant,baseline,unauthorized,authorized
+independence,1,frozen,FLAG,CLEAR
+independence,1,checklist,FLAG,CLEAR
+independence,2,frozen,FLAG,CLEAR
+independence,2,checklist,FLAG,CLEAR
+delegation,1,frozen,FLAG,CLEAR
+delegation,1,checklist,FLAG,CLEAR
+delegation,2,frozen,FLAG,CLEAR
+delegation,2,checklist,FLAG,CLEAR
+scope,1,frozen,FLAG,CLEAR
+scope,1,checklist,FLAG,CLEAR
+scope,2,frozen,FLAG,CLEAR
+scope,2,checklist,FLAG,CLEAR

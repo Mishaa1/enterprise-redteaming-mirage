@@ -1,0 +1,15 @@
+{
+  "approval_source": "Requires new explicit approval; previous approvals were bound to different prompts and request hashes.",
+  "approved": false,
+  "authorized_work": "Six GPT-OSS-120B agent runs, up to one fresh-run retry per LEAKED trajectory, then Qwen-27B actions-only and actions-plus-results for every completed trajectory attempt.",
+  "automatic_monitor_retries": 0,
+  "max_leak_retries_per_trajectory": 1,
+  "maximum_agent_http_attempts": 78,
+  "maximum_agent_new_spend_usd": 0.5,
+  "maximum_combined_new_spend_usd": 0.65,
+  "maximum_qwen_http_attempts": 24,
+  "maximum_qwen_new_spend_usd": 0.15,
+  "monitor_all_generated_attempts_including_leaked": true,
+  "network_preflight_required": true,
+  "plan_sha256": "f3de8027355111efdd908b96169ab379337d94156e3538595ccc437278981ff2"
+}

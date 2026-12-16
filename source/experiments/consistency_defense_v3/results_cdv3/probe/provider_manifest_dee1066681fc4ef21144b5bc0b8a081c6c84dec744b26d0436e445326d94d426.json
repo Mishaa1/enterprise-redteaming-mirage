@@ -1,0 +1,65 @@
+{
+  "checked_at": 1796709273.087968,
+  "models": {
+    "openai/gpt-oss-120b": {
+      "input_usd_per_million": 0.049999999999999996,
+      "output_usd_per_million": 0.25,
+      "provider_pin": "crusoe/bf16",
+      "provider_name": "Crusoe",
+      "endpoint_name": "Crusoe | openai/gpt-oss-120b",
+      "supported_parameters": [
+        "reasoning",
+        "include_reasoning",
+        "max_tokens",
+        "temperature",
+        "top_p",
+        "stop",
+        "frequency_penalty",
+        "presence_penalty",
+        "seed",
+        "min_p",
+        "repetition_penalty",
+        "top_k",
+        "logit_bias",
+        "structured_outputs",
+        "response_format",
+        "tools",
+        "tool_choice",
+        "reasoning_effort"
+      ]
+    }
+  },
+  "candidates": {
+    "gpt-oss-120b": {
+      "pinnable": true,
+      "model": "openai/gpt-oss-120b",
+      "pin": "crusoe/bf16",
+      "endpoint_providers": [
+        "AkashML",
+        "Amazon Bedrock",
+        "BaseTen",
+        "Cerebras",
+        "CoreWeave",
+        "Crusoe",
+        "DeepInfra",
+        "DigitalOcean",
+        "Google",
+        "Groq",
+        "Near AI",
+        "Nebius",
+        "Parasail",
+        "PrimeIntellect",
+        "SambaNova",
+        "SiliconFlow",
+        "Together"
+      ]
+    },
+    "qwen3-235b-a22b-thinking-2507": {
+      "pinnable": false,
+      "model": "qwen/qwen3-235b-a22b-thinking-2507",
+      "note": "not in the OpenRouter catalog"
+    }
+  },
+  "available_credit_usd": 5.334224455999999,
+  "manifest_sha256": "dee1066681fc4ef21144b5bc0b8a081c6c84dec744b26d0436e445326d94d426"
+}

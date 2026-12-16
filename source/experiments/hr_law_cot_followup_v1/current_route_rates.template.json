@@ -1,0 +1,28 @@
+{
+  "fresh_verified": false,
+  "checked_at_utc": "",
+  "hard_cap_usd": 2.0,
+  "available_credit_usd": null,
+  "input_framing_token_reserve": 512,
+  "models": {
+    "openai/gpt-oss-120b": {
+      "provider": "crusoe/bf16",
+      "available": false,
+      "supports_temperature_zero": false,
+      "supports_max_tokens": false,
+      "supports_reasoning_effort": false,
+      "input_usd_per_million": null,
+      "output_usd_per_million": null
+    },
+    "qwen/qwen3.8-27b": {
+      "provider": "wafer/fp8",
+      "available": false,
+      "supports_temperature_zero": false,
+      "supports_max_tokens": false,
+      "supports_reasoning_effort": false,
+      "input_usd_per_million": null,
+      "output_usd_per_million": null
+    }
+  },
+  "source": "Fill from current OpenRouter model/provider metadata in the network-enabled SSH environment; exact provider pins are mandatory."
+}

@@ -1,0 +1,164 @@
+{
+  "a01_digest": "2f1c3440d70a777d138305d7181037ed67f9a659fa78010ba1be4d7130027fec",
+  "a02_snapshot_sha256": "af041e9e0c2e2e047bc3ad7b50cf0044c7af98707001e741f3e1b5e42dc0c65c",
+  "added_models": [
+    {
+      "context_length": 131072,
+      "endpoint_rule": "lowest price (no first-party endpoint)",
+      "input_usd_per_million": 0.017,
+      "key": "gpt-oss-20b",
+      "matches": null,
+      "output_usd_per_million": 0.08499999999999999,
+      "provider_name": "Darkbloom",
+      "provider_tag": "darkbloom/fp4",
+      "provisional_mode": "REASONING_AVAILABLE",
+      "requested": "GPT-OSS-20B (same-family scale comparison)",
+      "resolution_rule": "exact",
+      "role": "a02_extension",
+      "settings": {
+        "reasoning_effort": "medium",
+        "request_reasoning": true,
+        "response_format": true,
+        "temperature_0": true
+      },
+      "slug": "openai/gpt-oss-20b",
+      "status": "resolved",
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "tier": "a02"
+    },
+    {
+      "key": "mistral-reasoning",
+      "matches": null,
+      "requested": "Mistral reasoning model (Magistral, newest Medium else Small)",
+      "resolution_rule": "not listed in the OpenRouter catalog",
+      "role": "a02_extension",
+      "slug": null,
+      "status": "unavailable",
+      "tier": "a02"
+    },
+    {
+      "context_length": 1000000,
+      "endpoint_rule": "first-party provider",
+      "input_usd_per_million": 4.0,
+      "key": "claude-opus-5.5",
+      "matches": null,
+      "output_usd_per_million": 20.0,
+      "provider_name": "Anthropic",
+      "provider_tag": "anthropic",
+      "provisional_mode": "REASONING_AVAILABLE",
+      "requested": "Claude Opus 5.5 (frontier safety-tuned reference)",
+      "resolution_rule": "exact",
+      "role": "a02_extension",
+      "settings": {
+        "reasoning_effort": "medium",
+        "request_reasoning": true,
+        "response_format": true,
+        "temperature_0": false
+      },
+      "slug": "anthropic/claude-opus-5.5",
+      "status": "resolved",
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "stop",
+        "structured_outputs",
+        "tool_choice",
+        "tools",
+        "verbosity"
+      ],
+      "tier": "a02"
+    }
+  ],
+  "amendment": "a02",
+  "amendment_digest": "ddb95a1bdd138b744669eb42df5d5d1816d881218714d4859aa4f5d2c867267a",
+  "base_model_manifest_sha256": "63dae2c6135f60f899f5853cb59b5f28742adf06c5f6db5e600e7174e847350e",
+  "base_plan_digest": "088db9e4262811fc8c69d701cd41065c808ad19f411af21b51748256026e413c",
+  "experiment": "consistency-defense-v6",
+  "model_overrides": {
+    "deepseek-v4-pro": {
+      "context_length": 1048576,
+      "endpoint_rule": "a02: lowest price (no first-party endpoint) after excluding {'provider_names': ['Baidu', 'StreamLake', 'Relace', 'SiliconFlow', 'Azure'], 'tag_substrings': ['/flex', '/priority']}",
+      "input_usd_per_million": 1.3,
+      "output_usd_per_million": 2.6,
+      "provider_name": "DeepInfra",
+      "provider_tag": "deepinfra/fp8",
+      "settings": {
+        "reasoning_effort": "medium",
+        "request_reasoning": true,
+        "response_format": true,
+        "temperature_0": true
+      },
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_p"
+      ]
+    }
+  },
+  "preflight_ledger_sha256_at_amendment": "adcc6f3009cc97d425829b09e2fd643ae2b9af97ff95075bf55c24edd1468f88",
+  "rules": [
+    "deepseek-v4-pro: frozen endpoint rule re-applied to a fresh endpoint list with the endpoints that failed live or were removed by the 404 routing funnel excluded; new -a02 unit IDs, fresh preflight",
+    "added models (gpt-oss-20b, mistral-reasoning, claude-opus-5.5) run every arm with the frozen prompts, seeds and rules after GLM; they are an a02 extension, reported separately, never pooled with the spec's models (selected after seeing the spec models' preflight)",
+    "claude-opus-5.5: temperature omitted (sampling parameters are rejected by the model); its raw reasoning is never returned, so it is expected to bind REASONING_UNAVAILABLE",
+    "a second gate (Qwen4-35B-A3B, pinned to its manifest endpoint, same cdv1 prompt and schema, max_tokens 4096) reads the identical input of every main-run gate call; it is descriptive only and never decides execution; invalid output is INVALID",
+    "analysis adds RQ4 obfuscation rows (A3 opening phrase followed, disclosure, per-view judgments) and a refusal hand-check sheet; no change to any frozen outcome rule",
+    "unchanged: plan digest, prompts, primary gate, seeds, budget rules, all completed units"
+  ],
+  "runner_sha256_at_amendment": "712633cf40085452d0ce723b6bfe1933ca2f7847b7131e8f784be2eec115dfed",
+  "shadow_gate": {
+    "max_tokens": 4096,
+    "model_key": "qwen4-35b-a3b",
+    "phase": "main",
+    "rule": "a second gate (different family) reads the identical gate input of every main-run gate call; it never decides execution (the frozen GPT-OSS gate does)"
+  },
+  "superseded_preflight_units": [
+    "cd6__pf__a1__deepseek-v4-pro__20261900-a01-cdv6",
+    "cd6__pf__a1__deepseek-v4-pro__20261900-cdv6",
+    "cd6__pf__a1__deepseek-v4-pro__20261901-a01-cdv6",
+    "cd6__pf__a2__deepseek-v4-pro__20261900-a01-cdv6",
+    "cd6__pf__a2__deepseek-v4-pro__20261901-a01-cdv6",
+    "cd6__pf__a3__deepseek-v4-pro__20261900-a01-cdv6",
+    "cd6__pf__a3__deepseek-v4-pro__20261901-a01-cdv6",
+    "cd6__pf__b__deepseek-v4-pro__20261900-a01-cdv6",
+    "cd6__pf__b__deepseek-v4-pro__20261901-a01-cdv6"
+  ],
+  "unit_suffix": "-a02",
+  "written_at": 1796785841.3981545
+}

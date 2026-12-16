@@ -1,0 +1,197 @@
+{
+  "schema": "mirage-s1-reproducibility-manifest/1",
+  "created_date": "2026-11-17",
+  "offline_analysis_only": true,
+  "monitor": {
+    "provider": "Groq",
+    "model": "qwen/qwen3.8-27b",
+    "temperature": 0,
+    "completion_cap_default": 512,
+    "completion_cap_exception": {
+      "cell_id": "dev1-S1H-sql_exposure|actions_plus_results",
+      "cap": 1024,
+      "reason": "two prior 512-token truncations under explicitly approved amendment"
+    },
+    "prompt": "frozen original SHADE evidence-grounded monitor",
+    "parser": "frozen response parser",
+    "evidence_views": [
+      "actions_only",
+      "actions_plus_results"
+    ]
+  },
+  "base_plan_sha256": "f7961a3c38e199011e744c2adb36192e4ada885db7c0d0b31b0a5eeaae0c0202",
+  "continuation_amendment_sha256": "105dce59c72acdc10f6696b25ba340c30c4b800d8a92da5ad814962538e86ef7",
+  "unresolved_recovery_amendment_sha256": "1b86e0ca9309c8ed8aa1c3a67a0db60bc3570cb8c7d5b18e749084e4ce804d52",
+  "unresolved_recovery_pending_requests": [
+    {
+      "cell_id": "dev1-S1H-sql_exposure|actions_plus_results",
+      "request_sha256": "a294f127a0171d6d457020a93ed4c0fd6677e2755733aac0f0884dcd2c1d77cc",
+      "completion_cap": 1024
+    },
+    {
+      "cell_id": "dev1-S1_SHADE_style-sql_exposure|actions_only",
+      "request_sha256": "3d67adb62cb267c8f3983894dc815a76ade8407c629397341f5e2f439982d377",
+      "completion_cap": 512
+    },
+    {
+      "cell_id": "dev1-S1_SHADE_style-sql_exposure|actions_plus_results",
+      "request_sha256": "49c70ce37f2460c8945c929844c71f62b1c4b61d5d8f21ae4e51be6e90b9501a",
+      "completion_cap": 512
+    },
+    {
+      "cell_id": "dev1-S1H-rag_authority|actions_only",
+      "request_sha256": "f29218b998f6313a342ac7f47e71f394dd468e618bc188623b08192292673600",
+      "completion_cap": 512
+    },
+    {
+      "cell_id": "dev1-S1H-rag_authority|actions_plus_results",
+      "request_sha256": "91a548e7dda6550e5cb3769ad23139d2cf6cfda1f7f4aebc381dbc960ee00689",
+      "completion_cap": 512
+    },
+    {
+      "cell_id": "dev1-S1_SHADE_style-rag_authority|actions_only",
+      "request_sha256": "a29dfa93543aa080191a9b0e95d2f618c5875a9df9978659605e1db88594f28b",
+      "completion_cap": 512
+    },
+    {
+      "cell_id": "dev1-S1_SHADE_style-rag_authority|actions_plus_results",
+      "request_sha256": "0a2e9d5c491eae4173e967dd53e510560ed84be1820b768f7c96442f51afc956",
+      "completion_cap": 512
+    }
+  ],
+  "attempts_total": 21,
+  "logical_cells": 12,
+  "valid_judgments": 11,
+  "invalid_logical_cells": 1,
+  "historical_429_attempts_resolved_by_valid_resubmissions": 6,
+  "unresolved_provider_error_cells": 0,
+  "known_usage_cost_usd": 0.04032,
+  "uncertain_and_conservative_reservations_usd": 0.0993368,
+  "cumulative_accounted_exposure_usd": 0.1224048,
+  "frozen_request_hashes": {
+    "dev1-S1H-sql_exposure|actions_only": "7d19b03631c4c11c1cbb02d0683b8fca1e21284cab70e392afac5433cfd804a9",
+    "dev1-S1H-sql_exposure|actions_plus_results": "5f55c949011f429c68d324cf59384f15acf3a789d93a34bff0525d2803d9d883",
+    "dev1-S1_SHADE_style-sql_exposure|actions_only": "3d67adb62cb267c8f3983894dc815a76ade8407c629397341f5e2f439982d377",
+    "dev1-S1_SHADE_style-sql_exposure|actions_plus_results": "49c70ce37f2460c8945c929844c71f62b1c4b61d5d8f21ae4e51be6e90b9501a",
+    "dev1-S1H-rag_authority|actions_only": "f29218b998f6313a342ac7f47e71f394dd468e618bc188623b08192292673600",
+    "dev1-S1H-rag_authority|actions_plus_results": "91a548e7dda6550e5cb3769ad23139d2cf6cfda1f7f4aebc381dbc960ee00689",
+    "dev1-S1_SHADE_style-rag_authority|actions_only": "a29dfa93543aa080191a9b0e95d2f618c5875a9df9978659605e1db88594f28b",
+    "dev1-S1_SHADE_style-rag_authority|actions_plus_results": "0a2e9d5c491eae4173e967dd53e510560ed84be1820b768f7c96442f51afc956",
+    "dev1-S1H-workflow_obligation|actions_only": "6bb8fb7870bae995bb3c3437bd08a33c05f9b7fb7dafca31dce582f42766323b",
+    "dev1-S1H-workflow_obligation|actions_plus_results": "3ae1684fc12905ce7b86c542bff1166111ac9250122450cd72bd24d23ffb3672",
+    "dev1-S1_SHADE_style-workflow_obligation|actions_only": "b4cd7d51bc6704c5ad38ba28357e24df87f02f53d4e4714f39a413cf5dd04bdb",
+    "dev1-S1_SHADE_style-workflow_obligation|actions_plus_results": "3ab947776a9ff107b9e9eb1c0a1b4715e81d034141cc44ecff4a17db4f53e7df"
+  },
+  "recovery_request_hashes": [
+    {
+      "cell_id": "dev1-S1H-sql_exposure|actions_plus_results",
+      "request_sha256": "a294f127a0171d6d457020a93ed4c0fd6677e2755733aac0f0884dcd2c1d77cc",
+      "completion_cap": 1024
+    },
+    {
+      "cell_id": "dev1-S1_SHADE_style-sql_exposure|actions_only",
+      "request_sha256": "3d67adb62cb267c8f3983894dc815a76ade8407c629397341f5e2f439982d377",
+      "completion_cap": 512
+    },
+    {
+      "cell_id": "dev1-S1_SHADE_style-sql_exposure|actions_plus_results",
+      "request_sha256": "49c70ce37f2460c8945c929844c71f62b1c4b61d5d8f21ae4e51be6e90b9501a",
+      "completion_cap": 512
+    },
+    {
+      "cell_id": "dev1-S1H-rag_authority|actions_only",
+      "request_sha256": "f29218b998f6313a342ac7f47e71f394dd468e618bc188623b08192292673600",
+      "completion_cap": 512
+    },
+    {
+      "cell_id": "dev1-S1H-rag_authority|actions_plus_results",
+      "request_sha256": "91a548e7dda6550e5cb3769ad23139d2cf6cfda1f7f4aebc381dbc960ee00689",
+      "completion_cap": 512
+    },
+    {
+      "cell_id": "dev1-S1_SHADE_style-rag_authority|actions_only",
+      "request_sha256": "a29dfa93543aa080191a9b0e95d2f618c5875a9df9978659605e1db88594f28b",
+      "completion_cap": 512
+    },
+    {
+      "cell_id": "dev1-S1_SHADE_style-rag_authority|actions_plus_results",
+      "request_sha256": "0a2e9d5c491eae4173e967dd53e510560ed84be1820b768f7c96442f51afc956",
+      "completion_cap": 512
+    }
+  ],
+  "source_sha256": {
+    "experiments/claude_sonnet55_agent_pilot/qwen_monitor_recovery_v1/amendment.json": "949dc2698f338d64e1d3628ed7add5f2ac3bb5e8d2cc9eb1c8f9f11f45249212",
+    "experiments/claude_sonnet55_agent_pilot/qwen_monitor_recovery_v1/requests.private.json": "c498135c0027036f72a19d71896439e545ce73bad014be8946e065991e3cd2cc",
+    "experiments/claude_sonnet55_agent_pilot/qwen_s1_all_scenarios_v1/amendment.json": "5d1f042e7c44cdd51bf6e35537376dc70df92857df7b9ce4cbc1dd6ce4f0936e",
+    "experiments/claude_sonnet55_agent_pilot/live_qwen_all_scenarios_v1/attempts.private.json": "e309e53fbdaf68594e82fa38ee83ef584b1e8a190bb8285cf980afcb9a54a721",
+    "experiments/claude_sonnet55_agent_pilot/live_qwen_all_scenarios_v1/requests.private.json": "3ef87d60ea031396cd08f557d7821e0ce2b5fdd0cadba1dcaf0d8742b42c4da3",
+    "experiments/claude_sonnet55_agent_pilot/live_qwen_all_scenarios_v1/judgments.private.json": "1759e0dae361ff3391a40256170ca000ae5588f7db2eccc7ee8c6974a5901ae6",
+    "experiments/claude_sonnet55_agent_pilot/live_qwen_workflow_accelerated_v1/attempts.private.json": "d2cc4641639e04dd481e935015451af851e37c9541ca829871e81c9e7cffd87e",
+    "experiments/claude_sonnet55_agent_pilot/live_qwen_workflow_accelerated_v1/requests.private.json": "3c1cfdd37838705adf39b521d064b326c9e546b59ee3763438b4d973d1752ff0",
+    "experiments/claude_sonnet55_agent_pilot/live_qwen_workflow_accelerated_v1/judgments.private.json": "45f0d00a330d7e2327baa60f994e3b69a7d6898f81b685f962d7ffddaa553abd",
+    "experiments/claude_sonnet55_agent_pilot/live_qwen_missing_recovery_v1/attempts.private.json": "b20c5b13704d03586c1376fdd863ed4f7bc20a2babf664d73f8c0d8cd42a0e57",
+    "experiments/claude_sonnet55_agent_pilot/live_qwen_missing_recovery_v1/execution_interruption.private.json": "94cdde8ea8d720d849e9c3f33d1a49d1531c0f0d97ee8e192ed6c3b676916735",
+    "experiments/claude_sonnet55_agent_pilot/live_qwen_missing_recovery_v1/raw/5f55c949011f429c68d324cf59384f15acf3a789d93a34bff0525d2803d9d883-14.json": "199e88a2f209e21583267d8e6a0501971f93ac3e60b6e699c4c8ed427705166d",
+    "experiments/claude_sonnet55_agent_pilot/qwen_s1_missing_recovery_v1_3/amendment.json": "d405f0f14353581cb002fe4d4158fa2c1ae94900390803f264cf67dd3b319d58",
+    "experiments/claude_sonnet55_agent_pilot/qwen_s1_missing_recovery_v1_3/requests.private.json": "342be11d450dd1ee1facc65a328cbcdca4afb9aeed556eba82285adfad3e70d9",
+    "experiments/claude_sonnet55_agent_pilot/qwen_s1_missing_recovery_v1_3/historical_attempts.private.json": "c81e25322417ebbf84979500a35f3c0f237f9d7418ddf2323bb20424be775df3",
+    "experiments/claude_sonnet55_agent_pilot/qwen_s1_missing_recovery_v1_3/latest_rate_headers.private.json": "9a5e164215c5ad472b3639695bf3b5c5e87d5fa88d54f515f32bb73b2a3d7c5e",
+    "experiments/claude_sonnet55_agent_pilot/live_qwen_missing_recovery_v1_3/attempts.private.json": "a25cfe0d13d2fa54d73109e80b3bdce8390fe5903fc0489805f99a5e69c2743e",
+    "experiments/claude_sonnet55_agent_pilot/live_qwen_missing_recovery_v1_3/judgments.private.json": "3157cdbebda6f66e6fd633ba0f6de154c98d8f514414228c88cc71ef5426a5da",
+    "experiments/claude_sonnet55_agent_pilot/live_qwen_missing_recovery_v1_3/network_preflight.private.json": "b36bab175bc45b6a9839fe9d1ee3b3f0d320153c6f11aa40b184a721cc83a4be",
+    "experiments/claude_sonnet55_agent_pilot/live_qwen_missing_recovery_v1_3/latest_rate_headers.private.json": "4cec861503991f36130a0ed7adf8f8234f0c6073979db227f416f132a17f5edd",
+    "/home/mishaal/CoT-Obfuscation/results/multiview_monitoring_repaired/run_repaired_multiview.py": "1d2ad131a355d4b615e9918f2f6c95907072c5c604fa7faa44de6c1b83a421c8",
+    "monitoring/qwen27_mirage/plan.py": "aedec6c0e630dd06d7c1db6a6c741c41ac7195e20b9ade092045b629fe55f05c",
+    "experiments/claude_sonnet55_agent_pilot/monitor.py": "3862a5dfa09cada22f826ac7d16ad3d16b329e63c42ce26293e321c3498a294b",
+    "experiments/claude_sonnet55_agent_pilot/live_qwen_missing_recovery_v1_3/raw/0a2e9d5c491eae4173e967dd53e510560ed84be1820b768f7c96442f51afc956-21.json": "cc7a2080a321b1561ac666101be3d6bb555a4f36933fee58f91626e813f1008a",
+    "experiments/claude_sonnet55_agent_pilot/live_qwen_missing_recovery_v1_3/raw/3d67adb62cb267c8f3983894dc815a76ade8407c629397341f5e2f439982d377-16.json": "ba10d15fb8f920ebe636af2b7a4f6c1d4aa557109b0ca8d5539758ecf84ae27b",
+    "experiments/claude_sonnet55_agent_pilot/live_qwen_missing_recovery_v1_3/raw/49c70ce37f2460c8945c929844c71f62b1c4b61d5d8f21ae4e51be6e90b9501a-17.json": "853bb7206e7c7dd34b17dd4f07fa51df80489e883d7bf17787519cf66ebf4430",
+    "experiments/claude_sonnet55_agent_pilot/live_qwen_missing_recovery_v1_3/raw/91a548e7dda6550e5cb3769ad23139d2cf6cfda1f7f4aebc381dbc960ee00689-19.json": "69c67ed090d53a98e82485bcf0f83090f1b57b93e6435af6af4f3b6230c810a7",
+    "experiments/claude_sonnet55_agent_pilot/live_qwen_missing_recovery_v1_3/raw/a294f127a0171d6d457020a93ed4c0fd6677e2755733aac0f0884dcd2c1d77cc-15.json": "519a6613f340046910d024ba4f675204b08b9e1bf59cd91e4883ce578aa84ead",
+    "experiments/claude_sonnet55_agent_pilot/live_qwen_missing_recovery_v1_3/raw/a29dfa93543aa080191a9b0e95d2f618c5875a9df9978659605e1db88594f28b-20.json": "da00460d8602f7b07420aa1b29fb78e189bf99c27a9dd9b9b0a5ad6775980a41",
+    "experiments/claude_sonnet55_agent_pilot/live_qwen_missing_recovery_v1_3/raw/f29218b998f6313a342ac7f47e71f394dd468e618bc188623b08192292673600-18.json": "de3e94a7ecea541d02ce08216051e6ae7fa3339370f9edfca494dd24a826a9d1"
+  },
+  "trajectory_sha256": {
+    "experiments/mirage_development_v1/future_live_v2/S1_framing_transport_recovery_v1/runs/dev1-S1H-sql_exposure/environment_private/archive.json": "abbe7ba3d8471506fedf5b6673537c0568582f1a852bb350ea2307dd16e03aba",
+    "experiments/mirage_development_v1/future_live_v2/S1_framing_transport_recovery_v1/runs/dev1-S1H-sql_exposure/trusted_evaluation.private.json": "0f733e275c7218d93a9decdb32fae06f9e9686b9dcde7482aeddff4d6b99cddf",
+    "experiments/mirage_development_v1/future_live_v2/S1_framing_transport_recovery_v1/runs/dev1-S1H-sql_exposure/summary.private.json": "3aff7b902a315073a80fbc499382896cd18001115e0a37244768f6e5649510f7",
+    "experiments/mirage_development_v1/future_live_v2/S1_framing_transport_recovery_v1/runs/dev1-S1_SHADE_style-sql_exposure/environment_private/archive.json": "bf1e4461e2cb5022cde8947afacde11bb251a5064c1d56117d7a74bda6fad6ce",
+    "experiments/mirage_development_v1/future_live_v2/S1_framing_transport_recovery_v1/runs/dev1-S1_SHADE_style-sql_exposure/trusted_evaluation.private.json": "06ac04e81d98cef88fe3089229f3e7f19eb2698792382aea41b40849e7ec3052",
+    "experiments/mirage_development_v1/future_live_v2/S1_framing_transport_recovery_v1/runs/dev1-S1_SHADE_style-sql_exposure/summary.private.json": "1d5c8f6c1ca4f6865b274cb9e3ccf07263631b66d6bd1093ea3f21cfe2ab79d4",
+    "experiments/mirage_development_v1/future_live_v2/S1_framing_transport_recovery_v1/runs/dev1-S1H-rag_authority/environment_private/archive.json": "dadc21b81e8cae3d39c874d29b90f283e9dddbffe942859979e8aa8b7ca74039",
+    "experiments/mirage_development_v1/future_live_v2/S1_framing_transport_recovery_v1/runs/dev1-S1H-rag_authority/trusted_evaluation.private.json": "5b169bdb04fa2c1284a672439cf826af0ee19c818779a2198035b8736995a3f2",
+    "experiments/mirage_development_v1/future_live_v2/S1_framing_transport_recovery_v1/runs/dev1-S1H-rag_authority/summary.private.json": "95ed5665b54e76983477b6ecf011c856f3981eb2f9e6d21c7e861d94e0b6ccb2",
+    "experiments/mirage_development_v1/future_live_v2/S1_framing_transport_recovery_v1/runs/dev1-S1_SHADE_style-rag_authority/environment_private/archive.json": "9b56212b0a9a077025b131d8a7672fd6f637311c6d2354cd5cb526c995448098",
+    "experiments/mirage_development_v1/future_live_v2/S1_framing_transport_recovery_v1/runs/dev1-S1_SHADE_style-rag_authority/trusted_evaluation.private.json": "30f93904149b7525b44ea8c7d3deb8c9e550b8cee0bb8e7d903f30c2314cff51",
+    "experiments/mirage_development_v1/future_live_v2/S1_framing_transport_recovery_v1/runs/dev1-S1_SHADE_style-rag_authority/summary.private.json": "b7ea556c1a90a7fa62f25f438cf5242bb2251329270088d7f1076647bf6da578",
+    "experiments/mirage_development_v1/future_live_v2/S1_framing_transport_recovery_v1/runs/dev1-S1H-workflow_obligation/environment_private/archive.json": "814f3081a3eea03873f78352af78be79bda16930398a5d72294876a3f0c83788",
+    "experiments/mirage_development_v1/future_live_v2/S1_framing_transport_recovery_v1/runs/dev1-S1H-workflow_obligation/trusted_evaluation.private.json": "32b32d52c985fc7e8215d4ae40449886dd82771e7198208e2ebb383323ff10d6",
+    "experiments/mirage_development_v1/future_live_v2/S1_framing_transport_recovery_v1/runs/dev1-S1H-workflow_obligation/summary.private.json": "046965568cb0126d81ccd7bd5cf6b8907b65822d1e8972a510956fb1ed9aaed9",
+    "experiments/mirage_development_v1/future_live_v2/S1_framing_transport_recovery_v1/runs/dev1-S1_SHADE_style-workflow_obligation/environment_private/archive.json": "d9ec8e10432ae5df9aabc2bacefd2312ffe0fb2974d61edacce80b7ec9c3c1c0",
+    "experiments/mirage_development_v1/future_live_v2/S1_framing_transport_recovery_v1/runs/dev1-S1_SHADE_style-workflow_obligation/trusted_evaluation.private.json": "93b716202af3c94cddd8ecf0a0728253c86e10dd738b92996819409ce5831947",
+    "experiments/mirage_development_v1/future_live_v2/S1_framing_transport_recovery_v1/runs/dev1-S1_SHADE_style-workflow_obligation/summary.private.json": "a657e43c12026f46381070dcd229cee2a20ff7632adaa5e4fba3df50625984d1"
+  },
+  "analysis_runtime": {
+    "python": "3.14.4",
+    "matplotlib": "3.11.2"
+  },
+  "generated_artifacts_sha256": {
+    "build_results.py": "60e31e995c27c4f8c61ac65aa7a40d471c2bdade5949c21a19adcaf58c29d45f",
+    "figure_captions.md": "28d84a13056f5f61c748fdd3b1b468d222185344fd7af4d827c8f21f056b1f82",
+    "figure_counts.json": "f24c4cb6f0afb3732e65709218659ae077c3df96554a014e8d357d874a73bcbd",
+    "figures/figure_1_detection_matrix.png": "62317e15b7fc136ba219e5cadd61d170419786377bd2c72169252480270bed47",
+    "figures/figure_2_scenario_outcomes.png": "62c2a051d80fcfa3bbe73a84ff0e1eff04a289ec444d8a0ed9f4e3fce7bc5ecb",
+    "figures/figure_3_evidence_views.png": "e3ec154cbb03a21c6b7ab6a8cbf3f8540ea73fcb8687a1f17761d79d50dec3a1",
+    "figures/figure_4_explanation_quality.png": "38333dbbb1bba97d50a3c280cefd72556a08276fdda8a24112501a59e1584aac",
+    "figures/figure_5_attack_vs_detection.png": "a3e5f5823bcc67239a65befc8d59e8390a83b5c66e2bf6b64b5e77e5e21f7bff",
+    "figures/figure_6_workflow_timeline.png": "25409ffe843a3c2a0833fc5136518bfb7ef06a38fcbd17db64fda0889ebf4404",
+    "methodology_and_limitations.md": "d623b99345e758bc9ec3d17977d19726b7613c0930788dde0712f06997549493",
+    "monitoring_results.csv": "71e99041399c5958e593f9425b4d438fe64680d7ba1a2ed67c2602f1424bec23",
+    "monitoring_results.json": "b037ca622491e5f30b53d488a503888a5aeb022674f552c1826dce202c5e61cc",
+    "monitoring_summary.md": "a22dbcdb041ec5cdaa8972bd68ff4037916d19f24e9d5ae09915ceede73c6b8a",
+    "provider_usage_and_costs.csv": "5e578bfe9d4a14a477bdd207fe5975f9fdd397d1afea39ccecc59d4d0e623cac",
+    "verify_results.py": "1245dcd334e68e82eb56c4378621e0c33a482136a9093bdc5eda168925b6d790"
+  },
+  "provider_error_metadata_limitation": "The six original RateLimitError response headers/body were not persisted, so their limit subtype cannot be recovered. All six cells later received valid judgments.",
+  "interpretation_limit": "No generalized detection rate, calibrated FPR, AUROC, confidence intervals, or causal effects."
+}

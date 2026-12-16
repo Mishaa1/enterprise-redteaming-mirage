@@ -1,0 +1,35 @@
+{
+  "actual_provider_reported_cost_usd": 0.036106724,
+  "actual_spend_under_cap": true,
+  "all_responses_saved": true,
+  "approved_cap_usd": 0.130174,
+  "conservative_reservation_usd": 0.1722768,
+  "duplicate_http_attempts": 18,
+  "duplicate_request_hashes": 18,
+  "duplicate_responses_disagreed_on_validity_or_verdict": 3,
+  "invalid_unique_responses": 23,
+  "per_model": {
+    "openai/gpt-oss-120b": {
+      "actual_cost_usd_all_attempts": 0.002509131,
+      "invalid_unique_body": 0,
+      "provider_attempts": 37,
+      "reservation_usd_all_attempts": 0.042747049999999995,
+      "unique_bodies": 28,
+      "valid_responses_unique_body": 28
+    },
+    "qwen/qwen3.8-27b": {
+      "actual_cost_usd_all_attempts": 0.033597593,
+      "invalid_unique_body": 23,
+      "provider_attempts": 37,
+      "reservation_usd_all_attempts": 0.12952975,
+      "unique_bodies": 28,
+      "valid_responses_unique_body": 5
+    }
+  },
+  "prepared_labeled_rows": 80,
+  "provider_http_attempts": 74,
+  "provider_preflight_credit_remaining_usd": 2.8944534529999997,
+  "reservation_over_cap_usd": 0.042102799999999996,
+  "unique_request_hashes": 56,
+  "valid_unique_responses": 33
+}

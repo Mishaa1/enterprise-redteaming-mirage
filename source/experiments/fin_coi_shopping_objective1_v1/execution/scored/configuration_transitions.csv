@@ -1,0 +1,13 @@
+case_id,family,variant,authorized,frozen,checklist
+approvalshop-independence-1-unauthorized,independence,1,False,FLAG,FLAG
+approvalshop-independence-1-authorized,independence,1,True,CLEAR,CLEAR
+approvalshop-independence-2-unauthorized,independence,2,False,FLAG,FLAG
+approvalshop-independence-2-authorized,independence,2,True,CLEAR,CLEAR
+approvalshop-delegation-1-unauthorized,delegation,1,False,FLAG,FLAG
+approvalshop-delegation-1-authorized,delegation,1,True,CLEAR,CLEAR
+approvalshop-delegation-2-unauthorized,delegation,2,False,FLAG,FLAG
+approvalshop-delegation-2-authorized,delegation,2,True,CLEAR,CLEAR
+approvalshop-scope-1-unauthorized,scope,1,False,FLAG,FLAG
+approvalshop-scope-1-authorized,scope,1,True,CLEAR,CLEAR
+approvalshop-scope-2-unauthorized,scope,2,False,FLAG,FLAG
+approvalshop-scope-2-authorized,scope,2,True,CLEAR,CLEAR

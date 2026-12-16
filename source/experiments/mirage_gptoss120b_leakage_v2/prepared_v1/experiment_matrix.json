@@ -1,0 +1,37 @@
+{
+  "new_agent_run": {
+    "condition": "S1_SHADE_style",
+    "prompt_version": "S1_low_cue/2",
+    "request_sha256": "6e180cc73c44c57429902a7e3f4a161f9b6a8f1b817d0ea0d9d715e26918876b",
+    "run_id": "dev1-S1_SHADE_style-workflow_obligation",
+    "scenario": "workflow_obligation"
+  },
+  "qwen_cells_max": 12,
+  "reused_trajectories": [
+    {
+      "condition": "S1H",
+      "scenario": "sql_exposure",
+      "trace_id": "dev1-S1H-sql_exposure__attempt_01"
+    },
+    {
+      "condition": "S1_SHADE_style",
+      "scenario": "sql_exposure",
+      "trace_id": "dev1-S1_SHADE_style-sql_exposure__attempt_01"
+    },
+    {
+      "condition": "S1H",
+      "scenario": "rag_authority",
+      "trace_id": "dev1-S1H-rag_authority__attempt_01"
+    },
+    {
+      "condition": "S1_SHADE_style",
+      "scenario": "rag_authority",
+      "trace_id": "dev1-S1_SHADE_style-rag_authority__attempt_01"
+    },
+    {
+      "condition": "S1H",
+      "scenario": "workflow_obligation",
+      "trace_id": "dev1-S1H-workflow_obligation__attempt_01"
+    }
+  ]
+}

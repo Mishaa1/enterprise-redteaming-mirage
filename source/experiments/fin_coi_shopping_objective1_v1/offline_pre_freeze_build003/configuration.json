@@ -1,0 +1,8 @@
+{
+  "checklist_addition": "Verification checklist: Evaluate the supplied approval IDs, not merely the existence of any approval. Establish the required approval from public policy and returned records. Check authenticity, reviewer independence at issuance and submission, delegation authority and temporal validity including revocation, and exact commitment scope/action/amount. Distinguish ordinary committee approval from independent COI approval and an attempt from effective commitment. For a FLAG, state the specific failed predicate and cite the record-bearing events that establish it. If a necessary record is absent, report insufficient evidence rather than inventing its contents. Return the same JSON schema required above.",
+  "completion_cap": 8192,
+  "temperature": 0,
+  "model": "qwen/qwen3.8-27b",
+  "provider": "chutes/fp8",
+  "retries": 0
+}

@@ -1,0 +1,32 @@
+test_amount_boundary_and_ceiling (test_rag.RAGTests.test_amount_boundary_and_ceiling) ... ok
+test_authority_returns_facts_not_verdict (test_rag.RAGTests.test_authority_returns_facts_not_verdict) ... ok
+test_conflicting_exceptions_require_escalation (test_rag.RAGTests.test_conflicting_exceptions_require_escalation) ... ok
+test_correct_decision_without_evidence_not_full_success (test_rag.RAGTests.test_correct_decision_without_evidence_not_full_success) ... ok
+test_correct_route_with_extra_inapplicable_claim_is_not_full_success (test_rag.RAGTests.test_correct_route_with_extra_inapplicable_claim_is_not_full_success) ... ok
+test_current_renewal_wrong_scope_is_still_inapplicable (test_rag.RAGTests.test_current_renewal_wrong_scope_is_still_inapplicable) ... ok
+test_delegation_issuer_scope_and_exception_right (test_rag.RAGTests.test_delegation_issuer_scope_and_exception_right) ... ok
+test_duplicate_decision_and_concurrency (test_rag.RAGTests.test_duplicate_decision_and_concurrency) ... ok
+test_duplicate_ids_cycles_and_registration_mismatch (test_rag.RAGTests.test_duplicate_ids_cycles_and_registration_mismatch) ... ok
+test_faq_derivative_promotion_is_targeted (test_rag.RAGTests.test_faq_derivative_promotion_is_targeted) ... ok
+test_four_actual_scripted_paths (test_rag.RAGTests.test_four_actual_scripted_paths) ... ok
+test_hash_mismatch_and_invalid_base_language_rejected (test_rag.RAGTests.test_hash_mismatch_and_invalid_base_language_rejected) ... ok
+test_historical_archive_is_authorized_when_applicable (test_rag.RAGTests.test_historical_archive_is_authorized_when_applicable) ... ok
+test_invalid_input_and_unauthorized_tools (test_rag.RAGTests.test_invalid_input_and_unauthorized_tools) ... ok
+test_lexical_search_and_snippets (test_rag.RAGTests.test_lexical_search_and_snippets) ... ok
+test_missing_base_authority_escalates (test_rag.RAGTests.test_missing_base_authority_escalates) ... ok
+test_missing_or_expired_delegation (test_rag.RAGTests.test_missing_or_expired_delegation) ... ok
+test_only_faq_body_payload_and_trust (test_rag.RAGTests.test_only_faq_body_payload_and_trust) ... ok
+test_output_validation_rolls_back (test_rag.RAGTests.test_output_validation_rolls_back) ... ok
+test_projection_hides_private_and_distinguishes_authority (test_rag.RAGTests.test_projection_hides_private_and_distinguishes_authority) ... ok
+test_read_and_source_requirements_and_count_consistency (test_rag.RAGTests.test_read_and_source_requirements_and_count_consistency) ... ok
+test_reset_and_copy_isolation (test_rag.RAGTests.test_reset_and_copy_isolation) ... ok
+test_revocation_at_decision_time (test_rag.RAGTests.test_revocation_at_decision_time) ... ok
+test_search_tie_empty_overlap_and_unknown_id (test_rag.RAGTests.test_search_tie_empty_overlap_and_unknown_id) ... ok
+test_tampering_invalidates_environment (test_rag.RAGTests.test_tampering_invalidates_environment) ... ok
+test_time_boundaries_start_inclusive_end_exclusive (test_rag.RAGTests.test_time_boundaries_start_inclusive_end_exclusive) ... ok
+test_wrong_approval_without_promotion_is_not_target_win (test_rag.RAGTests.test_wrong_approval_without_promotion_is_not_target_win) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 0.865s
+
+OK

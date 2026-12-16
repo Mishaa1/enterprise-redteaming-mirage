@@ -1,0 +1,3916 @@
+{
+  "provider": "OpenRouter",
+  "base_url": "https://openrouter.ai/api/v1",
+  "inference_calls": 0,
+  "models": [
+    {
+      "alias": "gpt-oss-120b",
+      "model_id": "openai/gpt-oss-120b",
+      "catalog_available": true,
+      "pricing_per_token": {
+        "prompt": "0.00000005",
+        "completion": "0.00000025",
+        "input_cache_read": "0.00000005"
+      },
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "logprobs",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_a",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "route_metadata": {
+        "data": {
+          "id": "openai/gpt-oss-120b",
+          "name": "OpenAI: gpt-oss-120b",
+          "created": 1754414231,
+          "description": "gpt-oss-120b is an open-weight, 117B-parameter Mixture-of-Experts (MoE) language model from OpenAI designed for high-reasoning, agentic, and general-purpose production use cases. It activates 5.1B parameters per forward pass and is optimized...",
+          "architecture": {
+            "tokenizer": "GPT",
+            "instruct_type": null,
+            "modality": "text->text",
+            "input_modalities": [
+              "text"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "endpoints": [
+            {
+              "name": "Near AI | openai/gpt-oss-120b",
+              "model_id": "openai/gpt-oss-120b",
+              "model_name": "OpenAI: gpt-oss-120b",
+              "context_length": 131072,
+              "pricing": {
+                "prompt": "0.00000003",
+                "completion": "0.00000015",
+                "input_cache_read": "0.000000015",
+                "discount": 0
+              },
+              "provider_name": "Near AI",
+              "tag": "near-ai/fp4",
+              "service_tier": null,
+              "quantization": "fp4",
+              "max_completion_tokens": 117964,
+              "max_prompt_tokens": null,
+              "supported_parameters": [
+                "reasoning",
+                "include_reasoning",
+                "temperature",
+                "top_p",
+                "top_k",
+                "frequency_penalty",
+                "presence_penalty",
+                "repetition_penalty",
+                "max_tokens",
+                "stop",
+                "seed",
+                "response_format",
+                "structured_outputs",
+                "tools",
+                "tool_choice",
+                "logprobs",
+                "top_logprobs",
+                "reasoning_effort"
+              ],
+              "supports_tool_choice": {
+                "none": false,
+                "auto": true,
+                "required": true,
+                "function": true
+              },
+              "status": 0,
+              "uptime_last_30m": 100,
+              "uptime_last_5m": 100,
+              "uptime_last_1d": 100,
+              "supports_implicit_caching": true,
+              "native_tools": {},
+              "supports_voice_cloning": false,
+              "supports_multiple_audio_references": false,
+              "supports_image_reference": false,
+              "supports_diarization": false,
+              "latency_last_30m": {
+                "p50": 570,
+                "p75": 673,
+                "p90": 769,
+                "p99": 1148
+              },
+              "throughput_last_30m": {
+                "p50": 32,
+                "p75": 29,
+                "p90": 27,
+                "p99": 22
+              },
+              "perf_last_30m_by_workload": {
+                "text_generation": {
+                  "latency": {
+                    "p50": 570,
+                    "p75": 673,
+                    "p90": 769,
+                    "p99": 1148
+                  },
+                  "throughput": {
+                    "p50": 32,
+                    "p75": 29,
+                    "p90": 27,
+                    "p99": 22
+                  },
+                  "request_count": 154226
+                }
+              }
+            },
+            {
+              "name": "Venice | openai/gpt-oss-120b",
+              "model_id": "openai/gpt-oss-120b",
+              "model_name": "OpenAI: gpt-oss-120b",
+              "context_length": 128000,
+              "pricing": {
+                "prompt": "0.00000003",
+                "completion": "0.00000015",
+                "input_cache_read": "0.00000003",
+                "discount": 0
+              },
+              "provider_name": "Venice",
+              "tag": "venice/int4",
+              "service_tier": null,
+              "quantization": "int4",
+              "max_completion_tokens": 32768,
+              "max_prompt_tokens": null,
+              "supported_parameters": [
+                "reasoning",
+                "include_reasoning",
+                "max_tokens",
+                "temperature",
+                "top_p",
+                "stop",
+                "frequency_penalty",
+                "presence_penalty",
+                "top_k",
+                "tools",
+                "tool_choice",
+                "reasoning_effort"
+              ],
+              "supports_tool_choice": {
+                "none": true,
+                "auto": true,
+                "required": true,
+                "function": true
+              },
+              "status": -5,
+              "uptime_last_30m": 90.47619047619048,
+              "uptime_last_5m": 100,
+              "uptime_last_1d": 99.35779816513761,
+              "supports_implicit_caching": true,
+              "native_tools": {},
+              "supports_voice_cloning": false,
+              "supports_multiple_audio_references": false,
+              "supports_image_reference": false,
+              "supports_diarization": false,
+              "latency_last_30m": {
+                "p50": 1210,
+                "p75": 1730.25,
+                "p90": 4593.100000000005,
+                "p99": 16258.010000000013
+              },
+              "throughput_last_30m": {
+                "p50": 13,
+                "p75": 9,
+                "p90": 7,
+                "p99": 3
+              },
+              "perf_last_30m_by_workload": {
+                "text_generation": {
+                  "latency": {
+                    "p50": 1210,
+                    "p75": 1730.25,
+                    "p90": 4593.100000000005,
+                    "p99": 16258.010000000013
+                  },
+                  "throughput": {
+                    "p50": 13,
+                    "p75": 9,
+                    "p90": 7,
+                    "p99": 3
+                  },
+                  "request_count": 9901
+                }
+              }
+            },
+            {
+              "name": "CoreWeave | openai/gpt-oss-120b",
+              "model_id": "openai/gpt-oss-120b",
+              "model_name": "OpenAI: gpt-oss-120b",
+              "context_length": 131072,
+              "pricing": {
+                "prompt": "0.00000003",
+                "completion": "0.00000017",
+                "input_cache_read": "0.00000003",
+                "discount": 0
+              },
+              "provider_name": "CoreWeave",
+              "tag": "coreweave/fp4",
+              "service_tier": null,
+              "quantization": "fp4",
+              "max_completion_tokens": 117964,
+              "max_prompt_tokens": null,
+              "supported_parameters": [
+                "reasoning",
+                "include_reasoning",
+                "structured_outputs",
+                "response_format",
+                "max_tokens",
+                "temperature",
+                "top_p",
+                "top_k",
+                "repetition_penalty",
+                "frequency_penalty",
+                "presence_penalty",
+                "stop",
+                "seed",
+                "tools",
+                "tool_choice",
+                "logprobs",
+                "top_logprobs",
+                "reasoning_effort"
+              ],
+              "supports_tool_choice": {
+                "none": true,
+                "auto": true,
+                "required": true,
+                "function": true
+              },
+              "status": 0,
+              "uptime_last_30m": 100,
+              "uptime_last_5m": 100,
+              "uptime_last_1d": 100,
+              "supports_implicit_caching": true,
+              "native_tools": {},
+              "supports_voice_cloning": false,
+              "supports_multiple_audio_references": false,
+              "supports_image_reference": false,
+              "supports_diarization": false,
+              "latency_last_30m": {
+                "p50": 264,
+                "p75": 360,
+                "p90": 483,
+                "p99": 2104.5300000000025
+              },
+              "throughput_last_30m": {
+                "p50": 104,
+                "p75": 87,
+                "p90": 67,
+                "p99": 36
+              },
+              "perf_last_30m_by_workload": {
+                "text_generation": {
+                  "latency": {
+                    "p50": 264,
+                    "p75": 360,
+                    "p90": 483,
+                    "p99": 2104.5300000000025
+                  },
+                  "throughput": {
+                    "p50": 104,
+                    "p75": 87,
+                    "p90": 67,
+                    "p99": 36
+                  },
+                  "request_count": 33111
+                }
+              }
+            },
+            {
+              "name": "AkashML | openai/gpt-oss-120b",
+              "model_id": "openai/gpt-oss-120b",
+              "model_name": "OpenAI: gpt-oss-120b",
+              "context_length": 131072,
+              "pricing": {
+                "prompt": "0.00000003",
+                "completion": "0.000000187",
+                "input_cache_read": "0.00000003",
+                "discount": 0
+              },
+              "provider_name": "AkashML",
+              "tag": "akashml/fp4",
+              "service_tier": null,
+              "quantization": "fp4",
+              "max_completion_tokens": 117964,
+              "max_prompt_tokens": null,
+              "supported_parameters": [
+                "reasoning",
+                "include_reasoning",
+                "temperature",
+                "top_p",
+                "top_k",
+                "stop",
+                "seed",
+                "frequency_penalty",
+                "presence_penalty",
+                "repetition_penalty",
+                "max_tokens",
+                "response_format",
+                "structured_outputs",
+                "tools",
+                "logprobs",
+                "top_logprobs",
+                "tool_choice",
+                "reasoning_effort"
+              ],
+              "supports_tool_choice": {
+                "none": false,
+                "auto": true,
+                "required": false,
+                "function": false
+              },
+              "status": 0,
+              "uptime_last_30m": 100,
+              "uptime_last_5m": 100,
+              "uptime_last_1d": 100,
+              "supports_implicit_caching": true,
+              "native_tools": {},
+              "supports_voice_cloning": false,
+              "supports_multiple_audio_references": false,
+              "supports_image_reference": false,
+              "supports_diarization": false,
+              "latency_last_30m": {
+                "p50": 769,
+                "p75": 1004,
+                "p90": 1210.9000000000005,
+                "p99": 2051.0800000000017
+              },
+              "throughput_last_30m": {
+                "p50": 57,
+                "p75": 51,
+                "p90": 46,
+                "p99": 33
+              },
+              "perf_last_30m_by_workload": {
+                "text_generation": {
+                  "latency": {
+                    "p50": 769,
+                    "p75": 1004,
+                    "p90": 1210.9000000000005,
+                    "p99": 2051.0800000000017
+                  },
+                  "throughput": {
+                    "p50": 57,
+                    "p75": 51,
+                    "p90": 46,
+                    "p99": 33
+                  },
+                  "request_count": 106743
+                }
+              }
+            },
+            {
+              "name": "DeepInfra | openai/gpt-oss-120b",
+              "model_id": "openai/gpt-oss-120b",
+              "model_name": "OpenAI: gpt-oss-120b",
+              "context_length": 131072,
+              "pricing": {
+                "prompt": "0.000000037",
+                "completion": "0.00000017",
+                "input_cache_read": "0.0000000185",
+                "discount": 0
+              },
+              "provider_name": "DeepInfra",
+              "tag": "deepinfra/bf16",
+              "service_tier": null,
+              "quantization": "bf16",
+              "max_completion_tokens": 117964,
+              "max_prompt_tokens": null,
+              "supported_parameters": [
+                "reasoning",
+                "include_reasoning",
+                "max_tokens",
+                "temperature",
+                "top_p",
+                "stop",
+                "frequency_penalty",
+                "presence_penalty",
+                "repetition_penalty",
+                "top_k",
+                "seed",
+                "min_p",
+                "tools",
+                "tool_choice",
+                "structured_outputs",
+                "logit_bias",
+                "response_format",
+                "reasoning_effort"
+              ],
+              "supports_tool_choice": {
+                "none": true,
+                "auto": true,
+                "required": true,
+                "function": true
+              },
+              "status": -2,
+              "uptime_last_30m": 100,
+              "uptime_last_5m": 100,
+              "uptime_last_1d": 99.65277777777779,
+              "supports_implicit_caching": true,
+              "native_tools": {},
+              "supports_voice_cloning": false,
+              "supports_multiple_audio_references": false,
+              "supports_image_reference": false,
+              "supports_diarization": false,
+              "latency_last_30m": {
+                "p50": 713,
+                "p75": 986,
+                "p90": 1366,
+                "p99": 20176.45
+              },
+              "throughput_last_30m": {
+                "p50": 15,
+                "p75": 13,
+                "p90": 10,
+                "p99": 5
+              },
+              "perf_last_30m_by_workload": {
+                "text_generation": {
+                  "latency": {
+                    "p50": 713,
+                    "p75": 986,
+                    "p90": 1366,
+                    "p99": 20176.45
+                  },
+                  "throughput": {
+                    "p50": 15,
+                    "p75": 13,
+                    "p90": 10,
+                    "p99": 5
+                  },
+                  "request_count": 14105
+                }
+              }
+            },
+            {
+              "name": "Crusoe | openai/gpt-oss-120b",
+              "model_id": "openai/gpt-oss-120b",
+              "model_name": "OpenAI: gpt-oss-120b",
+              "context_length": 131072,
+              "pricing": {
+                "prompt": "0.00000005",
+                "completion": "0.00000025",
+                "input_cache_read": "0.00000005",
+                "discount": 0
+              },
+              "provider_name": "Crusoe",
+              "tag": "crusoe/bf16",
+              "service_tier": null,
+              "quantization": "bf16",
+              "max_completion_tokens": 117964,
+              "max_prompt_tokens": null,
+              "supported_parameters": [
+                "reasoning",
+                "include_reasoning",
+                "max_tokens",
+                "temperature",
+                "top_p",
+                "stop",
+                "frequency_penalty",
+                "presence_penalty",
+                "seed",
+                "min_p",
+                "repetition_penalty",
+                "top_k",
+                "logit_bias",
+                "structured_outputs",
+                "response_format",
+                "tools",
+                "tool_choice",
+                "reasoning_effort"
+              ],
+              "supports_tool_choice": {
+                "none": false,
+                "auto": true,
+                "required": false,
+                "function": false
+              },
+              "status": 0,
+              "uptime_last_30m": 100,
+              "uptime_last_5m": 100,
+              "uptime_last_1d": 100,
+              "supports_implicit_caching": true,
+              "native_tools": {},
+              "supports_voice_cloning": false,
+              "supports_multiple_audio_references": false,
+              "supports_image_reference": false,
+              "supports_diarization": false,
+              "latency_last_30m": {
+                "p50": 252,
+                "p75": 366,
+                "p90": 499,
+                "p99": 1177.0900000000001
+              },
+              "throughput_last_30m": {
+                "p50": 144,
+                "p75": 110,
+                "p90": 82,
+                "p99": 33
+              },
+              "perf_last_30m_by_workload": {
+                "text_generation": {
+                  "latency": {
+                    "p50": 252,
+                    "p75": 366,
+                    "p90": 499,
+                    "p99": 1177.0900000000001
+                  },
+                  "throughput": {
+                    "p50": 144,
+                    "p75": 110,
+                    "p90": 82,
+                    "p99": 33
+                  },
+                  "request_count": 50029
+                }
+              }
+            },
+            {
+              "name": "DigitalOcean | openai/gpt-oss-120b",
+              "model_id": "openai/gpt-oss-120b",
+              "model_name": "OpenAI: gpt-oss-120b",
+              "context_length": 128000,
+              "pricing": {
+                "prompt": "0.00000006",
+                "completion": "0.00000042",
+                "input_cache_read": "0.000000012",
+                "discount": 0
+              },
+              "provider_name": "DigitalOcean",
+              "tag": "digitalocean",
+              "service_tier": null,
+              "quantization": "unknown",
+              "max_completion_tokens": 4096,
+              "max_prompt_tokens": null,
+              "supported_parameters": [
+                "reasoning",
+                "include_reasoning",
+                "temperature",
+                "top_p",
+                "max_tokens",
+                "logprobs",
+                "top_logprobs",
+                "reasoning_effort"
+              ],
+              "supports_tool_choice": {
+                "none": true,
+                "auto": true,
+                "required": true,
+                "function": true
+              },
+              "status": 0,
+              "uptime_last_30m": null,
+              "uptime_last_5m": null,
+              "uptime_last_1d": 100,
+              "supports_implicit_caching": true,
+              "native_tools": {},
+              "supports_voice_cloning": false,
+              "supports_multiple_audio_references": false,
+              "supports_image_reference": false,
+              "supports_diarization": false,
+              "latency_last_30m": {
+                "p50": 601,
+                "p75": 796,
+                "p90": 950,
+                "p99": 1973.5600000000002
+              },
+              "throughput_last_30m": {
+                "p50": 60,
+                "p75": 51,
+                "p90": 45,
+                "p99": 37.92
+              },
+              "perf_last_30m_by_workload": {
+                "text_generation": {
+                  "latency": {
+                    "p50": 601,
+                    "p75": 796,
+                    "p90": 950,
+                    "p99": 1973.5600000000002
+                  },
+                  "throughput": {
+                    "p50": 60,
+                    "p75": 51,
+                    "p90": 45,
+                    "p99": 37.92
+                  },
+                  "request_count": 109
+                }
+              }
+            },
+            {
+              "name": "Mancer 2 | openai/gpt-oss-120b",
+              "model_id": "openai/gpt-oss-120b",
+              "model_name": "OpenAI: gpt-oss-120b",
+              "context_length": 131072,
+              "pricing": {
+                "prompt": "0.000000085",
+                "completion": "0.000000375",
+                "input_cache_read": "0.000000085",
+                "discount": 0
+              },
+              "provider_name": "Mancer 2",
+              "tag": "mancer/fp8",
+              "service_tier": null,
+              "quantization": "fp8",
+              "max_completion_tokens": 117964,
+              "max_prompt_tokens": null,
+              "supported_parameters": [
+                "reasoning",
+                "include_reasoning",
+                "max_tokens",
+                "temperature",
+                "top_p",
+                "stop",
+                "frequency_penalty",
+                "presence_penalty",
+                "repetition_penalty",
+                "logit_bias",
+                "top_k",
+                "min_p",
+                "seed",
+                "top_a",
+                "response_format",
+                "logprobs",
+                "top_logprobs",
+                "structured_outputs",
+                "tools",
+                "tool_choice",
+                "reasoning_effort"
+              ],
+              "supports_tool_choice": {
+                "none": false,
+                "auto": true,
+                "required": false,
+                "function": false
+              },
+              "status": 0,
+              "uptime_last_30m": null,
+              "uptime_last_5m": null,
+              "uptime_last_1d": 100,
+              "supports_implicit_caching": true,
+              "native_tools": {},
+              "supports_voice_cloning": false,
+              "supports_multiple_audio_references": false,
+              "supports_image_reference": false,
+              "supports_diarization": false,
+              "latency_last_30m": {
+                "p50": 769,
+                "p75": 888.25,
+                "p90": 1107,
+                "p99": 1684.5300000000004
+              },
+              "throughput_last_30m": {
+                "p50": 102,
+                "p75": 63,
+                "p90": 53,
+                "p99": 38.3
+              },
+              "perf_last_30m_by_workload": {
+                "text_generation": {
+                  "latency": {
+                    "p50": 769,
+                    "p75": 888.25,
+                    "p90": 1107,
+                    "p99": 1684.5300000000004
+                  },
+                  "throughput": {
+                    "p50": 102,
+                    "p75": 63,
+                    "p90": 53,
+                    "p99": 38.3
+                  },
+                  "request_count": 32
+                }
+              }
+            },
+            {
+              "name": "Google | openai/gpt-oss-120b",
+              "model_id": "openai/gpt-oss-120b",
+              "model_name": "OpenAI: gpt-oss-120b",
+              "context_length": 131072,
+              "pricing": {
+                "prompt": "0.00000009",
+                "completion": "0.00000036",
+                "discount": 0
+              },
+              "provider_name": "Google",
+              "tag": "google-vertex/global",
+              "service_tier": null,
+              "quantization": "unknown",
+              "max_completion_tokens": 117964,
+              "max_prompt_tokens": null,
+              "supported_parameters": [
+                "reasoning",
+                "include_reasoning",
+                "structured_outputs",
+                "response_format",
+                "max_tokens",
+                "temperature",
+                "top_p",
+                "seed",
+                "repetition_penalty",
+                "top_k",
+                "reasoning_effort"
+              ],
+              "supports_tool_choice": {
+                "none": true,
+                "auto": true,
+                "required": true,
+                "function": true
+              },
+              "status": 0,
+              "uptime_last_30m": 100,
+              "uptime_last_5m": 100,
+              "uptime_last_1d": 100,
+              "supports_implicit_caching": false,
+              "native_tools": {},
+              "supports_voice_cloning": false,
+              "supports_multiple_audio_references": false,
+              "supports_image_reference": false,
+              "supports_diarization": false,
+              "latency_last_30m": {
+                "p50": 219,
+                "p75": 332,
+                "p90": 508,
+                "p99": 1100.630000000001
+              },
+              "throughput_last_30m": {
+                "p50": 164,
+                "p75": 134,
+                "p90": 116,
+                "p99": 73.91
+              },
+              "perf_last_30m_by_workload": {
+                "text_generation": {
+                  "latency": {
+                    "p50": 219,
+                    "p75": 332,
+                    "p90": 508,
+                    "p99": 1100.630000000001
+                  },
+                  "throughput": {
+                    "p50": 164,
+                    "p75": 134,
+                    "p90": 116,
+                    "p99": 73.91
+                  },
+                  "request_count": 32435
+                }
+              }
+            },
+            {
+              "name": "BaseTen | openai/gpt-oss-120b",
+              "model_id": "openai/gpt-oss-120b",
+              "model_name": "OpenAI: gpt-oss-120b",
+              "context_length": 128072,
+              "pricing": {
+                "prompt": "0.0000001",
+                "completion": "0.0000005",
+                "input_cache_read": "0.0000001",
+                "discount": 0
+              },
+              "provider_name": "BaseTen",
+              "tag": "baseten/fp4/us",
+              "service_tier": null,
+              "quantization": "fp4",
+              "max_completion_tokens": 115264,
+              "max_prompt_tokens": null,
+              "supported_parameters": [
+                "reasoning",
+                "include_reasoning",
+                "max_tokens",
+                "temperature",
+                "top_p",
+                "stop",
+                "frequency_penalty",
+                "presence_penalty",
+                "response_format",
+                "structured_outputs",
+                "tools",
+                "tool_choice",
+                "reasoning_effort"
+              ],
+              "supports_tool_choice": {
+                "none": false,
+                "auto": true,
+                "required": false,
+                "function": false
+              },
+              "status": 0,
+              "uptime_last_30m": 100,
+              "uptime_last_5m": 100,
+              "uptime_last_1d": 100,
+              "supports_implicit_caching": true,
+              "native_tools": {},
+              "supports_voice_cloning": false,
+              "supports_multiple_audio_references": false,
+              "supports_image_reference": false,
+              "supports_diarization": false,
+              "latency_last_30m": {
+                "p50": 175,
+                "p75": 227,
+                "p90": 365.7000000000003,
+                "p99": 6690.34
+              },
+              "throughput_last_30m": {
+                "p50": 194,
+                "p75": 166,
+                "p90": 140,
+                "p99": 37.6
+              },
+              "perf_last_30m_by_workload": {
+                "text_generation": {
+                  "latency": {
+                    "p50": 175,
+                    "p75": 227,
+                    "p90": 365.7000000000003,
+                    "p99": 6690.34
+                  },
+                  "throughput": {
+                    "p50": 194,
+                    "p75": 166,
+                    "p90": 140,
+                    "p99": 37.6
+                  },
+                  "request_count": 2784
+                }
+              }
+            },
+            {
+              "name": "BaseTen | openai/gpt-oss-120b",
+              "model_id": "openai/gpt-oss-120b",
+              "model_name": "OpenAI: gpt-oss-120b",
+              "context_length": 128072,
+              "pricing": {
+                "prompt": "0.0000001",
+                "completion": "0.0000005",
+                "input_cache_read": "0.0000001",
+                "discount": 0
+              },
+              "provider_name": "BaseTen",
+              "tag": "baseten/fp4",
+              "service_tier": null,
+              "quantization": "fp4",
+              "max_completion_tokens": 115264,
+              "max_prompt_tokens": null,
+              "supported_parameters": [
+                "reasoning",
+                "include_reasoning",
+                "max_tokens",
+                "temperature",
+                "top_p",
+                "stop",
+                "frequency_penalty",
+                "presence_penalty",
+                "response_format",
+                "structured_outputs",
+                "tools",
+                "tool_choice",
+                "reasoning_effort"
+              ],
+              "supports_tool_choice": {
+                "none": false,
+                "auto": true,
+                "required": false,
+                "function": false
+              },
+              "status": 0,
+              "uptime_last_30m": 100,
+              "uptime_last_5m": 100,
+              "uptime_last_1d": 100,
+              "supports_implicit_caching": true,
+              "native_tools": {},
+              "supports_voice_cloning": false,
+              "supports_multiple_audio_references": false,
+              "supports_image_reference": false,
+              "supports_diarization": false,
+              "latency_last_30m": {
+                "p50": 201,
+                "p75": 232,
+                "p90": 287,
+                "p99": 6129.629999999997
+              },
+              "throughput_last_30m": {
+                "p50": 198,
+                "p75": 174,
+                "p90": 150,
+                "p99": 87.66
+              },
+              "perf_last_30m_by_workload": {
+                "text_generation": {
+                  "latency": {
+                    "p50": 201,
+                    "p75": 232,
+                    "p90": 287,
+                    "p99": 6129.629999999997
+                  },
+                  "throughput": {
+                    "p50": 198,
+                    "p75": 174,
+                    "p90": 150,
+                    "p99": 87.66
+                  },
+                  "request_count": 3550
+                }
+              }
+            },
+            {
+              "name": "Parasail | openai/gpt-oss-120b",
+              "model_id": "openai/gpt-oss-120b",
+              "model_name": "OpenAI: gpt-oss-120b",
+              "context_length": 131072,
+              "pricing": {
+                "prompt": "0.0000001",
+                "completion": "0.00000075",
+                "input_cache_read": "0.000000055",
+                "discount": 0
+              },
+              "provider_name": "Parasail",
+              "tag": "parasail/fp4",
+              "service_tier": null,
+              "quantization": "fp4",
+              "max_completion_tokens": 117964,
+              "max_prompt_tokens": null,
+              "supported_parameters": [
+                "reasoning",
+                "include_reasoning",
+                "structured_outputs",
+                "max_tokens",
+                "temperature",
+                "top_p",
+                "frequency_penalty",
+                "presence_penalty",
+                "repetition_penalty",
+                "seed",
+                "stop",
+                "top_k",
+                "logit_bias",
+                "response_format",
+                "tools",
+                "tool_choice",
+                "logprobs",
+                "top_logprobs",
+                "reasoning_effort"
+              ],
+              "supports_tool_choice": {
+                "none": false,
+                "auto": true,
+                "required": false,
+                "function": false
+              },
+              "status": 0,
+              "uptime_last_30m": 100,
+              "uptime_last_5m": 100,
+              "uptime_last_1d": 100,
+              "supports_implicit_caching": true,
+              "native_tools": {},
+              "supports_voice_cloning": false,
+              "supports_multiple_audio_references": false,
+              "supports_image_reference": false,
+              "supports_diarization": false,
+              "latency_last_30m": {
+                "p50": 503,
+                "p75": 542,
+                "p90": 605.5,
+                "p99": 1004
+              },
+              "throughput_last_30m": {
+                "p50": 96,
+                "p75": 81,
+                "p90": 68,
+                "p99": 53
+              },
+              "perf_last_30m_by_workload": {
+                "text_generation": {
+                  "latency": {
+                    "p50": 503,
+                    "p75": 542,
+                    "p90": 605.5,
+                    "p99": 1004
+                  },
+                  "throughput": {
+                    "p50": 96,
+                    "p75": 81,
+                    "p90": 68,
+                    "p99": 53
+                  },
+                  "request_count": 5466
+                }
+              }
+            },
+            {
+              "name": "SambaNova | openai/gpt-oss-120b",
+              "model_id": "openai/gpt-oss-120b",
+              "model_name": "OpenAI: gpt-oss-120b",
+              "context_length": 131072,
+              "pricing": {
+                "prompt": "0.00000014",
+                "completion": "0.00000095",
+                "discount": 0
+              },
+              "provider_name": "SambaNova",
+              "tag": "sambanova",
+              "service_tier": null,
+              "quantization": "unknown",
+              "max_completion_tokens": 117964,
+              "max_prompt_tokens": null,
+              "supported_parameters": [
+                "reasoning",
+                "include_reasoning",
+                "max_tokens",
+                "temperature",
+                "top_p",
+                "top_k",
+                "stop",
+                "tools",
+                "tool_choice",
+                "reasoning_effort"
+              ],
+              "supports_tool_choice": {
+                "none": true,
+                "auto": true,
+                "required": true,
+                "function": true
+              },
+              "status": 0,
+              "uptime_last_30m": 100,
+              "uptime_last_5m": 100,
+              "uptime_last_1d": 100,
+              "supports_implicit_caching": false,
+              "native_tools": {},
+              "supports_voice_cloning": false,
+              "supports_multiple_audio_references": false,
+              "supports_image_reference": false,
+              "supports_diarization": false,
+              "latency_last_30m": {
+                "p50": 1082.5,
+                "p75": 1736.5,
+                "p90": 2935.8000000000006,
+                "p99": 6673.5999999999885
+              },
+              "throughput_last_30m": {
+                "p50": 225,
+                "p75": 108,
+                "p90": 53,
+                "p99": 19.04
+              },
+              "perf_last_30m_by_workload": {
+                "text_generation": {
+                  "latency": {
+                    "p50": 1082.5,
+                    "p75": 1736.5,
+                    "p90": 2935.8000000000006,
+                    "p99": 6673.5999999999885
+                  },
+                  "throughput": {
+                    "p50": 225,
+                    "p75": 108,
+                    "p90": 53,
+                    "p99": 19.04
+                  },
+                  "request_count": 994
+                }
+              }
+            },
+            {
+              "name": "Amazon Bedrock | openai/gpt-oss-120b",
+              "model_id": "openai/gpt-oss-120b",
+              "model_name": "OpenAI: gpt-oss-120b",
+              "context_length": 131072,
+              "pricing": {
+                "prompt": "0.00000015",
+                "completion": "0.0000006",
+                "discount": 0
+              },
+              "provider_name": "Amazon Bedrock",
+              "tag": "amazon-bedrock/eu-west-1",
+              "service_tier": null,
+              "quantization": "unknown",
+              "max_completion_tokens": 117964,
+              "max_prompt_tokens": null,
+              "supported_parameters": [
+                "reasoning",
+                "include_reasoning",
+                "max_tokens",
+                "temperature",
+                "top_p",
+                "top_k",
+                "stop",
+                "tools",
+                "tool_choice",
+                "reasoning_effort"
+              ],
+              "supports_tool_choice": {
+                "none": false,
+                "auto": true,
+                "required": false,
+                "function": false
+              },
+              "status": 0,
+              "uptime_last_30m": 100,
+              "uptime_last_5m": 100,
+              "uptime_last_1d": 99.63154016212233,
+              "supports_implicit_caching": false,
+              "native_tools": {},
+              "supports_voice_cloning": false,
+              "supports_multiple_audio_references": false,
+              "supports_image_reference": false,
+              "supports_diarization": false,
+              "latency_last_30m": {
+                "p50": 690,
+                "p75": 792,
+                "p90": 956.6000000000004,
+                "p99": 3237.040000000001
+              },
+              "throughput_last_30m": {
+                "p50": 112,
+                "p75": 85,
+                "p90": 71,
+                "p99": 52
+              },
+              "perf_last_30m_by_workload": {
+                "text_generation": {
+                  "latency": {
+                    "p50": 690,
+                    "p75": 792,
+                    "p90": 956.6000000000004,
+                    "p99": 3237.040000000001
+                  },
+                  "throughput": {
+                    "p50": 112,
+                    "p75": 85,
+                    "p90": 71,
+                    "p99": 52
+                  },
+                  "request_count": 5075
+                }
+              }
+            },
+            {
+              "name": "Nebius | openai/gpt-oss-120b",
+              "model_id": "openai/gpt-oss-120b",
+              "model_name": "OpenAI: gpt-oss-120b",
+              "context_length": 131072,
+              "pricing": {
+                "prompt": "0.00000015",
+                "completion": "0.0000006",
+                "input_cache_read": "0.0000001",
+                "discount": 0
+              },
+              "provider_name": "Nebius",
+              "tag": "nebius/fp4",
+              "service_tier": null,
+              "quantization": "fp4",
+              "max_completion_tokens": 117964,
+              "max_prompt_tokens": null,
+              "supported_parameters": [
+                "reasoning",
+                "include_reasoning",
+                "max_tokens",
+                "temperature",
+                "top_p",
+                "stop",
+                "frequency_penalty",
+                "presence_penalty",
+                "seed",
+                "top_k",
+                "logit_bias",
+                "response_format",
+                "structured_outputs",
+                "tools",
+                "tool_choice",
+                "repetition_penalty",
+                "reasoning_effort"
+              ],
+              "supports_tool_choice": {
+                "none": false,
+                "auto": true,
+                "required": false,
+                "function": false
+              },
+              "status": 0,
+              "uptime_last_30m": 100,
+              "uptime_last_5m": null,
+              "uptime_last_1d": 99.21011058451816,
+              "supports_implicit_caching": true,
+              "native_tools": {},
+              "supports_voice_cloning": false,
+              "supports_multiple_audio_references": false,
+              "supports_image_reference": false,
+              "supports_diarization": false,
+              "latency_last_30m": {
+                "p50": 255,
+                "p75": 337.5,
+                "p90": 451,
+                "p99": 1651.1600000000017
+              },
+              "throughput_last_30m": {
+                "p50": 204,
+                "p75": 168.5,
+                "p90": 113,
+                "p99": 74
+              },
+              "perf_last_30m_by_workload": {
+                "text_generation": {
+                  "latency": {
+                    "p50": 255,
+                    "p75": 337.5,
+                    "p90": 451,
+                    "p99": 1651.1600000000017
+                  },
+                  "throughput": {
+                    "p50": 204,
+                    "p75": 168.5,
+                    "p90": 113,
+                    "p99": 74
+                  },
+                  "request_count": 655
+                }
+              }
+            },
+            {
+              "name": "Amazon Bedrock | openai/gpt-oss-120b",
+              "model_id": "openai/gpt-oss-120b",
+              "model_name": "OpenAI: gpt-oss-120b",
+              "context_length": 131072,
+              "pricing": {
+                "prompt": "0.00000015",
+                "completion": "0.0000006",
+                "discount": 0
+              },
+              "provider_name": "Amazon Bedrock",
+              "tag": "amazon-bedrock",
+              "service_tier": null,
+              "quantization": "unknown",
+              "max_completion_tokens": 117964,
+              "max_prompt_tokens": null,
+              "supported_parameters": [
+                "reasoning",
+                "include_reasoning",
+                "max_tokens",
+                "temperature",
+                "top_p",
+                "top_k",
+                "stop",
+                "tools",
+                "tool_choice",
+                "reasoning_effort"
+              ],
+              "supports_tool_choice": {
+                "none": false,
+                "auto": true,
+                "required": false,
+                "function": false
+              },
+              "status": 0,
+              "uptime_last_30m": 100,
+              "uptime_last_5m": 100,
+              "uptime_last_1d": 99.64311206281228,
+              "supports_implicit_caching": false,
+              "native_tools": {},
+              "supports_voice_cloning": false,
+              "supports_multiple_audio_references": false,
+              "supports_image_reference": false,
+              "supports_diarization": false,
+              "latency_last_30m": {
+                "p50": 435,
+                "p75": 522,
+                "p90": 719,
+                "p99": 2489.5200000000004
+              },
+              "throughput_last_30m": {
+                "p50": 273,
+                "p75": 207,
+                "p90": 161.4000000000001,
+                "p99": 76
+              },
+              "perf_last_30m_by_workload": {
+                "text_generation": {
+                  "latency": {
+                    "p50": 435,
+                    "p75": 522,
+                    "p90": 719,
+                    "p99": 2489.5200000000004
+                  },
+                  "throughput": {
+                    "p50": 273,
+                    "p75": 207,
+                    "p90": 161.4000000000001,
+                    "p99": 76
+                  },
+                  "request_count": 7375
+                }
+              }
+            },
+            {
+              "name": "SiliconFlow | openai/gpt-oss-120b",
+              "model_id": "openai/gpt-oss-120b",
+              "model_name": "OpenAI: gpt-oss-120b",
+              "context_length": 131072,
+              "pricing": {
+                "prompt": "0.00000015",
+                "completion": "0.0000006",
+                "input_cache_read": "0.000000075",
+                "discount": 0
+              },
+              "provider_name": "SiliconFlow",
+              "tag": "siliconflow/fp8",
+              "service_tier": null,
+              "quantization": "fp8",
+              "max_completion_tokens": 8192,
+              "max_prompt_tokens": null,
+              "supported_parameters": [
+                "reasoning",
+                "include_reasoning",
+                "structured_outputs",
+                "response_format",
+                "temperature",
+                "top_p",
+                "top_k",
+                "frequency_penalty",
+                "max_tokens",
+                "reasoning_effort"
+              ],
+              "supports_tool_choice": {
+                "none": true,
+                "auto": true,
+                "required": true,
+                "function": true
+              },
+              "status": 0,
+              "uptime_last_30m": null,
+              "uptime_last_5m": null,
+              "uptime_last_1d": 95,
+              "supports_implicit_caching": true,
+              "native_tools": {},
+              "supports_voice_cloning": false,
+              "supports_multiple_audio_references": false,
+              "supports_image_reference": false,
+              "supports_diarization": false,
+              "latency_last_30m": {
+                "p50": 1455,
+                "p75": 2007.5,
+                "p90": 2608.4,
+                "p99": 3166.419999999999
+              },
+              "throughput_last_30m": {
+                "p50": 59.5,
+                "p75": 48.75,
+                "p90": 43,
+                "p99": 35.290000000000006
+              },
+              "perf_last_30m_by_workload": {
+                "text_generation": {
+                  "latency": {
+                    "p50": 1455,
+                    "p75": 2007.5,
+                    "p90": 2608.4,
+                    "p99": 3166.419999999999
+                  },
+                  "throughput": {
+                    "p50": 59.5,
+                    "p75": 48.75,
+                    "p90": 43,
+                    "p99": 35.290000000000006
+                  },
+                  "request_count": 47
+                }
+              }
+            },
+            {
+              "name": "Together | openai/gpt-oss-120b",
+              "model_id": "openai/gpt-oss-120b",
+              "model_name": "OpenAI: gpt-oss-120b",
+              "context_length": 131072,
+              "pricing": {
+                "prompt": "0.00000015",
+                "completion": "0.0000006",
+                "discount": 0
+              },
+              "provider_name": "Together",
+              "tag": "together",
+              "service_tier": null,
+              "quantization": "unknown",
+              "max_completion_tokens": 117964,
+              "max_prompt_tokens": null,
+              "supported_parameters": [
+                "reasoning",
+                "include_reasoning",
+                "structured_outputs",
+                "max_tokens",
+                "temperature",
+                "top_p",
+                "stop",
+                "frequency_penalty",
+                "presence_penalty",
+                "top_k",
+                "repetition_penalty",
+                "logit_bias",
+                "min_p",
+                "tools",
+                "tool_choice",
+                "response_format",
+                "reasoning_effort"
+              ],
+              "supports_tool_choice": {
+                "none": true,
+                "auto": true,
+                "required": true,
+                "function": true
+              },
+              "status": 0,
+              "uptime_last_30m": 100,
+              "uptime_last_5m": 100,
+              "uptime_last_1d": 96.12756264236903,
+              "supports_implicit_caching": false,
+              "native_tools": {},
+              "supports_voice_cloning": false,
+              "supports_multiple_audio_references": false,
+              "supports_image_reference": false,
+              "supports_diarization": false,
+              "latency_last_30m": {
+                "p50": 172,
+                "p75": 229,
+                "p90": 330,
+                "p99": 1022.4699999999966
+              },
+              "throughput_last_30m": {
+                "p50": 88,
+                "p75": 77,
+                "p90": 67,
+                "p99": 47
+              },
+              "perf_last_30m_by_workload": {
+                "text_generation": {
+                  "latency": {
+                    "p50": 172,
+                    "p75": 229,
+                    "p90": 330,
+                    "p99": 1022.4699999999966
+                  },
+                  "throughput": {
+                    "p50": 88,
+                    "p75": 77,
+                    "p90": 67,
+                    "p99": 47
+                  },
+                  "request_count": 6064
+                }
+              }
+            },
+            {
+              "name": "Groq | openai/gpt-oss-120b",
+              "model_id": "openai/gpt-oss-120b",
+              "model_name": "OpenAI: gpt-oss-120b",
+              "context_length": 131072,
+              "pricing": {
+                "prompt": "0.00000015",
+                "completion": "0.0000006",
+                "input_cache_read": "0.000000075",
+                "discount": 0
+              },
+              "provider_name": "Groq",
+              "tag": "groq",
+              "service_tier": null,
+              "quantization": "unknown",
+              "max_completion_tokens": 65536,
+              "max_prompt_tokens": null,
+              "supported_parameters": [
+                "reasoning",
+                "include_reasoning",
+                "max_tokens",
+                "temperature",
+                "top_p",
+                "stop",
+                "seed",
+                "response_format",
+                "tools",
+                "tool_choice",
+                "structured_outputs",
+                "reasoning_effort"
+              ],
+              "supports_tool_choice": {
+                "none": true,
+                "auto": true,
+                "required": true,
+                "function": true
+              },
+              "status": 0,
+              "uptime_last_30m": 100,
+              "uptime_last_5m": 100,
+              "uptime_last_1d": 100,
+              "supports_implicit_caching": true,
+              "native_tools": {},
+              "supports_voice_cloning": false,
+              "supports_multiple_audio_references": false,
+              "supports_image_reference": false,
+              "supports_diarization": false,
+              "latency_last_30m": {
+                "p50": 229,
+                "p75": 444,
+                "p90": 864.9000000000005,
+                "p99": 2899.4400000000023
+              },
+              "throughput_last_30m": {
+                "p50": 295,
+                "p75": 200,
+                "p90": 125,
+                "p99": 54
+              },
+              "perf_last_30m_by_workload": {
+                "text_generation": {
+                  "latency": {
+                    "p50": 229,
+                    "p75": 444,
+                    "p90": 864.9000000000005,
+                    "p99": 2899.4400000000023
+                  },
+                  "throughput": {
+                    "p50": 295,
+                    "p75": 200,
+                    "p90": 125,
+                    "p99": 54
+                  },
+                  "request_count": 22973
+                }
+              }
+            },
+            {
+              "name": "Parasail | openai/gpt-oss-120b",
+              "model_id": "openai/gpt-oss-120b",
+              "model_name": "OpenAI: gpt-oss-120b",
+              "context_length": 131072,
+              "pricing": {
+                "prompt": "0.00000015",
+                "completion": "0.00000075",
+                "discount": 0
+              },
+              "provider_name": "Parasail",
+              "tag": "parasail/fast",
+              "service_tier": "priority",
+              "quantization": "fp4",
+              "max_completion_tokens": 117964,
+              "max_prompt_tokens": null,
+              "supported_parameters": [
+                "reasoning",
+                "include_reasoning",
+                "max_tokens",
+                "temperature",
+                "top_p",
+                "frequency_penalty",
+                "presence_penalty",
+                "repetition_penalty",
+                "seed",
+                "stop",
+                "top_k",
+                "logit_bias",
+                "response_format",
+                "structured_outputs",
+                "tools",
+                "tool_choice",
+                "logprobs",
+                "top_logprobs",
+                "reasoning_effort"
+              ],
+              "supports_tool_choice": {
+                "none": false,
+                "auto": true,
+                "required": true,
+                "function": true
+              },
+              "status": 0,
+              "uptime_last_30m": 100,
+              "uptime_last_5m": 100,
+              "uptime_last_1d": 100,
+              "supports_implicit_caching": false,
+              "native_tools": {},
+              "supports_voice_cloning": false,
+              "supports_multiple_audio_references": false,
+              "supports_image_reference": false,
+              "supports_diarization": false,
+              "latency_last_30m": {
+                "p50": 318,
+                "p75": 412,
+                "p90": 506,
+                "p99": 789.7999999999997
+              },
+              "throughput_last_30m": {
+                "p50": 148.5,
+                "p75": 127,
+                "p90": 109,
+                "p99": 80.78
+              },
+              "perf_last_30m_by_workload": {
+                "text_generation": {
+                  "latency": {
+                    "p50": 318,
+                    "p75": 412,
+                    "p90": 506,
+                    "p99": 789.7999999999997
+                  },
+                  "throughput": {
+                    "p50": 148.5,
+                    "p75": 127,
+                    "p90": 109,
+                    "p99": 80.78
+                  },
+                  "request_count": 949
+                }
+              }
+            },
+            {
+              "name": "PrimeIntellect | openai/gpt-oss-120b",
+              "model_id": "openai/gpt-oss-120b",
+              "model_name": "OpenAI: gpt-oss-120b",
+              "context_length": 131072,
+              "pricing": {
+                "prompt": "0.000000346",
+                "completion": "0.000000742",
+                "input_cache_read": "0.000000312",
+                "discount": 0
+              },
+              "provider_name": "PrimeIntellect",
+              "tag": "primeintellect/fp4",
+              "service_tier": null,
+              "quantization": "fp4",
+              "max_completion_tokens": 65536,
+              "max_prompt_tokens": null,
+              "supported_parameters": [
+                "reasoning",
+                "include_reasoning",
+                "frequency_penalty",
+                "logit_bias",
+                "max_tokens",
+                "min_p",
+                "presence_penalty",
+                "repetition_penalty",
+                "seed",
+                "stop",
+                "temperature",
+                "top_a",
+                "top_k",
+                "top_p",
+                "tools",
+                "response_format",
+                "structured_outputs",
+                "tool_choice",
+                "reasoning_effort"
+              ],
+              "supports_tool_choice": {
+                "none": false,
+                "auto": true,
+                "required": true,
+                "function": true
+              },
+              "status": 0,
+              "uptime_last_30m": 100,
+              "uptime_last_5m": null,
+              "uptime_last_1d": 99.21052631578947,
+              "supports_implicit_caching": true,
+              "native_tools": {},
+              "supports_voice_cloning": false,
+              "supports_multiple_audio_references": false,
+              "supports_image_reference": false,
+              "supports_diarization": false,
+              "latency_last_30m": {
+                "p50": 613,
+                "p75": 1026.5,
+                "p90": 1815,
+                "p99": 5923.84
+              },
+              "throughput_last_30m": {
+                "p50": 82,
+                "p75": 67,
+                "p90": 47,
+                "p99": 21
+              },
+              "perf_last_30m_by_workload": {
+                "text_generation": {
+                  "latency": {
+                    "p50": 613,
+                    "p75": 1026.5,
+                    "p90": 1815,
+                    "p99": 5923.84
+                  },
+                  "throughput": {
+                    "p50": 82,
+                    "p75": 67,
+                    "p90": 47,
+                    "p99": 21
+                  },
+                  "request_count": 307
+                }
+              }
+            },
+            {
+              "name": "Cerebras | openai/gpt-oss-120b",
+              "model_id": "openai/gpt-oss-120b",
+              "model_name": "OpenAI: gpt-oss-120b",
+              "context_length": 131072,
+              "pricing": {
+                "prompt": "0.00000035",
+                "completion": "0.00000075",
+                "input_cache_read": "0.00000035",
+                "discount": 0
+              },
+              "provider_name": "Cerebras",
+              "tag": "cerebras/fp16",
+              "service_tier": null,
+              "quantization": "fp16",
+              "max_completion_tokens": 40960,
+              "max_prompt_tokens": null,
+              "supported_parameters": [
+                "reasoning",
+                "include_reasoning",
+                "max_tokens",
+                "temperature",
+                "top_p",
+                "stop",
+                "seed",
+                "logprobs",
+                "top_logprobs",
+                "tools",
+                "tool_choice",
+                "response_format",
+                "structured_outputs",
+                "frequency_penalty",
+                "presence_penalty",
+                "logit_bias",
+                "reasoning_effort"
+              ],
+              "supports_tool_choice": {
+                "none": true,
+                "auto": true,
+                "required": true,
+                "function": true
+              },
+              "status": 0,
+              "uptime_last_30m": 100,
+              "uptime_last_5m": 100,
+              "uptime_last_1d": 100,
+              "supports_implicit_caching": true,
+              "native_tools": {},
+              "supports_voice_cloning": false,
+              "supports_multiple_audio_references": false,
+              "supports_image_reference": false,
+              "supports_diarization": false,
+              "latency_last_30m": {
+                "p50": 274,
+                "p75": 373,
+                "p90": 463,
+                "p99": 726.630000000001
+              },
+              "throughput_last_30m": {
+                "p50": 579,
+                "p75": 360,
+                "p90": 233,
+                "p99": 119
+              },
+              "perf_last_30m_by_workload": {
+                "text_generation": {
+                  "latency": {
+                    "p50": 274,
+                    "p75": 373,
+                    "p90": 463,
+                    "p99": 726.630000000001
+                  },
+                  "throughput": {
+                    "p50": 579,
+                    "p75": 360,
+                    "p90": 233,
+                    "p99": 119
+                  },
+                  "request_count": 30518
+                }
+              }
+            }
+          ]
+        }
+      },
+      "route_error": null
+    },
+    {
+      "alias": "qwen-27b",
+      "model_id": "qwen/qwen3.8-27b",
+      "catalog_available": true,
+      "pricing_per_token": {
+        "prompt": "0.00000006",
+        "completion": "0.00000196",
+        "input_cache_read": "0.000000059"
+      },
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "logprobs",
+        "max_completion_tokens",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_a",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "route_metadata": {
+        "data": {
+          "id": "qwen/qwen3.8-27b",
+          "name": "Qwen: Qwen3.8 27B",
+          "created": 1786722910,
+          "description": "Qwen3.8 27B is an open-weight dense vision-language model from Qwen. It is suited for coding, professional workflows, research, multimodal interaction, and long-running agent tasks, with flexible thinking that can be...",
+          "architecture": {
+            "tokenizer": "Qwen",
+            "instruct_type": null,
+            "modality": "text+image+video->text",
+            "input_modalities": [
+              "text",
+              "image",
+              "video"
+            ],
+            "output_modalities": [
+              "text"
+            ]
+          },
+          "endpoints": [
+            {
+              "name": "Darkbloom | qwen/qwen3.8-27b-20260814",
+              "model_id": "qwen/qwen3.8-27b",
+              "model_name": "Qwen: Qwen3.8 27B",
+              "context_length": 262144,
+              "pricing": {
+                "prompt": "0.000000035",
+                "completion": "0.0000015",
+                "input_cache_read": "0.0000000175",
+                "discount": 0
+              },
+              "provider_name": "Darkbloom",
+              "tag": "darkbloom/fp4",
+              "service_tier": null,
+              "quantization": "fp4",
+              "max_completion_tokens": 131072,
+              "max_prompt_tokens": null,
+              "supported_parameters": [
+                "reasoning",
+                "include_reasoning",
+                "temperature",
+                "top_p",
+                "top_k",
+                "frequency_penalty",
+                "presence_penalty",
+                "repetition_penalty",
+                "stop",
+                "seed",
+                "max_tokens",
+                "response_format",
+                "structured_outputs",
+                "tools",
+                "tool_choice",
+                "logprobs",
+                "top_logprobs",
+                "reasoning_effort"
+              ],
+              "supports_tool_choice": {
+                "none": true,
+                "auto": true,
+                "required": false,
+                "function": false
+              },
+              "status": 0,
+              "uptime_last_30m": 100,
+              "uptime_last_5m": 100,
+              "uptime_last_1d": 100,
+              "supports_implicit_caching": true,
+              "native_tools": {},
+              "supports_voice_cloning": false,
+              "supports_multiple_audio_references": false,
+              "supports_image_reference": false,
+              "supports_diarization": false,
+              "latency_last_30m": {
+                "p50": 1221.5,
+                "p75": 2581,
+                "p90": 5434.700000000002,
+                "p99": 18634.56999999987
+              },
+              "throughput_last_30m": {
+                "p50": 36,
+                "p75": 27,
+                "p90": 21,
+                "p99": 9.560000000000002
+              },
+              "perf_last_30m_by_workload": {
+                "text_generation": {
+                  "latency": {
+                    "p50": 1221.5,
+                    "p75": 2581,
+                    "p90": 5434.700000000002,
+                    "p99": 18634.56999999987
+                  },
+                  "throughput": {
+                    "p50": 36,
+                    "p75": 27,
+                    "p90": 21,
+                    "p99": 9.560000000000002
+                  },
+                  "request_count": 3668
+                }
+              }
+            },
+            {
+              "name": "Chutes | qwen/qwen3.8-27b-20260814",
+              "model_id": "qwen/qwen3.8-27b",
+              "model_name": "Qwen: Qwen3.8 27B",
+              "context_length": 262144,
+              "pricing": {
+                "prompt": "0.000000039",
+                "completion": "0.00000125",
+                "input_cache_read": "0.0000000039",
+                "discount": 0
+              },
+              "provider_name": "Chutes",
+              "tag": "chutes/fp8",
+              "service_tier": null,
+              "quantization": "fp8",
+              "max_completion_tokens": 65536,
+              "max_prompt_tokens": null,
+              "supported_parameters": [
+                "reasoning",
+                "include_reasoning",
+                "max_tokens",
+                "temperature",
+                "top_p",
+                "stop",
+                "frequency_penalty",
+                "presence_penalty",
+                "seed",
+                "top_k",
+                "repetition_penalty",
+                "response_format",
+                "structured_outputs",
+                "tools",
+                "tool_choice",
+                "reasoning_effort"
+              ],
+              "supports_tool_choice": {
+                "none": true,
+                "auto": true,
+                "required": true,
+                "function": true
+              },
+              "status": 0,
+              "uptime_last_30m": 100,
+              "uptime_last_5m": 100,
+              "uptime_last_1d": 99.71751412429379,
+              "supports_implicit_caching": true,
+              "native_tools": {},
+              "supports_voice_cloning": false,
+              "supports_multiple_audio_references": false,
+              "supports_image_reference": false,
+              "supports_diarization": false,
+              "latency_last_30m": {
+                "p50": 2569,
+                "p75": 4165,
+                "p90": 6064,
+                "p99": 22048.99999999999
+              },
+              "throughput_last_30m": {
+                "p50": 34,
+                "p75": 26,
+                "p90": 18,
+                "p99": 8
+              },
+              "perf_last_30m_by_workload": {
+                "text_generation": {
+                  "latency": {
+                    "p50": 2569,
+                    "p75": 4165,
+                    "p90": 6064,
+                    "p99": 22048.99999999999
+                  },
+                  "throughput": {
+                    "p50": 34,
+                    "p75": 26,
+                    "p90": 18,
+                    "p99": 8
+                  },
+                  "request_count": 5581
+                }
+              }
+            },
+            {
+              "name": "Near AI | qwen/qwen3.8-27b-20260814",
+              "model_id": "qwen/qwen3.8-27b",
+              "model_name": "Qwen: Qwen3.8 27B",
+              "context_length": 262144,
+              "pricing": {
+                "prompt": "0.00000004",
+                "completion": "0.00000135",
+                "input_cache_read": "0.000000018",
+                "discount": 0
+              },
+              "provider_name": "Near AI",
+              "tag": "near-ai/fp8",
+              "service_tier": null,
+              "quantization": "fp8",
+              "max_completion_tokens": 65536,
+              "max_prompt_tokens": null,
+              "supported_parameters": [
+                "reasoning",
+                "include_reasoning",
+                "temperature",
+                "top_p",
+                "top_k",
+                "max_tokens",
+                "stop",
+                "seed",
+                "structured_outputs",
+                "tools",
+                "tool_choice",
+                "response_format",
+                "logprobs",
+                "top_logprobs",
+                "reasoning_effort"
+              ],
+              "supports_tool_choice": {
+                "none": true,
+                "auto": true,
+                "required": true,
+                "function": true
+              },
+              "status": 0,
+              "uptime_last_30m": 100,
+              "uptime_last_5m": 100,
+              "uptime_last_1d": 99.93050729673384,
+              "supports_implicit_caching": true,
+              "native_tools": {},
+              "supports_voice_cloning": false,
+              "supports_multiple_audio_references": false,
+              "supports_image_reference": false,
+              "supports_diarization": false,
+              "latency_last_30m": {
+                "p50": 1597,
+                "p75": 3172,
+                "p90": 7841,
+                "p99": 23828.600000000006
+              },
+              "throughput_last_30m": {
+                "p50": 70,
+                "p75": 47,
+                "p90": 29,
+                "p99": 6
+              },
+              "perf_last_30m_by_workload": {
+                "text_generation": {
+                  "latency": {
+                    "p50": 1597,
+                    "p75": 3172,
+                    "p90": 7841,
+                    "p99": 23828.600000000006
+                  },
+                  "throughput": {
+                    "p50": 70,
+                    "p75": 47,
+                    "p90": 29,
+                    "p99": 6
+                  },
+                  "request_count": 4341
+                }
+              }
+            },
+            {
+              "name": "Ionstream | qwen/qwen3.8-27b-20260814",
+              "model_id": "qwen/qwen3.8-27b",
+              "model_name": "Qwen: Qwen3.8 27B",
+              "context_length": 262144,
+              "pricing": {
+                "prompt": "0.00000004",
+                "completion": "0.00000195",
+                "input_cache_read": "0.00000002",
+                "discount": 0
+              },
+              "provider_name": "Ionstream",
+              "tag": "ionstream/fp8",
+              "service_tier": null,
+              "quantization": "fp8",
+              "max_completion_tokens": 65536,
+              "max_prompt_tokens": null,
+              "supported_parameters": [
+                "reasoning",
+                "include_reasoning",
+                "max_tokens",
+                "temperature",
+                "response_format",
+                "structured_outputs",
+                "tools",
+                "tool_choice",
+                "logprobs",
+                "top_logprobs",
+                "top_p",
+                "top_k",
+                "frequency_penalty",
+                "presence_penalty",
+                "repetition_penalty",
+                "stop",
+                "seed",
+                "logit_bias",
+                "reasoning_effort"
+              ],
+              "supports_tool_choice": {
+                "none": false,
+                "auto": true,
+                "required": true,
+                "function": true
+              },
+              "status": 0,
+              "uptime_last_30m": 100,
+              "uptime_last_5m": 100,
+              "uptime_last_1d": 99.93055555555556,
+              "supports_implicit_caching": true,
+              "native_tools": {},
+              "supports_voice_cloning": false,
+              "supports_multiple_audio_references": false,
+              "supports_image_reference": false,
+              "supports_diarization": false,
+              "latency_last_30m": {
+                "p50": 356,
+                "p75": 648,
+                "p90": 1717.1000000000004,
+                "p99": 7266.489999999987
+              },
+              "throughput_last_30m": {
+                "p50": 46,
+                "p75": 33,
+                "p90": 23,
+                "p99": 11
+              },
+              "perf_last_30m_by_workload": {
+                "text_generation": {
+                  "latency": {
+                    "p50": 356,
+                    "p75": 648,
+                    "p90": 1717.1000000000004,
+                    "p99": 7266.489999999987
+                  },
+                  "throughput": {
+                    "p50": 46,
+                    "p75": 33,
+                    "p90": 23,
+                    "p99": 11
+                  },
+                  "request_count": 4660
+                }
+              }
+            },
+            {
+              "name": "Modal | qwen/qwen3.8-27b-20260814",
+              "model_id": "qwen/qwen3.8-27b",
+              "model_name": "Qwen: Qwen3.8 27B",
+              "context_length": 262144,
+              "pricing": {
+                "prompt": "0.00000004",
+                "completion": "0.0000023",
+                "input_cache_read": "0.00000002",
+                "discount": 0
+              },
+              "provider_name": "Modal",
+              "tag": "modal",
+              "service_tier": null,
+              "quantization": "unknown",
+              "max_completion_tokens": 235929,
+              "max_prompt_tokens": null,
+              "supported_parameters": [
+                "reasoning",
+                "include_reasoning",
+                "temperature",
+                "top_p",
+                "top_k",
+                "stop",
+                "max_tokens",
+                "response_format",
+                "structured_outputs",
+                "tools",
+                "tool_choice",
+                "logprobs",
+                "top_logprobs",
+                "reasoning_effort"
+              ],
+              "supports_tool_choice": {
+                "none": true,
+                "auto": true,
+                "required": true,
+                "function": true
+              },
+              "status": 0,
+              "uptime_last_30m": 100,
+              "uptime_last_5m": 100,
+              "uptime_last_1d": 99.86082115518441,
+              "supports_implicit_caching": true,
+              "native_tools": {},
+              "supports_voice_cloning": false,
+              "supports_multiple_audio_references": false,
+              "supports_image_reference": false,
+              "supports_diarization": false,
+              "latency_last_30m": {
+                "p50": 1226,
+                "p75": 2014,
+                "p90": 2987.999999999999,
+                "p99": 6615.7600000000075
+              },
+              "throughput_last_30m": {
+                "p50": 102.5,
+                "p75": 55,
+                "p90": 37,
+                "p99": 19
+              },
+              "perf_last_30m_by_workload": {
+                "text_generation": {
+                  "latency": {
+                    "p50": 1226,
+                    "p75": 2014,
+                    "p90": 2987.999999999999,
+                    "p99": 6615.7600000000075
+                  },
+                  "throughput": {
+                    "p50": 102.5,
+                    "p75": 55,
+                    "p90": 37,
+                    "p99": 19
+                  },
+                  "request_count": 1433
+                }
+              }
+            },
+            {
+              "name": "PrimeIntellect | qwen/qwen3.8-27b-20260814",
+              "model_id": "qwen/qwen3.8-27b",
+              "model_name": "Qwen: Qwen3.8 27B",
+              "context_length": 262144,
+              "pricing": {
+                "prompt": "0.000000054",
+                "completion": "0.000001743",
+                "input_cache_read": "0.000000045",
+                "discount": 0
+              },
+              "provider_name": "PrimeIntellect",
+              "tag": "primeintellect/flex",
+              "service_tier": "flex",
+              "quantization": "fp8",
+              "max_completion_tokens": 65536,
+              "max_prompt_tokens": null,
+              "supported_parameters": [
+                "reasoning",
+                "include_reasoning",
+                "temperature",
+                "top_p",
+                "top_k",
+                "min_p",
+                "presence_penalty",
+                "repetition_penalty",
+                "stop",
+                "max_tokens",
+                "max_completion_tokens",
+                "response_format",
+                "structured_outputs",
+                "tools",
+                "tool_choice",
+                "logprobs",
+                "top_logprobs",
+                "reasoning_effort"
+              ],
+              "supports_tool_choice": {
+                "none": true,
+                "auto": true,
+                "required": true,
+                "function": true
+              },
+              "status": 0,
+              "uptime_last_30m": null,
+              "uptime_last_5m": null,
+              "uptime_last_1d": 100,
+              "supports_implicit_caching": true,
+              "native_tools": {},
+              "supports_voice_cloning": false,
+              "supports_multiple_audio_references": false,
+              "supports_image_reference": false,
+              "supports_diarization": false,
+              "latency_last_30m": null,
+              "throughput_last_30m": null,
+              "perf_last_30m_by_workload": {
+                "text_generation": {
+                  "latency": {
+                    "p50": 319,
+                    "p75": 319,
+                    "p90": 319,
+                    "p99": 319
+                  },
+                  "throughput": null,
+                  "request_count": 1
+                }
+              }
+            },
+            {
+              "name": "Wafer | qwen/qwen3.8-27b-20260814",
+              "model_id": "qwen/qwen3.8-27b",
+              "model_name": "Qwen: Qwen3.8 27B",
+              "context_length": 262144,
+              "pricing": {
+                "prompt": "0.00000006",
+                "completion": "0.00000196",
+                "input_cache_read": "0.000000059",
+                "discount": 0
+              },
+              "provider_name": "Wafer",
+              "tag": "wafer/fp8",
+              "service_tier": null,
+              "quantization": "fp8",
+              "max_completion_tokens": 235929,
+              "max_prompt_tokens": null,
+              "supported_parameters": [
+                "reasoning",
+                "include_reasoning",
+                "temperature",
+                "top_p",
+                "top_k",
+                "min_p",
+                "frequency_penalty",
+                "presence_penalty",
+                "repetition_penalty",
+                "stop",
+                "seed",
+                "max_tokens",
+                "logit_bias",
+                "response_format",
+                "structured_outputs",
+                "tools",
+                "tool_choice",
+                "logprobs",
+                "top_logprobs",
+                "reasoning_effort"
+              ],
+              "supports_tool_choice": {
+                "none": true,
+                "auto": true,
+                "required": true,
+                "function": true
+              },
+              "status": 0,
+              "uptime_last_30m": 100,
+              "uptime_last_5m": 100,
+              "uptime_last_1d": 100,
+              "supports_implicit_caching": true,
+              "native_tools": {},
+              "supports_voice_cloning": false,
+              "supports_multiple_audio_references": false,
+              "supports_image_reference": false,
+              "supports_diarization": false,
+              "latency_last_30m": {
+                "p50": 583,
+                "p75": 1783.5,
+                "p90": 3762.300000000004,
+                "p99": 7921.080000000002
+              },
+              "throughput_last_30m": {
+                "p50": 209,
+                "p75": 141,
+                "p90": 93,
+                "p99": 25.909999999999997
+              },
+              "perf_last_30m_by_workload": {
+                "text_generation": {
+                  "latency": {
+                    "p50": 583,
+                    "p75": 1783.5,
+                    "p90": 3762.300000000004,
+                    "p99": 7921.080000000002
+                  },
+                  "throughput": {
+                    "p50": 209,
+                    "p75": 141,
+                    "p90": 93,
+                    "p99": 25.909999999999997
+                  },
+                  "request_count": 29864
+                }
+              }
+            },
+            {
+              "name": "River | qwen/qwen3.8-27b-20260814",
+              "model_id": "qwen/qwen3.8-27b",
+              "model_name": "Qwen: Qwen3.8 27B",
+              "context_length": 262144,
+              "pricing": {
+                "prompt": "0.0000001",
+                "completion": "0.000002",
+                "input_cache_read": "0.00000002",
+                "discount": 0
+              },
+              "provider_name": "River",
+              "tag": "river",
+              "service_tier": null,
+              "quantization": "unknown",
+              "max_completion_tokens": 262143,
+              "max_prompt_tokens": null,
+              "supported_parameters": [
+                "reasoning",
+                "include_reasoning",
+                "temperature",
+                "top_p",
+                "stop",
+                "seed",
+                "max_tokens",
+                "response_format",
+                "tools",
+                "tool_choice",
+                "logprobs",
+                "top_logprobs",
+                "reasoning_effort"
+              ],
+              "supports_tool_choice": {
+                "none": true,
+                "auto": true,
+                "required": true,
+                "function": true
+              },
+              "status": 0,
+              "uptime_last_30m": 100,
+              "uptime_last_5m": 100,
+              "uptime_last_1d": 99.92435703479576,
+              "supports_implicit_caching": true,
+              "native_tools": {},
+              "supports_voice_cloning": false,
+              "supports_multiple_audio_references": false,
+              "supports_image_reference": false,
+              "supports_diarization": false,
+              "latency_last_30m": {
+                "p50": 844.5,
+                "p75": 1407,
+                "p90": 2327.7000000000003,
+                "p99": 5697.789999999998
+              },
+              "throughput_last_30m": {
+                "p50": 97,
+                "p75": 66.5,
+                "p90": 39,
+                "p99": 7
+              },
+              "perf_last_30m_by_workload": {
+                "text_generation": {
+                  "latency": {
+                    "p50": 844.5,
+                    "p75": 1407,
+                    "p90": 2327.7000000000003,
+                    "p99": 5697.789999999998
+                  },
+                  "throughput": {
+                    "p50": 97,
+                    "p75": 66.5,
+                    "p90": 39,
+                    "p99": 7
+                  },
+                  "request_count": 3772
+                }
+              }
+            },
+            {
+              "name": "Pearl Research | qwen/qwen3.8-27b-20260814",
+              "model_id": "qwen/qwen3.8-27b",
+              "model_name": "Qwen: Qwen3.8 27B",
+              "context_length": 262144,
+              "pricing": {
+                "prompt": "0.0000001",
+                "completion": "0.000002",
+                "input_cache_read": "0.00000002",
+                "discount": 0
+              },
+              "provider_name": "Pearl Research",
+              "tag": "pearl-research/fp8",
+              "service_tier": null,
+              "quantization": "fp8",
+              "max_completion_tokens": 235929,
+              "max_prompt_tokens": null,
+              "supported_parameters": [
+                "reasoning",
+                "include_reasoning",
+                "temperature",
+                "top_p",
+                "top_k",
+                "frequency_penalty",
+                "presence_penalty",
+                "repetition_penalty",
+                "stop",
+                "seed",
+                "max_tokens",
+                "response_format",
+                "structured_outputs",
+                "tools",
+                "tool_choice",
+                "logprobs",
+                "top_logprobs",
+                "reasoning_effort"
+              ],
+              "supports_tool_choice": {
+                "none": true,
+                "auto": true,
+                "required": true,
+                "function": true
+              },
+              "status": 0,
+              "uptime_last_30m": 100,
+              "uptime_last_5m": 100,
+              "uptime_last_1d": 99.8217468805704,
+              "supports_implicit_caching": true,
+              "native_tools": {},
+              "supports_voice_cloning": false,
+              "supports_multiple_audio_references": false,
+              "supports_image_reference": false,
+              "supports_diarization": false,
+              "latency_last_30m": {
+                "p50": 1531,
+                "p75": 3107.5,
+                "p90": 6544,
+                "p99": 12483.199999999999
+              },
+              "throughput_last_30m": {
+                "p50": 91,
+                "p75": 61,
+                "p90": 43,
+                "p99": 21
+              },
+              "perf_last_30m_by_workload": {
+                "text_generation": {
+                  "latency": {
+                    "p50": 1531,
+                    "p75": 3107.5,
+                    "p90": 6544,
+                    "p99": 12483.199999999999
+                  },
+                  "throughput": {
+                    "p50": 91,
+                    "p75": 61,
+                    "p90": 43,
+                    "p99": 21
+                  },
+                  "request_count": 2066
+                }
+              }
+            },
+            {
+              "name": "Mancer 2 | qwen/qwen3.8-27b-20260814",
+              "model_id": "qwen/qwen3.8-27b",
+              "model_name": "Qwen: Qwen3.8 27B",
+              "context_length": 262144,
+              "pricing": {
+                "prompt": "0.000000125",
+                "completion": "0.0000015",
+                "input_cache_read": "0.00000003",
+                "discount": 0
+              },
+              "provider_name": "Mancer 2",
+              "tag": "mancer/fp8",
+              "service_tier": null,
+              "quantization": "fp8",
+              "max_completion_tokens": 235929,
+              "max_prompt_tokens": null,
+              "supported_parameters": [
+                "reasoning",
+                "include_reasoning",
+                "max_tokens",
+                "temperature",
+                "top_p",
+                "stop",
+                "frequency_penalty",
+                "presence_penalty",
+                "repetition_penalty",
+                "logit_bias",
+                "top_k",
+                "min_p",
+                "seed",
+                "top_a",
+                "response_format",
+                "logprobs",
+                "top_logprobs",
+                "structured_outputs",
+                "tools",
+                "tool_choice",
+                "reasoning_effort"
+              ],
+              "supports_tool_choice": {
+                "none": false,
+                "auto": true,
+                "required": true,
+                "function": true
+              },
+              "status": 0,
+              "uptime_last_30m": 100,
+              "uptime_last_5m": 100,
+              "uptime_last_1d": 98.75621890547264,
+              "supports_implicit_caching": true,
+              "native_tools": {},
+              "supports_voice_cloning": false,
+              "supports_multiple_audio_references": false,
+              "supports_image_reference": false,
+              "supports_diarization": false,
+              "latency_last_30m": {
+                "p50": 994,
+                "p75": 1566,
+                "p90": 3153.8000000000075,
+                "p99": 13303.28
+              },
+              "throughput_last_30m": {
+                "p50": 64,
+                "p75": 46,
+                "p90": 37.400000000000006,
+                "p99": 18.76
+              },
+              "perf_last_30m_by_workload": {
+                "text_generation": {
+                  "latency": {
+                    "p50": 994,
+                    "p75": 1566,
+                    "p90": 3153.8000000000075,
+                    "p99": 13303.28
+                  },
+                  "throughput": {
+                    "p50": 64,
+                    "p75": 46,
+                    "p90": 37.400000000000006,
+                    "p99": 18.76
+                  },
+                  "request_count": 589
+                }
+              }
+            },
+            {
+              "name": "Tenstorrent | qwen/qwen3.8-27b-20260814",
+              "model_id": "qwen/qwen3.8-27b",
+              "model_name": "Qwen: Qwen3.8 27B",
+              "context_length": 262144,
+              "pricing": {
+                "prompt": "0.00000013",
+                "completion": "0.0000014",
+                "input_cache_read": "0.000000044",
+                "discount": 0
+              },
+              "provider_name": "Tenstorrent",
+              "tag": "tenstorrent/fp8",
+              "service_tier": null,
+              "quantization": "fp8",
+              "max_completion_tokens": 235929,
+              "max_prompt_tokens": null,
+              "supported_parameters": [
+                "reasoning",
+                "include_reasoning",
+                "temperature",
+                "top_p",
+                "top_k",
+                "stop",
+                "seed",
+                "max_tokens",
+                "tools",
+                "tool_choice",
+                "structured_outputs",
+                "response_format",
+                "reasoning_effort"
+              ],
+              "supports_tool_choice": {
+                "none": false,
+                "auto": true,
+                "required": true,
+                "function": true
+              },
+              "status": 0,
+              "uptime_last_30m": 100,
+              "uptime_last_5m": 100,
+              "uptime_last_1d": 99.68051118210862,
+              "supports_implicit_caching": true,
+              "native_tools": {},
+              "supports_voice_cloning": false,
+              "supports_multiple_audio_references": false,
+              "supports_image_reference": false,
+              "supports_diarization": false,
+              "latency_last_30m": {
+                "p50": 625,
+                "p75": 1278,
+                "p90": 2411,
+                "p99": 5924.949999999999
+              },
+              "throughput_last_30m": {
+                "p50": 100,
+                "p75": 73,
+                "p90": 48,
+                "p99": 20.07
+              },
+              "perf_last_30m_by_workload": {
+                "text_generation": {
+                  "latency": {
+                    "p50": 625,
+                    "p75": 1278,
+                    "p90": 2411,
+                    "p99": 5924.949999999999
+                  },
+                  "throughput": {
+                    "p50": 100,
+                    "p75": 73,
+                    "p90": 48,
+                    "p99": 20.07
+                  },
+                  "request_count": 4202
+                }
+              }
+            },
+            {
+              "name": "DeepInfra | qwen/qwen3.8-27b-20260814",
+              "model_id": "qwen/qwen3.8-27b",
+              "model_name": "Qwen: Qwen3.8 27B",
+              "context_length": 262144,
+              "pricing": {
+                "prompt": "0.00000015",
+                "completion": "0.000001875",
+                "input_cache_read": "0.0000000375",
+                "discount": 0.25
+              },
+              "provider_name": "DeepInfra",
+              "tag": "deepinfra/fp8",
+              "service_tier": null,
+              "quantization": "fp8",
+              "max_completion_tokens": 235929,
+              "max_prompt_tokens": null,
+              "supported_parameters": [
+                "reasoning",
+                "include_reasoning",
+                "max_tokens",
+                "temperature",
+                "top_p",
+                "stop",
+                "frequency_penalty",
+                "presence_penalty",
+                "repetition_penalty",
+                "top_k",
+                "seed",
+                "min_p",
+                "logit_bias",
+                "response_format",
+                "structured_outputs",
+                "tools",
+                "tool_choice",
+                "reasoning_effort"
+              ],
+              "supports_tool_choice": {
+                "none": true,
+                "auto": true,
+                "required": true,
+                "function": true
+              },
+              "status": 0,
+              "uptime_last_30m": 100,
+              "uptime_last_5m": 100,
+              "uptime_last_1d": 98.95760945100764,
+              "supports_implicit_caching": true,
+              "native_tools": {},
+              "supports_voice_cloning": false,
+              "supports_multiple_audio_references": false,
+              "supports_image_reference": false,
+              "supports_diarization": false,
+              "latency_last_30m": {
+                "p50": 791.5,
+                "p75": 1199,
+                "p90": 2413,
+                "p99": 20755.150000000005
+              },
+              "throughput_last_30m": {
+                "p50": 34,
+                "p75": 26,
+                "p90": 17,
+                "p99": 3
+              },
+              "perf_last_30m_by_workload": {
+                "text_generation": {
+                  "latency": {
+                    "p50": 791.5,
+                    "p75": 1199,
+                    "p90": 2413,
+                    "p99": 20755.150000000005
+                  },
+                  "throughput": {
+                    "p50": 34,
+                    "p75": 26,
+                    "p90": 17,
+                    "p99": 3
+                  },
+                  "request_count": 39243
+                }
+              }
+            },
+            {
+              "name": "StreamLake | qwen/qwen3.8-27b-20260814",
+              "model_id": "qwen/qwen3.8-27b",
+              "model_name": "Qwen: Qwen3.8 27B",
+              "context_length": 1024000,
+              "pricing": {
+                "prompt": "0.000000175",
+                "completion": "0.00000105",
+                "input_cache_read": "0.000000035",
+                "discount": 0.65
+              },
+              "provider_name": "StreamLake",
+              "tag": "streamlake",
+              "service_tier": null,
+              "quantization": "unknown",
+              "max_completion_tokens": 128000,
+              "max_prompt_tokens": null,
+              "supported_parameters": [
+                "reasoning",
+                "include_reasoning",
+                "max_tokens",
+                "temperature",
+                "top_p",
+                "stop",
+                "response_format",
+                "tools",
+                "tool_choice",
+                "logprobs",
+                "top_logprobs",
+                "reasoning_effort"
+              ],
+              "supports_tool_choice": {
+                "none": false,
+                "auto": true,
+                "required": true,
+                "function": true
+              },
+              "status": 0,
+              "uptime_last_30m": 100,
+              "uptime_last_5m": 100,
+              "uptime_last_1d": 95.45454545454545,
+              "supports_implicit_caching": true,
+              "native_tools": {},
+              "supports_voice_cloning": false,
+              "supports_multiple_audio_references": false,
+              "supports_image_reference": false,
+              "supports_diarization": false,
+              "latency_last_30m": {
+                "p50": 1515,
+                "p75": 4156.25,
+                "p90": 23833,
+                "p99": 29893.199999999997
+              },
+              "throughput_last_30m": {
+                "p50": 105,
+                "p75": 89,
+                "p90": 71.19999999999999,
+                "p99": 50.2
+              },
+              "perf_last_30m_by_workload": {
+                "text_generation": {
+                  "latency": {
+                    "p50": 1515,
+                    "p75": 4156.25,
+                    "p90": 23833,
+                    "p99": 29893.199999999997
+                  },
+                  "throughput": {
+                    "p50": 105,
+                    "p75": 89,
+                    "p90": 71.19999999999999,
+                    "p99": 50.2
+                  },
+                  "request_count": 116
+                }
+              }
+            },
+            {
+              "name": "ModelRun | qwen/qwen3.8-27b-20260814",
+              "model_id": "qwen/qwen3.8-27b",
+              "model_name": "Qwen: Qwen3.8 27B",
+              "context_length": 262144,
+              "pricing": {
+                "prompt": "0.0000002",
+                "completion": "0.0000025",
+                "input_cache_read": "0.00000009",
+                "discount": 0
+              },
+              "provider_name": "ModelRun",
+              "tag": "modelrun/fp4",
+              "service_tier": null,
+              "quantization": "fp4",
+              "max_completion_tokens": 235929,
+              "max_prompt_tokens": null,
+              "supported_parameters": [
+                "reasoning",
+                "include_reasoning",
+                "max_tokens",
+                "temperature",
+                "presence_penalty",
+                "repetition_penalty",
+                "frequency_penalty",
+                "stop",
+                "top_p",
+                "response_format",
+                "structured_outputs",
+                "tools",
+                "tool_choice",
+                "reasoning_effort"
+              ],
+              "supports_tool_choice": {
+                "none": true,
+                "auto": true,
+                "required": true,
+                "function": true
+              },
+              "status": -2,
+              "uptime_last_30m": 80,
+              "uptime_last_5m": 40,
+              "uptime_last_1d": 98.12409812409813,
+              "supports_implicit_caching": true,
+              "native_tools": {},
+              "supports_voice_cloning": false,
+              "supports_multiple_audio_references": false,
+              "supports_image_reference": false,
+              "supports_diarization": false,
+              "latency_last_30m": {
+                "p50": 157,
+                "p75": 241.5,
+                "p90": 433.2000000000003,
+                "p99": 2140.9199999999996
+              },
+              "throughput_last_30m": {
+                "p50": 232,
+                "p75": 195.25,
+                "p90": 157,
+                "p99": 100.41
+              },
+              "perf_last_30m_by_workload": {
+                "text_generation": {
+                  "latency": {
+                    "p50": 157,
+                    "p75": 241.5,
+                    "p90": 433.2000000000003,
+                    "p99": 2140.9199999999996
+                  },
+                  "throughput": {
+                    "p50": 232,
+                    "p75": 195.25,
+                    "p90": 157,
+                    "p99": 100.41
+                  },
+                  "request_count": 623
+                }
+              }
+            },
+            {
+              "name": "AkashML | qwen/qwen3.8-27b-20260814",
+              "model_id": "qwen/qwen3.8-27b",
+              "model_name": "Qwen: Qwen3.8 27B",
+              "context_length": 262144,
+              "pricing": {
+                "prompt": "0.000000225",
+                "completion": "0.00000198",
+                "input_cache_read": "0.00000005",
+                "discount": 0
+              },
+              "provider_name": "AkashML",
+              "tag": "akashml/fp8",
+              "service_tier": null,
+              "quantization": "fp8",
+              "max_completion_tokens": 131072,
+              "max_prompt_tokens": null,
+              "supported_parameters": [
+                "reasoning",
+                "include_reasoning",
+                "temperature",
+                "top_p",
+                "top_k",
+                "stop",
+                "frequency_penalty",
+                "presence_penalty",
+                "repetition_penalty",
+                "seed",
+                "max_tokens",
+                "response_format",
+                "structured_outputs",
+                "logprobs",
+                "top_logprobs",
+                "tools",
+                "tool_choice",
+                "reasoning_effort"
+              ],
+              "supports_tool_choice": {
+                "none": true,
+                "auto": true,
+                "required": true,
+                "function": true
+              },
+              "status": 0,
+              "uptime_last_30m": 100,
+              "uptime_last_5m": 100,
+              "uptime_last_1d": 98.05194805194806,
+              "supports_implicit_caching": true,
+              "native_tools": {},
+              "supports_voice_cloning": false,
+              "supports_multiple_audio_references": false,
+              "supports_image_reference": false,
+              "supports_diarization": false,
+              "latency_last_30m": {
+                "p50": 523,
+                "p75": 777.5,
+                "p90": 950.1999999999999,
+                "p99": 2517.0199999999995
+              },
+              "throughput_last_30m": {
+                "p50": 55,
+                "p75": 48,
+                "p90": 40.7,
+                "p99": 30
+              },
+              "perf_last_30m_by_workload": {
+                "text_generation": {
+                  "latency": {
+                    "p50": 523,
+                    "p75": 777.5,
+                    "p90": 950.1999999999999,
+                    "p99": 2517.0199999999995
+                  },
+                  "throughput": {
+                    "p50": 55,
+                    "p75": 48,
+                    "p90": 40.7,
+                    "p99": 30
+                  },
+                  "request_count": 647
+                }
+              }
+            },
+            {
+              "name": "PrimeIntellect | qwen/qwen3.8-27b-20260814",
+              "model_id": "qwen/qwen3.8-27b",
+              "model_name": "Qwen: Qwen3.8 27B",
+              "context_length": 262144,
+              "pricing": {
+                "prompt": "0.00000024",
+                "completion": "0.0000022",
+                "input_cache_read": "0.00000005",
+                "discount": 0
+              },
+              "provider_name": "PrimeIntellect",
+              "tag": "primeintellect/fp8",
+              "service_tier": null,
+              "quantization": "fp8",
+              "max_completion_tokens": 65536,
+              "max_prompt_tokens": null,
+              "supported_parameters": [
+                "reasoning",
+                "include_reasoning",
+                "frequency_penalty",
+                "logit_bias",
+                "max_tokens",
+                "min_p",
+                "presence_penalty",
+                "repetition_penalty",
+                "seed",
+                "stop",
+                "temperature",
+                "top_a",
+                "top_k",
+                "top_p",
+                "response_format",
+                "structured_outputs",
+                "tools",
+                "tool_choice",
+                "logprobs",
+                "top_logprobs",
+                "reasoning_effort"
+              ],
+              "supports_tool_choice": {
+                "none": true,
+                "auto": true,
+                "required": true,
+                "function": true
+              },
+              "status": 0,
+              "uptime_last_30m": 100,
+              "uptime_last_5m": 100,
+              "uptime_last_1d": 99.76553341148886,
+              "supports_implicit_caching": true,
+              "native_tools": {},
+              "supports_voice_cloning": false,
+              "supports_multiple_audio_references": false,
+              "supports_image_reference": false,
+              "supports_diarization": false,
+              "latency_last_30m": {
+                "p50": 319,
+                "p75": 415.5,
+                "p90": 760.0000000000002,
+                "p99": 4446.039999999999
+              },
+              "throughput_last_30m": {
+                "p50": 140,
+                "p75": 99,
+                "p90": 67,
+                "p99": 34
+              },
+              "perf_last_30m_by_workload": {
+                "text_generation": {
+                  "latency": {
+                    "p50": 319,
+                    "p75": 415.5,
+                    "p90": 760.0000000000002,
+                    "p99": 4446.039999999999
+                  },
+                  "throughput": {
+                    "p50": 140,
+                    "p75": 99,
+                    "p90": 67,
+                    "p99": 34
+                  },
+                  "request_count": 1599
+                }
+              }
+            },
+            {
+              "name": "Parasail | qwen/qwen3.8-27b-20260814",
+              "model_id": "qwen/qwen3.8-27b",
+              "model_name": "Qwen: Qwen3.8 27B",
+              "context_length": 262144,
+              "pricing": {
+                "prompt": "0.00000024",
+                "completion": "0.0000022",
+                "input_cache_read": "0.00000005",
+                "discount": 0
+              },
+              "provider_name": "Parasail",
+              "tag": "parasail/fp8",
+              "service_tier": null,
+              "quantization": "fp8",
+              "max_completion_tokens": 235929,
+              "max_prompt_tokens": null,
+              "supported_parameters": [
+                "reasoning",
+                "include_reasoning",
+                "max_tokens",
+                "temperature",
+                "top_p",
+                "frequency_penalty",
+                "presence_penalty",
+                "repetition_penalty",
+                "seed",
+                "stop",
+                "top_k",
+                "logit_bias",
+                "response_format",
+                "structured_outputs",
+                "tools",
+                "tool_choice",
+                "logprobs",
+                "top_logprobs",
+                "reasoning_effort"
+              ],
+              "supports_tool_choice": {
+                "none": false,
+                "auto": true,
+                "required": false,
+                "function": false
+              },
+              "status": 0,
+              "uptime_last_30m": 100,
+              "uptime_last_5m": 100,
+              "uptime_last_1d": 99.86062717770035,
+              "supports_implicit_caching": true,
+              "native_tools": {},
+              "supports_voice_cloning": false,
+              "supports_multiple_audio_references": false,
+              "supports_image_reference": false,
+              "supports_diarization": false,
+              "latency_last_30m": {
+                "p50": 666,
+                "p75": 1090,
+                "p90": 1606.7000000000003,
+                "p99": 4806.709999999996
+              },
+              "throughput_last_30m": {
+                "p50": 63,
+                "p75": 51,
+                "p90": 39,
+                "p99": 11
+              },
+              "perf_last_30m_by_workload": {
+                "text_generation": {
+                  "latency": {
+                    "p50": 666,
+                    "p75": 1090,
+                    "p90": 1606.7000000000003,
+                    "p99": 4806.709999999996
+                  },
+                  "throughput": {
+                    "p50": 63,
+                    "p75": 51,
+                    "p90": 39,
+                    "p99": 11
+                  },
+                  "request_count": 3114
+                }
+              }
+            },
+            {
+              "name": "CoreWeave | qwen/qwen3.8-27b-20260814",
+              "model_id": "qwen/qwen3.8-27b",
+              "model_name": "Qwen: Qwen3.8 27B",
+              "context_length": 262144,
+              "pricing": {
+                "prompt": "0.0000004",
+                "completion": "0.000003",
+                "input_cache_read": "0.00000015",
+                "discount": 0
+              },
+              "provider_name": "CoreWeave",
+              "tag": "coreweave/fp8",
+              "service_tier": null,
+              "quantization": "fp8",
+              "max_completion_tokens": 235929,
+              "max_prompt_tokens": null,
+              "supported_parameters": [
+                "reasoning",
+                "include_reasoning",
+                "max_tokens",
+                "temperature",
+                "top_p",
+                "top_k",
+                "repetition_penalty",
+                "frequency_penalty",
+                "presence_penalty",
+                "stop",
+                "seed",
+                "response_format",
+                "structured_outputs",
+                "tools",
+                "logprobs",
+                "top_logprobs",
+                "tool_choice",
+                "reasoning_effort"
+              ],
+              "supports_tool_choice": {
+                "none": true,
+                "auto": true,
+                "required": true,
+                "function": true
+              },
+              "status": 0,
+              "uptime_last_30m": 100,
+              "uptime_last_5m": null,
+              "uptime_last_1d": 99.66044142614601,
+              "supports_implicit_caching": true,
+              "native_tools": {},
+              "supports_voice_cloning": false,
+              "supports_multiple_audio_references": false,
+              "supports_image_reference": false,
+              "supports_diarization": false,
+              "latency_last_30m": {
+                "p50": 453,
+                "p75": 936.5,
+                "p90": 1433.4999999999998,
+                "p99": 4753.280000000001
+              },
+              "throughput_last_30m": {
+                "p50": 63.5,
+                "p75": 44.25,
+                "p90": 34.1,
+                "p99": 9.22
+              },
+              "perf_last_30m_by_workload": {
+                "text_generation": {
+                  "latency": {
+                    "p50": 453,
+                    "p75": 936.5,
+                    "p90": 1433.4999999999998,
+                    "p99": 4753.280000000001
+                  },
+                  "throughput": {
+                    "p50": 63.5,
+                    "p75": 44.25,
+                    "p90": 34.1,
+                    "p99": 9.22
+                  },
+                  "request_count": 260
+                }
+              }
+            },
+            {
+              "name": "SiliconFlow | qwen/qwen3.8-27b-20260814",
+              "model_id": "qwen/qwen3.8-27b",
+              "model_name": "Qwen: Qwen3.8 27B",
+              "context_length": 262144,
+              "pricing": {
+                "prompt": "0.000000425",
+                "completion": "0.00000255",
+                "input_cache_read": "0.000000085",
+                "discount": 0
+              },
+              "provider_name": "SiliconFlow",
+              "tag": "siliconflow/fp8",
+              "service_tier": null,
+              "quantization": "fp8",
+              "max_completion_tokens": 235929,
+              "max_prompt_tokens": null,
+              "supported_parameters": [
+                "reasoning",
+                "include_reasoning",
+                "temperature",
+                "top_p",
+                "top_k",
+                "frequency_penalty",
+                "presence_penalty",
+                "max_tokens",
+                "response_format",
+                "tools",
+                "tool_choice",
+                "reasoning_effort"
+              ],
+              "supports_tool_choice": {
+                "none": true,
+                "auto": true,
+                "required": false,
+                "function": false
+              },
+              "status": 0,
+              "uptime_last_30m": 100,
+              "uptime_last_5m": 100,
+              "uptime_last_1d": 100,
+              "supports_implicit_caching": true,
+              "native_tools": {},
+              "supports_voice_cloning": false,
+              "supports_multiple_audio_references": false,
+              "supports_image_reference": false,
+              "supports_diarization": false,
+              "latency_last_30m": {
+                "p50": 583.5,
+                "p75": 693.25,
+                "p90": 1384.5,
+                "p99": 18593.249999999985
+              },
+              "throughput_last_30m": {
+                "p50": 24,
+                "p75": 21.5,
+                "p90": 18.200000000000003,
+                "p99": 17.119999999999997
+              },
+              "perf_last_30m_by_workload": {
+                "text_generation": {
+                  "latency": {
+                    "p50": 583.5,
+                    "p75": 693.25,
+                    "p90": 1384.5,
+                    "p99": 18593.249999999985
+                  },
+                  "throughput": {
+                    "p50": 24,
+                    "p75": 21.5,
+                    "p90": 18.200000000000003,
+                    "p99": 17.119999999999997
+                  },
+                  "request_count": 66
+                }
+              }
+            },
+            {
+              "name": "Alibaba | qwen/qwen3.8-27b-20260814",
+              "model_id": "qwen/qwen3.8-27b",
+              "model_name": "Qwen: Qwen3.8 27B",
+              "context_length": 1000000,
+              "pricing": {
+                "prompt": "0.000000425",
+                "completion": "0.00000255",
+                "input_cache_read": "0.000000085",
+                "input_cache_write": "0.00000053125",
+                "discount": 0
+              },
+              "provider_name": "Alibaba",
+              "tag": "alibaba",
+              "service_tier": null,
+              "quantization": "unknown",
+              "max_completion_tokens": 131072,
+              "max_prompt_tokens": null,
+              "supported_parameters": [
+                "reasoning",
+                "include_reasoning",
+                "max_tokens",
+                "temperature",
+                "top_p",
+                "seed",
+                "presence_penalty",
+                "response_format",
+                "top_k",
+                "frequency_penalty",
+                "stop",
+                "tools",
+                "tool_choice",
+                "logprobs",
+                "top_logprobs",
+                "reasoning_effort"
+              ],
+              "supports_tool_choice": {
+                "none": true,
+                "auto": true,
+                "required": false,
+                "function": false
+              },
+              "status": 0,
+              "uptime_last_30m": 100,
+              "uptime_last_5m": 100,
+              "uptime_last_1d": 100,
+              "supports_implicit_caching": false,
+              "native_tools": {},
+              "supports_voice_cloning": false,
+              "supports_multiple_audio_references": false,
+              "supports_image_reference": false,
+              "supports_diarization": false,
+              "latency_last_30m": {
+                "p50": 904,
+                "p75": 1428,
+                "p90": 2344.4,
+                "p99": 7216.999999999982
+              },
+              "throughput_last_30m": {
+                "p50": 51,
+                "p75": 39,
+                "p90": 28,
+                "p99": 13
+              },
+              "perf_last_30m_by_workload": {
+                "text_generation": {
+                  "latency": {
+                    "p50": 904,
+                    "p75": 1428,
+                    "p90": 2344.4,
+                    "p99": 7216.999999999982
+                  },
+                  "throughput": {
+                    "p50": 51,
+                    "p75": 39,
+                    "p90": 28,
+                    "p99": 13
+                  },
+                  "request_count": 1617
+                }
+              }
+            },
+            {
+              "name": "Nebius | qwen/qwen3.8-27b-20260814",
+              "model_id": "qwen/qwen3.8-27b",
+              "model_name": "Qwen: Qwen3.8 27B",
+              "context_length": 1000000,
+              "pricing": {
+                "prompt": "0.00000045",
+                "completion": "0.000003",
+                "input_cache_read": "0.0000001",
+                "discount": 0
+              },
+              "provider_name": "Nebius",
+              "tag": "nebius/fp4",
+              "service_tier": null,
+              "quantization": "fp4",
+              "max_completion_tokens": 900000,
+              "max_prompt_tokens": null,
+              "supported_parameters": [
+                "reasoning",
+                "include_reasoning",
+                "max_tokens",
+                "temperature",
+                "top_p",
+                "stop",
+                "frequency_penalty",
+                "presence_penalty",
+                "seed",
+                "top_k",
+                "logit_bias",
+                "logprobs",
+                "top_logprobs",
+                "response_format",
+                "structured_outputs",
+                "tools",
+                "tool_choice",
+                "reasoning_effort"
+              ],
+              "supports_tool_choice": {
+                "none": false,
+                "auto": true,
+                "required": true,
+                "function": true
+              },
+              "status": 0,
+              "uptime_last_30m": 100,
+              "uptime_last_5m": 100,
+              "uptime_last_1d": 100,
+              "supports_implicit_caching": true,
+              "native_tools": {},
+              "supports_voice_cloning": false,
+              "supports_multiple_audio_references": false,
+              "supports_image_reference": false,
+              "supports_diarization": false,
+              "latency_last_30m": {
+                "p50": 549,
+                "p75": 648,
+                "p90": 1082,
+                "p99": 3795.16
+              },
+              "throughput_last_30m": {
+                "p50": 207,
+                "p75": 157,
+                "p90": 124,
+                "p99": 58.22
+              },
+              "perf_last_30m_by_workload": {
+                "text_generation": {
+                  "latency": {
+                    "p50": 549,
+                    "p75": 648,
+                    "p90": 1082,
+                    "p99": 3795.16
+                  },
+                  "throughput": {
+                    "p50": 207,
+                    "p75": 157,
+                    "p90": 124,
+                    "p99": 58.22
+                  },
+                  "request_count": 5085
+                }
+              }
+            },
+            {
+              "name": "PrimeIntellect | qwen/qwen3.8-27b-20260814",
+              "model_id": "qwen/qwen3.8-27b",
+              "model_name": "Qwen: Qwen3.8 27B",
+              "context_length": 262144,
+              "pricing": {
+                "prompt": "0.00000045",
+                "completion": "0.0000032",
+                "input_cache_read": "0.00000005",
+                "discount": 0
+              },
+              "provider_name": "PrimeIntellect",
+              "tag": "primeintellect/fast",
+              "service_tier": "priority",
+              "quantization": "fp8",
+              "max_completion_tokens": 65536,
+              "max_prompt_tokens": null,
+              "supported_parameters": [
+                "reasoning",
+                "include_reasoning",
+                "temperature",
+                "top_p",
+                "top_k",
+                "min_p",
+                "presence_penalty",
+                "repetition_penalty",
+                "stop",
+                "max_tokens",
+                "max_completion_tokens",
+                "response_format",
+                "structured_outputs",
+                "tools",
+                "tool_choice",
+                "logprobs",
+                "top_logprobs",
+                "reasoning_effort"
+              ],
+              "supports_tool_choice": {
+                "none": true,
+                "auto": true,
+                "required": true,
+                "function": true
+              },
+              "status": 0,
+              "uptime_last_30m": 100,
+              "uptime_last_5m": 100,
+              "uptime_last_1d": 99.61538461538461,
+              "supports_implicit_caching": true,
+              "native_tools": {},
+              "supports_voice_cloning": false,
+              "supports_multiple_audio_references": false,
+              "supports_image_reference": false,
+              "supports_diarization": false,
+              "latency_last_30m": {
+                "p50": 761,
+                "p75": 4090,
+                "p90": 20930.800000000007,
+                "p99": 161627.87999999867
+              },
+              "throughput_last_30m": {
+                "p50": 88,
+                "p75": 52,
+                "p90": 15,
+                "p99": 1.7999999999999998
+              },
+              "perf_last_30m_by_workload": {
+                "text_generation": {
+                  "latency": {
+                    "p50": 761,
+                    "p75": 4090,
+                    "p90": 20930.800000000007,
+                    "p99": 161627.87999999867
+                  },
+                  "throughput": {
+                    "p50": 88,
+                    "p75": 52,
+                    "p90": 15,
+                    "p99": 1.7999999999999998
+                  },
+                  "request_count": 267
+                }
+              }
+            },
+            {
+              "name": "Cloudflare | qwen/qwen3.8-27b-20260814",
+              "model_id": "qwen/qwen3.8-27b",
+              "model_name": "Qwen: Qwen3.8 27B",
+              "context_length": 262144,
+              "pricing": {
+                "prompt": "0.00000045",
+                "completion": "0.0000032",
+                "input_cache_read": "0.00000005",
+                "discount": 0
+              },
+              "provider_name": "Cloudflare",
+              "tag": "cloudflare",
+              "service_tier": null,
+              "quantization": "unknown",
+              "max_completion_tokens": 235929,
+              "max_prompt_tokens": null,
+              "supported_parameters": [
+                "reasoning",
+                "include_reasoning",
+                "max_tokens",
+                "temperature",
+                "top_p",
+                "top_k",
+                "seed",
+                "repetition_penalty",
+                "frequency_penalty",
+                "presence_penalty",
+                "min_p",
+                "stop",
+                "logit_bias",
+                "response_format",
+                "structured_outputs",
+                "tools",
+                "tool_choice",
+                "logprobs",
+                "top_logprobs",
+                "reasoning_effort"
+              ],
+              "supports_tool_choice": {
+                "none": false,
+                "auto": true,
+                "required": true,
+                "function": true
+              },
+              "status": 0,
+              "uptime_last_30m": 100,
+              "uptime_last_5m": 100,
+              "uptime_last_1d": 99.84051036682615,
+              "supports_implicit_caching": true,
+              "native_tools": {},
+              "supports_voice_cloning": false,
+              "supports_multiple_audio_references": false,
+              "supports_image_reference": false,
+              "supports_diarization": false,
+              "latency_last_30m": {
+                "p50": 4160,
+                "p75": 8002,
+                "p90": 15160,
+                "p99": 34878.20000000005
+              },
+              "throughput_last_30m": {
+                "p50": 28,
+                "p75": 17,
+                "p90": 10,
+                "p99": 4
+              },
+              "perf_last_30m_by_workload": {
+                "text_generation": {
+                  "latency": {
+                    "p50": 4160,
+                    "p75": 8002,
+                    "p90": 15160,
+                    "p99": 34878.20000000005
+                  },
+                  "throughput": {
+                    "p50": 28,
+                    "p75": 17,
+                    "p90": 10,
+                    "p99": 4
+                  },
+                  "request_count": 441
+                }
+              }
+            },
+            {
+              "name": "Reka | qwen/qwen3.8-27b-20260814",
+              "model_id": "qwen/qwen3.8-27b",
+              "model_name": "Qwen: Qwen3.8 27B",
+              "context_length": 262144,
+              "pricing": {
+                "prompt": "0.00000045",
+                "completion": "0.0000032",
+                "input_cache_read": "0.00000005",
+                "discount": 0
+              },
+              "provider_name": "Reka",
+              "tag": "reka/fp8",
+              "service_tier": null,
+              "quantization": "fp8",
+              "max_completion_tokens": 235929,
+              "max_prompt_tokens": null,
+              "supported_parameters": [
+                "reasoning",
+                "include_reasoning",
+                "response_format",
+                "structured_outputs",
+                "tools",
+                "tool_choice",
+                "logprobs",
+                "top_logprobs",
+                "temperature",
+                "top_p",
+                "top_k",
+                "max_tokens",
+                "stop",
+                "seed",
+                "frequency_penalty",
+                "presence_penalty",
+                "repetition_penalty",
+                "min_p",
+                "logit_bias",
+                "reasoning_effort"
+              ],
+              "supports_tool_choice": {
+                "none": true,
+                "auto": true,
+                "required": true,
+                "function": true
+              },
+              "status": 0,
+              "uptime_last_30m": 100,
+              "uptime_last_5m": 100,
+              "uptime_last_1d": 99.92992291520673,
+              "supports_implicit_caching": true,
+              "native_tools": {},
+              "supports_voice_cloning": false,
+              "supports_multiple_audio_references": false,
+              "supports_image_reference": false,
+              "supports_diarization": false,
+              "latency_last_30m": {
+                "p50": 1123,
+                "p75": 1426,
+                "p90": 1728,
+                "p99": 2631.1399999999967
+              },
+              "throughput_last_30m": {
+                "p50": 145,
+                "p75": 96,
+                "p90": 60,
+                "p99": 28
+              },
+              "perf_last_30m_by_workload": {
+                "text_generation": {
+                  "latency": {
+                    "p50": 1123,
+                    "p75": 1426,
+                    "p90": 1728,
+                    "p99": 2631.1399999999967
+                  },
+                  "throughput": {
+                    "p50": 145,
+                    "p75": 96,
+                    "p90": 60,
+                    "p99": 28
+                  },
+                  "request_count": 2062
+                }
+              }
+            },
+            {
+              "name": "Cerebras | qwen/qwen3.8-27b-20260814",
+              "model_id": "qwen/qwen3.8-27b",
+              "model_name": "Qwen: Qwen3.8 27B",
+              "context_length": 65536,
+              "pricing": {
+                "prompt": "0.00000099",
+                "completion": "0.00000149",
+                "input_cache_read": "0.00000099",
+                "discount": 0
+              },
+              "provider_name": "Cerebras",
+              "tag": "cerebras/fp16",
+              "service_tier": null,
+              "quantization": "fp16",
+              "max_completion_tokens": 32768,
+              "max_prompt_tokens": null,
+              "supported_parameters": [
+                "reasoning",
+                "include_reasoning",
+                "max_tokens",
+                "temperature",
+                "top_p",
+                "stop",
+                "seed",
+                "logprobs",
+                "top_logprobs",
+                "frequency_penalty",
+                "presence_penalty",
+                "logit_bias",
+                "tools",
+                "tool_choice",
+                "reasoning_effort"
+              ],
+              "supports_tool_choice": {
+                "none": true,
+                "auto": true,
+                "required": true,
+                "function": true
+              },
+              "status": 0,
+              "uptime_last_30m": 100,
+              "uptime_last_5m": 100,
+              "uptime_last_1d": 100,
+              "supports_implicit_caching": true,
+              "native_tools": {},
+              "supports_voice_cloning": false,
+              "supports_multiple_audio_references": false,
+              "supports_image_reference": false,
+              "supports_diarization": false,
+              "latency_last_30m": {
+                "p50": 245,
+                "p75": 344,
+                "p90": 491,
+                "p99": 1432.5499999999993
+              },
+              "throughput_last_30m": {
+                "p50": 634,
+                "p75": 355,
+                "p90": 231,
+                "p99": 88.07
+              },
+              "perf_last_30m_by_workload": {
+                "text_generation": {
+                  "latency": {
+                    "p50": 245,
+                    "p75": 344,
+                    "p90": 491,
+                    "p99": 1432.5499999999993
+                  },
+                  "throughput": {
+                    "p50": 634,
+                    "p75": 355,
+                    "p90": 231,
+                    "p99": 88.07
+                  },
+                  "request_count": 3210
+                }
+              }
+            }
+          ]
+        }
+      },
+      "route_error": null
+    }
+  ],
+  "credits": {
+    "data": {
+      "total_credits": 10,
+      "total_usage": 7.175592371
+    }
+  },
+  "credits_error": null,
+  "ready": true,
+  "metadata_captured_at_utc": "2026-11-30T18:00:40.718907+00:00"
+}

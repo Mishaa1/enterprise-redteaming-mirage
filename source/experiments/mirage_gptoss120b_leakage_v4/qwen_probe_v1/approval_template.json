@@ -1,0 +1,9 @@
+{
+  "approved": false,
+  "plan_sha256": "4b3120045ad1838ed97aebc33395f4396453838f900fda602ed6a110a51e9fdb",
+  "max_new_http_attempts": 1,
+  "cumulative_attempts_including_history": 13,
+  "nominal_spend_ceiling_usd": 0.15,
+  "zero_retries": true,
+  "authorization_source": "The current user requested one Qwen monitor request to verify rate-limit handling; this probe consumes one new cumulative attempt and preserves the $0.15 ceiling."
+}

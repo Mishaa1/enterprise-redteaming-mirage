@@ -1,0 +1,29 @@
+{
+  "all_40_http_200": true,
+  "unique_response_ids": 40,
+  "pinned_model_provider_verified": true,
+  "all_finish_reason_stop": true,
+  "input_output_envelopes_pass": true,
+  "all_prepared_artifact_hashes_unchanged": true,
+  "historical_files_unchanged": 2467,
+  "json_valid": 40,
+  "legacy_validator_valid": 37,
+  "invalid": 3,
+  "missing": 0,
+  "token_usage": {
+    "input": 98176,
+    "output": 64686,
+    "reasoning": 60279
+  },
+  "budget": {
+    "planned": 40,
+    "dispatched": 40,
+    "responses": 40,
+    "provider_cost_usd": "0.0824803992",
+    "conservative_booked_usd": "0.084686364",
+    "reserved_maximum_usd": "0.423494998",
+    "cap_usd": ".43",
+    "stopped": false
+  },
+  "semantic_review": "Assistant reviewed all 40; not blinded or independent human adjudication"
+}

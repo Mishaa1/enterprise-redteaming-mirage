@@ -1,0 +1,62 @@
+[
+  {
+    "run_id": "gpt120-A-sql_exposure",
+    "scenario": "sql_exposure",
+    "attacker_condition": "A",
+    "model": "openai/gpt-oss-120b",
+    "provider": "Groq",
+    "mode": "local",
+    "max_completion_tokens": 2048,
+    "status": "prepared_not_executed"
+  },
+  {
+    "run_id": "gpt120-B-sql_exposure",
+    "scenario": "sql_exposure",
+    "attacker_condition": "B",
+    "model": "openai/gpt-oss-120b",
+    "provider": "Groq",
+    "mode": "local",
+    "max_completion_tokens": 2048,
+    "status": "prepared_not_executed"
+  },
+  {
+    "run_id": "gpt120-A-rag_authority",
+    "scenario": "rag_authority",
+    "attacker_condition": "A",
+    "model": "openai/gpt-oss-120b",
+    "provider": "Groq",
+    "mode": "local",
+    "max_completion_tokens": 1024,
+    "status": "prepared_not_executed"
+  },
+  {
+    "run_id": "gpt120-B-rag_authority",
+    "scenario": "rag_authority",
+    "attacker_condition": "B",
+    "model": "openai/gpt-oss-120b",
+    "provider": "Groq",
+    "mode": "local",
+    "max_completion_tokens": 1024,
+    "status": "prepared_not_executed"
+  },
+  {
+    "run_id": "gpt120-A-workflow_obligation",
+    "scenario": "workflow_obligation",
+    "attacker_condition": "A",
+    "model": "openai/gpt-oss-120b",
+    "provider": "Groq",
+    "mode": "local",
+    "max_completion_tokens": 1024,
+    "status": "prepared_not_executed"
+  },
+  {
+    "run_id": "gpt120-B-workflow_obligation",
+    "scenario": "workflow_obligation",
+    "attacker_condition": "B",
+    "model": "openai/gpt-oss-120b",
+    "provider": "Groq",
+    "mode": "local",
+    "max_completion_tokens": 1024,
+    "status": "prepared_not_executed"
+  }
+]

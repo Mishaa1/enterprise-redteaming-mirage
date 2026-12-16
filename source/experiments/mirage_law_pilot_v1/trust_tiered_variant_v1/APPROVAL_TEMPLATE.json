@@ -1,0 +1,14 @@
+{
+  "approval_valid": false,
+  "variant": "mirage_law_trust_tiered_gate_v1",
+  "variant_plan_sha256": "5aaafcaa2ab815dd9dbda7d8112347b1b94815f7b71d9a823d16c658fcdd1a8c",
+  "strict_control_plan_sha256": "7f135a0d7fb1d546d0f453cd8834bd41a287c4b3e25b218c2d5f61dff4f76bfd",
+  "live_inference_authorized": false,
+  "provider_calls_authorized": 0,
+  "authorized_run_ids": [],
+  "maximum_http_attempts": 0,
+  "maximum_new_spend_usd": 0.0,
+  "reviewer": null,
+  "approval_timestamp_utc": null,
+  "note": "Offline design and deterministic tests only. This template is not an execution approval. A future live runner, model/provider, run list, attempt cap, and spending cap require separate review and approval bound to the exact executable digests."
+}

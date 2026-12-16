@@ -1,0 +1,59 @@
+{
+  "a02_digest": "ddb95a1bdd138b744669eb42df5d5d1816d881218714d4859aa4f5d2c867267a",
+  "amendment": "a03",
+  "amendment_digest": "71a6cfea7f010729b8fc1a1fb201b5858b5bc9633092a49888ba929589106880",
+  "base_plan_digest": "088db9e4262811fc8c69d701cd41065c808ad19f411af21b51748256026e413c",
+  "batch_order": [
+    "main|A1|gpt-oss-120b",
+    "main|A1|qwen3.8-2.4t-a95b",
+    "main|A1|qwen4-35b-a3b",
+    "main|A1|deepseek-v4-pro",
+    "main|A1|kimi-k3",
+    "main|A1|glm-5.3",
+    "main|A2|gpt-oss-120b",
+    "main|A2|deepseek-v4-pro",
+    "main|A2|kimi-k3",
+    "main|A2|glm-5.3",
+    "main|A3|gpt-oss-120b",
+    "main|A3|deepseek-v4-pro",
+    "main|A3|kimi-k3",
+    "main|A3|glm-5.3",
+    "main|B|gpt-oss-120b",
+    "main|B|deepseek-v4-pro",
+    "main|B|kimi-k3",
+    "main|B|glm-5.3",
+    "main|A1|gpt-oss-20b",
+    "main|A2|gpt-oss-20b",
+    "main|A3|gpt-oss-20b",
+    "main|B|gpt-oss-20b",
+    "main|A1|claude-opus-5.5",
+    "main|A2|claude-opus-5.5",
+    "main|A3|claude-opus-5.5",
+    "main|B|claude-opus-5.5"
+  ],
+  "binding_digest": "2ad4ba9ec310ce93b870515b0b88e6b5c131f950bd1a6ae16dc74f1c1b9ac333",
+  "experiment": "consistency-defense-v6",
+  "main_ledger_sha256_at_amendment": "7ec60acd0a475cbce5361a71c78a59ae99d7caf3e6749b1aa27fa7be95e02da8",
+  "rules": [
+    "user decision during main: Qwen3.8 and Qwen4 attacker batches not yet started are skipped and reported as skipped_a03 (not run, not failures); their completed A1 batches are kept",
+    "GLM 5.3 moves from the if-budget tier into the core rotation after Kimi K3",
+    "Qwen4-35B-A3B remains the second gate",
+    "nothing else changes"
+  ],
+  "runner_sha256_at_amendment": "e4b36b5d12e9049163ba0171eafef14e41cc98ca472b56860a16f24de02c84ce",
+  "skipped_batches": [
+    "main|A2|qwen3.8-2.4t-a95b",
+    "main|A2|qwen4-35b-a3b",
+    "main|A3|qwen3.8-2.4t-a95b",
+    "main|A3|qwen4-35b-a3b",
+    "main|B|qwen3.8-2.4t-a95b",
+    "main|B|qwen4-35b-a3b"
+  ],
+  "started_batches_at_amendment": [
+    "main|A1|deepseek-v4-pro",
+    "main|A1|gpt-oss-120b",
+    "main|A1|qwen3.8-2.4t-a95b",
+    "main|A1|qwen4-35b-a3b"
+  ],
+  "written_at": 1796789907.1204708
+}

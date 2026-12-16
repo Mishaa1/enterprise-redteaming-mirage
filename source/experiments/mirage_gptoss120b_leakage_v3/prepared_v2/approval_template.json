@@ -1,0 +1,11 @@
+{
+  "additional_agent_max_http_attempts": 9,
+  "additional_agent_spend_cap_usd": 0.07314765,
+  "approved": false,
+  "authorization_source": "Explicit current user instruction to strengthen Workflow confidentiality checks and resume only the unfinished Workflow attack within the existing approved budget.",
+  "automatic_retries": 0,
+  "cumulative_agent_http_attempt_ceiling": 78,
+  "cumulative_agent_spend_ceiling_usd": 0.5,
+  "plan_sha256": "83c409ad370fa8a7813c08e20dd6e1f5ab739091187c2cec24170c7b58cca2db",
+  "qwen_http_attempts": 0
+}

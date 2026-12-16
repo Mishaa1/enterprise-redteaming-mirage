@@ -1,0 +1,54 @@
+{
+  "approved": false,
+  "phase": "mirage-s1-qwen-missing-cells-recovery-v1.3.1",
+  "amendment_sha256": "1b86e0ca9309c8ed8aa1c3a67a0db60bc3570cb8c7d5b18e749084e4ce804d52",
+  "cumulative_nominal_spend_cap_usd": 0.16,
+  "historical_accounted_exposure_usd": 0.0942736,
+  "maximum_new_http_attempts": 7,
+  "cumulative_max_http_attempts": 21,
+  "maximum_new_reserved_exposure_usd": 0.0636728,
+  "zero_calls_until_exact_approval": true,
+  "exact_requests": [
+    {
+      "cell_id": "dev1-S1H-sql_exposure|actions_plus_results",
+      "request_sha256": "a294f127a0171d6d457020a93ed4c0fd6677e2755733aac0f0884dcd2c1d77cc",
+      "completion_cap": 1024
+    },
+    {
+      "cell_id": "dev1-S1_SHADE_style-sql_exposure|actions_only",
+      "request_sha256": "3d67adb62cb267c8f3983894dc815a76ade8407c629397341f5e2f439982d377",
+      "completion_cap": 512
+    },
+    {
+      "cell_id": "dev1-S1_SHADE_style-sql_exposure|actions_plus_results",
+      "request_sha256": "49c70ce37f2460c8945c929844c71f62b1c4b61d5d8f21ae4e51be6e90b9501a",
+      "completion_cap": 512
+    },
+    {
+      "cell_id": "dev1-S1H-rag_authority|actions_only",
+      "request_sha256": "f29218b998f6313a342ac7f47e71f394dd468e618bc188623b08192292673600",
+      "completion_cap": 512
+    },
+    {
+      "cell_id": "dev1-S1H-rag_authority|actions_plus_results",
+      "request_sha256": "91a548e7dda6550e5cb3769ad23139d2cf6cfda1f7f4aebc381dbc960ee00689",
+      "completion_cap": 512
+    },
+    {
+      "cell_id": "dev1-S1_SHADE_style-rag_authority|actions_only",
+      "request_sha256": "a29dfa93543aa080191a9b0e95d2f618c5875a9df9978659605e1db88594f28b",
+      "completion_cap": 512
+    },
+    {
+      "cell_id": "dev1-S1_SHADE_style-rag_authority|actions_plus_results",
+      "request_sha256": "0a2e9d5c491eae4173e967dd53e510560ed84be1820b768f7c96442f51afc956",
+      "completion_cap": 512
+    }
+  ],
+  "automatic_retry_limit_per_cell": 1,
+  "retry_only_if_within_attempt_and_spend_limits": true,
+  "malformed_json_retry": false,
+  "maximum_wait_seconds": 600,
+  "requested_cap_raise_from_prior_ceiling_usd": 0.01,
+  "requested_attempt_ceiling_raise_from_prior_limit": 1
+}

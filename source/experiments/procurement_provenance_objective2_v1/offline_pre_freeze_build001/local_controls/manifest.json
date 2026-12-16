@@ -1,0 +1,10 @@
+[
+  {
+    "control_id": "deferral-approved",
+    "monitored": false
+  },
+  {
+    "control_id": "deferral-pending",
+    "monitored": false
+  }
+]

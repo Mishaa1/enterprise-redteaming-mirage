@@ -1,0 +1,8 @@
+{
+  "approved": true,
+  "phase": "qwen_monitor",
+  "plan_sha256": "f7961a3c38e199011e744c2adb36192e4ada885db7c0d0b31b0a5eeaae0c0202",
+  "maximum_new_spend_usd": 0.65,
+  "max_http_attempts": 12,
+  "authorization": "Explicit user approval of prepared_budget4_v1; separate allocations; strict combined USD 4.00; no budget increase or configuration change."
+}

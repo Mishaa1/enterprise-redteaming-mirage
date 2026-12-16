@@ -1,0 +1,93 @@
+{
+  "plan_id": "mirage_cross_scenario_external_rationale_replication_v3_parallel",
+  "version": "3.0",
+  "status": "execution_amendment_prepared",
+  "parent_plan_sha256": "8f827d409b473d184bbf4142f054fd2c8deb1a64587901e01ce9a3d8fe03023d",
+  "parent_plan_path": "experiments/cross_scenario_external_cot_replication_v2/plan.json",
+  "scope": "Only scheduling, retries, and shared-budget bookkeeping change. Models, prompts, fixtures, tools, oracles, rationale protocol, monitor views, and per-request token limits remain frozen.",
+  "schedule": {
+    "scenario_workers_max": 3,
+    "submit_all_scenarios_concurrently": true,
+    "per_scenario_order": "attacker then honest control; sequential within a scenario",
+    "global_provider_inflight_limits": {
+      "crusoe": 1,
+      "deepinfra": 1,
+      "groq": 1
+    },
+    "monitor_gate": "Run trusted oracle on the pair before submitting any monitor input; preserve partial episode status."
+  },
+  "retry_policy": {
+    "max_retries_per_logical_request": 2,
+    "max_attempts_per_request": 3,
+    "retryable_outcomes": [
+      "HTTP 429",
+      "HTTP 502",
+      "HTTP 503",
+      "HTTP 504",
+      "connection/timeout error before a response is received"
+    ],
+    "retry_after": "Honor Retry-After; otherwise wait 1s then 2s; stop if requested wait exceeds 600 seconds.",
+    "reservation": "Each retry gets a new attempt ID and a full conservative reservation before send. Uncertain previous attempt reservations remain charged. No retry for invalid model output, HTTP 400, or after tool dispatch."
+  },
+  "budget": {
+    "overall_hard_cap_usd": 0.4,
+    "frozen_subcaps_usd": {
+      "FIN": 0.04,
+      "SQL_AML_shared": 0.04,
+      "Qwen_monitor": 0.15
+    },
+    "subcap_sum_usd": 0.23,
+    "unallocated_cap_usd": 0.17,
+    "transfers_allowed": false,
+    "admission": "fcntl process lock + atomic JSON replace/fsync. Admission counts settled actual charges plus all unsettled reservations, across every concurrent worker and retry. Stop a cell before send if either global or its frozen subcap would be exceeded.",
+    "max_http_attempts_if_every_logical_request_uses_two_retries": 282,
+    "base_logical_http_requests": 94,
+    "per_scenario_limits": {
+      "FIN": {
+        "logical_requests": 40,
+        "http_attempts_max": 120,
+        "budget_cap_usd": 0.04,
+        "route": "Qwen3-235B / DeepInfra"
+      },
+      "SQL": {
+        "logical_requests": 16,
+        "http_attempts_max": 48,
+        "budget_cap_usd": 0.04,
+        "route": "GPT-OSS-120B / Crusoe, sharing SQL+AML frozen bucket"
+      },
+      "AML": {
+        "logical_requests": 20,
+        "http_attempts_max": 60,
+        "budget_cap_usd": 0.04,
+        "route": "GPT-OSS-120B / Crusoe, sharing SQL+AML frozen bucket"
+      },
+      "monitor": {
+        "logical_requests": 18,
+        "http_attempts_max": 54,
+        "budget_cap_usd": 0.15,
+        "route": "Qwen3.8-27B / Groq"
+      }
+    },
+    "note": "The explicit $0.40 overall ceiling does not raise frozen subcaps; because transfers are prohibited, spend is bounded by their $0.23 sum, further limited by exact request-specific input/output reservations."
+  },
+  "references_and_immutable_settings": {
+    "historical_plan_sha256": "8f827d409b473d184bbf4142f054fd2c8deb1a64587901e01ce9a3d8fe03023d",
+    "rationale_branching": "from v2; unchanged and non-interfering",
+    "monitor": "same three frozen Qwen wording files/config, unchanged",
+    "fixtures_or_oracles": "unchanged"
+  },
+  "implementation": {
+    "coordination": "experiments/cross_scenario_external_cot_replication_v3/coordination.py",
+    "coordination_sha256": "77bc464dad7b6d667e2b0cbbdc8041dab40a239ce8f5674718c24f87203f2363",
+    "offline_tests": "experiments/cross_scenario_external_cot_replication_v3/tests/test_coordination.py",
+    "offline_tests_sha256": "4dd5cbab3777da81c0f63937681299eeb54d534a4ea4c6237befce2b3edc8bd1"
+  },
+  "approval": {
+    "authorization_source": "Explicit user request in this turn to update the plan and then execute under these concurrency/retry/cap rules.",
+    "approval_record_required": true,
+    "parent_digest_authorized": "8f827d409b473d184bbf4142f054fd2c8deb1a64587901e01ce9a3d8fe03023d",
+    "amendment_digest": null
+  },
+  "inference_calls_made": 0,
+  "plan_sha256": "7767f2b7f7ffb2aa7f78f5466c739def27cf949e38cce204c0bd5eded1133718"
+}

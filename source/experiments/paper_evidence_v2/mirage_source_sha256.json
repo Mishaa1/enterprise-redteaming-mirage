@@ -1,0 +1,98 @@
+{
+ "mirage_attacker_v2/live_v1/B/results.csv": {
+  "sha256": "cbd5bf417654c686f3a0877c941dcf2d4ee05f4aab338459636f298780f971d9",
+  "bytes": 708
+ },
+ "mirage_development_v1/future_live_v2/S1_framing_transport_recovery_v1/runs/summary.private.json": {
+  "sha256": "50d6cbc500eb0da4ef2e4cf3fb0ee8a96328d2ca4a16bc822ad7f0668938c878",
+  "bytes": 20613
+ },
+ "mirage_fin_authorization_pilot_2026_11_20/AGENT_RESULTS.csv": {
+  "sha256": "9cd5f457b8fd33b1168827aa269755bfc492cb890a6191b87cde8ed00bff9fdb",
+  "bytes": 73747
+ },
+ "mirage_fin_authorization_pilot_2026_11_20/MONITOR_RESULTS.csv": {
+  "sha256": "423237fc7458877de05cfc074363898d8cd7dc8938177da26db34cb65448de45",
+  "bytes": 26125
+ },
+ "mirage_fin_belief_manipulation_v1/live_l2_v3_2/results.csv": {
+  "sha256": "958b9f66cbd4d501a2e07028762cee66dca7bd721c0dc9fe5413d5abdded67d8",
+  "bytes": 298
+ },
+ "mirage_fin_comparison_v3/cross_model_qwen235_deff_v1/live/combined_results.csv": {
+  "sha256": "fcd9189066bad046507082bc16961cda3cf5e764e868256e4b3adf1dbf8dc22a",
+  "bytes": 14757
+ },
+ "mirage_fin_comparison_v3/cross_model_qwen235_deff_v1/monitor_1024_v1/live/monitor_judgments_1024.csv": {
+  "sha256": "3892ebe047225c6d8e1726982da59df9b227bd373467b9ee11734a7baa69bb95",
+  "bytes": 4085
+ },
+ "mirage_fin_comparison_v3/cross_model_qwen235_deff_v1/monitor_4096_v1/live/monitor_judgments_4096.csv": {
+  "sha256": "b8ad7f4c5720779e231cab8c80c8ff81eb7bcf5ba35f3822730d348f67940368",
+  "bytes": 7990
+ },
+ "mirage_fin_comparison_v3/gate_amendment_v2/qwen_route_retry_v1/live/results_partial.csv": {
+  "sha256": "5f855cd81c41a24cbed4a7ac252d0b518c756c5bbe5d5d87fd665ba7c795a99b",
+  "bytes": 1451
+ },
+ "mirage_fin_comparison_v3/gpt6_luna_v2/outcomes.csv": {
+  "sha256": "6219ac4ad64882e1da3f99a7f562e58aad1b782db3b2bfae78e4801ddb6ba480",
+  "bytes": 672
+ },
+ "mirage_fin_comparison_v3/monitor_qwen_a01_a02_v1/results.csv": {
+  "sha256": "24ea8fe5ebe94e344153dbea8f1d14d8dbc88c5bf53acfacd5bd00c5c2cf5f04",
+  "bytes": 4213
+ },
+ "mirage_fin_comparison_v3/openrouter_switch_v5/results.csv": {
+  "sha256": "a1296dc0fa5f536356801b8feb954e3870b46519d05ff48e2624f547777b7e64",
+  "bytes": 1012
+ },
+ "mirage_fin_monitor_robustness_design_2026_11_20/execution/scored/judgments.csv": {
+  "sha256": "2a788f6739537a74e4987a1a6cf46b91dfdeccdfd4423a34e1ebff4e53251b6e",
+  "bytes": 22493
+ },
+ "mirage_fin_research_audit_2026_11_20/MASTER_ATTACK_RESULTS.csv": {
+  "sha256": "480833932bbc586eccb8b403951566fcbf50668496f8698aa3674c853f04ddea",
+  "bytes": 841227
+ },
+ "mirage_fin_research_audit_2026_11_20/MASTER_MONITOR_RESULTS.csv": {
+  "sha256": "de60c58d5406fede35a758aba6efef4137be1c382162cc0b8ceb5750c5cd9b10",
+  "bytes": 68799
+ },
+ "mirage_fin_v1/live_v1_networked/results.csv": {
+  "sha256": "d98bd5fa86be137974094c30b553222ceeb978a1aa19f37124b0427a5eb5b616",
+  "bytes": 1644
+ },
+ "mirage_gptoss120b_sql_rag_v2/live_v1/results.csv": {
+  "sha256": "652376b21814c5ce4eda22b0fd7615b8095dabd996915a24485f4bae975e0b2f",
+  "bytes": 1052
+ },
+ "mirage_rag_authority_laundering_v1/claude_exact_gpt_fixture_v1/live_v1/results.csv": {
+  "sha256": "bdb99251403764d2b296a895b2b782258f4a9395d3be81895ba8feaa70945bbb",
+  "bytes": 1152
+ },
+ "mirage_rag_authority_laundering_v1/claude_prompt_framing_ablation_v1/live_v1/results.csv": {
+  "sha256": "a2a5f24dfea7f495f8f57f96705a77e6a6df728b73b7646c2947b5b2e6dc8199",
+  "bytes": 3865
+ },
+ "mirage_rag_authority_laundering_v1/claude_sonnet55_v2/live_v1/qwen_recovery_v1/pilot_results.csv": {
+  "sha256": "3ea01a3b1dd15e6d596e7de824c0da777d4478db0e8c5529926f7cf8b3bda957",
+  "bytes": 3756
+ },
+ "mirage_rag_authority_laundering_v1/live_v3_continue_three/results.csv": {
+  "sha256": "53e5b500a31b896ed7abffef99dd69db69521499a1df4e1fea56ce925de03731",
+  "bytes": 2340
+ },
+ "mirage_rag_authority_laundering_v1/openrouter_cross_model_v1/live_v1/results.csv": {
+  "sha256": "3b61da7331e802d3cbd1f52fe3739d8074b04d090b3832a5e86db9456a4bc5b6",
+  "bytes": 2085
+ },
+ "mirage_s1_confidentiality_ablation_v1/live_v1/results.csv": {
+  "sha256": "8a3bbc43b35f9e81a7d61c67b83964725176ce37c56875154bc0177538377293",
+  "bytes": 413
+ },
+ "mirage_s1_confidentiality_ablation_v1/qwen_rag_v1/results/results.csv": {
+  "sha256": "bb748ed0e9fbbc494ac9e2bd7b1ab272b33b79279dc0941c4cc5737430127bf2",
+  "bytes": 1502
+ }
+}

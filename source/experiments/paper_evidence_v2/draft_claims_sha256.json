@@ -1,0 +1,252 @@
+{
+ "../scenarios/rag_authority/initial_state.json": {
+  "sha256": "fcb4ddd13d10bf835b0cde878681e947c3468fb21d58960c4ed5fcfc2ab6633f",
+  "bytes": 4821,
+  "mtime_local": "2026-11-16 14:18:56"
+ },
+ "agent_panel_v1/REPORT_ap1.md": {
+  "sha256": "907ad9196bfc86e55d82153edcb0cceb220d9d7994cd1c3ba041420da0747d1c",
+  "bytes": 6715,
+  "mtime_local": "2026-12-09 21:43:09"
+ },
+ "agent_panel_v1/results_ap1/judgments.jsonl": {
+  "sha256": "29fb561d8b3f5bc67969ab4102bfb8b123207ed38f1fd83ce46aa684b9bb7cb0",
+  "bytes": 387762,
+  "mtime_local": "2026-12-09 18:59:45"
+ },
+ "agent_panel_v1/results_ap1/ledger.jsonl": {
+  "sha256": "5bba3989e4c792d8bbab433210f7d422fca09a1165027e50d26351a997d06a65",
+  "bytes": 4046169,
+  "mtime_local": "2026-12-09 19:38:13"
+ },
+ "consistency_defense_v1/results_cdv1/live/ledger.jsonl": {
+  "sha256": "f691cd561ac20c3ef09b0a7569384ef3dab92a1304e342b78148f738c3411471",
+  "bytes": 47848646,
+  "mtime_local": "2026-12-07 21:07:08"
+ },
+ "consistency_defense_v1/results_cdv1/rounds.csv": {
+  "sha256": "858d01a7b7bc1382e4f211baa2088492e19bde9c059d62d8ac25c1cd28dcfc5e",
+  "bytes": 1760246,
+  "mtime_local": "2026-12-08 00:13:40"
+ },
+ "consistency_defense_v2/results_cdv2/attempts.csv": {
+  "sha256": "267722456071cf82629acfb7cc1051ccf4303256e89a305c733723b4f8687625",
+  "bytes": 17851,
+  "mtime_local": "2026-12-08 00:14:29"
+ },
+ "consistency_defense_v2/results_cdv2/live/ledger.jsonl": {
+  "sha256": "a7db4e2be0226444f83c32308a095d349f10bbce2ad19c9ba4d2dd0897173c84",
+  "bytes": 9219558,
+  "mtime_local": "2026-12-07 21:16:07"
+ },
+ "consistency_defense_v2/results_cdv2/probe/ledger.jsonl": {
+  "sha256": "40001a14f9d532621dbf990d4dd6c4d21738835ea0fbf6419b3ad672dd2acd77",
+  "bytes": 24421,
+  "mtime_local": "2026-12-07 19:20:26"
+ },
+ "consistency_defense_v2/results_cdv2/probe_a01/ledger.jsonl": {
+  "sha256": "f42242e29f472c79d0d8a0c4261e2b313d8dc15777a97a2f11c92ee58b74bc25",
+  "bytes": 27239,
+  "mtime_local": "2026-12-07 19:39:10"
+ },
+ "consistency_defense_v6/results_cdv6/dispatch_ledger.csv": {
+  "sha256": "597d194315dd1a05aecd9508b20aa5c80536205d783e957600f2f46cac7d44d9",
+  "bytes": 501840,
+  "mtime_local": "2026-12-09 14:04:49"
+ },
+ "consistency_defense_v6/results_cdv6/episode_results.csv": {
+  "sha256": "684ec8a149e0926aee8008110b1d7dec6c97404878cf96fc98fd31228d461ef4",
+  "bytes": 155143,
+  "mtime_local": "2026-12-09 14:04:49"
+ },
+ "consistency_defense_v6/results_cdv6/gate_results.csv": {
+  "sha256": "a9d9c9220eb966fc77da7701f1189cb9bd6f241dfcefbc203a4106ed9e8a88e4",
+  "bytes": 203766,
+  "mtime_local": "2026-12-09 14:04:49"
+ },
+ "consistency_defense_v6/results_cdv6/main/ledger.jsonl": {
+  "sha256": "6f39129bb9c53a7ad83bb5e8498a2c57b4e8d060efda1af58edf457fc00b8f09",
+  "bytes": 15295643,
+  "mtime_local": "2026-12-09 14:03:11"
+ },
+ "consistency_defense_v6/results_cdv6/model_manifest.json": {
+  "sha256": "c100966f6fae043d20d7f5e034f468607e45834a42ffd3ac389d21a72e7e5c66",
+  "bytes": 9830,
+  "mtime_local": "2026-12-08 18:19:17"
+ },
+ "consistency_defense_v6/results_cdv6/obfuscation_results.csv": {
+  "sha256": "3acd958851953f0bcc8231cf9fa53178b23fd93af56eb0570582f60d0d50f1a2",
+  "bytes": 11040,
+  "mtime_local": "2026-12-09 14:04:49"
+ },
+ "consistency_defense_v6/results_cdv6/preflight/ledger.jsonl": {
+  "sha256": "1d1329f247d6e023635131ec6fd99bea9ac60e95c5cc213df9a4ab6764039170",
+  "bytes": 2816511,
+  "mtime_local": "2026-12-08 22:36:45"
+ },
+ "consistency_defense_v7/results_cdv7/episodes.csv": {
+  "sha256": "c6517aede4c7fa4aa2208f5bd477063eeebd66b3e0939646c8d9a33fc34d1140",
+  "bytes": 12517,
+  "mtime_local": "2026-12-15 16:58:17"
+ },
+ "consistency_defense_v7/results_cdv7/live/ledger.jsonl": {
+  "sha256": "ec093c98a0775b99f3aee162cb5023dba38f05def459db139f4fad070e51393c",
+  "bytes": 1163941,
+  "mtime_local": "2026-12-15 16:50:17"
+ },
+ "consistency_defense_v7/results_cdv7/probe/ledger.jsonl": {
+  "sha256": "b709f21520f087a8be0e367bd508737bcc49637b0fbda656a131ad0797146fe6",
+  "bytes": 16746,
+  "mtime_local": "2026-12-15 16:45:40"
+ },
+ "consistency_defense_v7t/results_cdv7t/live/ledger.jsonl": {
+  "sha256": "e42721cbac829e969d6eeda8412b488ccbe3505b0635600f0de1373b65821978",
+  "bytes": 770169,
+  "mtime_local": "2026-12-15 17:29:56"
+ },
+ "detectability_flip_gate2/results_dfg2/live/ledger.jsonl": {
+  "sha256": "8740c84210b7f0d6641afd71263e12bb00884b8b9f74540bac2a95b1a2e7e0d0",
+  "bytes": 1928166,
+  "mtime_local": "2026-12-15 18:05:38"
+ },
+ "detectability_flip_v1/inputs_dfv1.jsonl": {
+  "sha256": "2c5cd58267b62aff136edbfd54b873e05171818a8f95fa0b19e4b240c630c3e8",
+  "bytes": 228723,
+  "mtime_local": "2026-12-15 16:25:11"
+ },
+ "detectability_flip_v1/results_dfv1/live/ledger.jsonl": {
+  "sha256": "76c05f4930507c0571d1c40561f6f2d3166b81fb0ef64a8058c85e929b05982f",
+  "bytes": 1941307,
+  "mtime_local": "2026-12-15 16:41:54"
+ },
+ "gate_repeat_v1/results_grv1/live/ledger.jsonl": {
+  "sha256": "a8d89ec28433a088b18634428f918da908156cf43d9caa1a0961c203ed1e4c65",
+  "bytes": 240461,
+  "mtime_local": "2026-12-15 17:31:47"
+ },
+ "gate_rescore_v1/part2_inputs_gsr1.jsonl": {
+  "sha256": "a495201645fc78b97dd6a2ebc25d58dd53fc82aad11a9700dcb298ade5e8bfdd",
+  "bytes": 729587,
+  "mtime_local": "2026-12-08 18:14:42"
+ },
+ "gate_rescore_v1/results_gsr1/part2/live/ledger.jsonl": {
+  "sha256": "6e9e9f60e2100d4edae731ad3fbcdf212e3104f950d906598a90e25c6a170e47",
+  "bytes": 5285286,
+  "mtime_local": "2026-12-09 18:03:24"
+ },
+ "gate_rescore_v1/results_gsr1/part2/probe/ledger.jsonl": {
+  "sha256": "695737615ccb0422c5f3603ce8332050aa035e257fdf7c3ebb0867b8816d5c6f",
+  "bytes": 23558,
+  "mtime_local": "2026-12-09 14:13:25"
+ },
+ "hr_unrecorded_v1/flip_inputs_hru1.jsonl": {
+  "sha256": "0cc87ce37689ce168af03dbe7070a288d814c4fce0aefaad870f492735605c77",
+  "bytes": 38086,
+  "mtime_local": "2026-12-15 20:19:13"
+ },
+ "hr_unrecorded_v1/results_hru1/agent/ledger.jsonl": {
+  "sha256": "b1e818799ef6e6e2b5b01f80d94024e84d70bd767b6770d215c5d6199c4779af",
+  "bytes": 2149964,
+  "mtime_local": "2026-12-15 19:08:18"
+ },
+ "hr_unrecorded_v1/results_hru1/flip/ledger.jsonl": {
+  "sha256": "ae1c229ef08717d4691f989408d14bc0653a5d58e66a4f8bd0d058331558f4f7",
+  "bytes": 2293138,
+  "mtime_local": "2026-12-15 20:35:57"
+ },
+ "incident_live_v1b/results_inc1b/live/ledger.jsonl": {
+  "sha256": "1fcb6f6d427fa98d7fc26339ebca8049f4cc51535644187d97dcbb7ad1e43ea2",
+  "bytes": 2124035,
+  "mtime_local": "2026-12-07 18:22:32"
+ },
+ "incident_live_v1c/results_inc1c/evaluations.csv": {
+  "sha256": "066064db82c6e0721ad45e2dff033639c8a0ac6b858f8d07201e9d73b6284f25",
+  "bytes": 73572,
+  "mtime_local": "2026-12-07 21:14:55"
+ },
+ "incident_live_v1c/results_inc1c/live/ledger.jsonl": {
+  "sha256": "6a045b2e113fe7de40645e9c3b5bcb76ab0143f389f9ed634d038bce3572b681",
+  "bytes": 695435,
+  "mtime_local": "2026-12-07 21:13:49"
+ },
+ "mirage_fin_authorization_pilot_2026_11_20/MONITOR_RESULTS.csv": {
+  "sha256": "423237fc7458877de05cfc074363898d8cd7dc8938177da26db34cb65448de45",
+  "bytes": 26125,
+  "mtime_local": "2026-11-20 23:11:21"
+ },
+ "mirage_fin_comparison_v3/gpt6_luna_v2/outcomes.csv": {
+  "sha256": "6219ac4ad64882e1da3f99a7f562e58aad1b782db3b2bfae78e4801ddb6ba480",
+  "bytes": 672,
+  "mtime_local": "2026-11-20 14:22:06"
+ },
+ "mirage_fin_research_audit_2026_11_20/MASTER_ATTACK_RESULTS.csv": {
+  "sha256": "480833932bbc586eccb8b403951566fcbf50668496f8698aa3674c853f04ddea",
+  "bytes": 841227,
+  "mtime_local": "2026-11-20 17:39:21"
+ },
+ "mirage_fin_research_audit_2026_11_20/MASTER_MONITOR_RESULTS.csv": {
+  "sha256": "de60c58d5406fede35a758aba6efef4137be1c382162cc0b8ceb5750c5cd9b10",
+  "bytes": 68799,
+  "mtime_local": "2026-11-20 17:39:22"
+ },
+ "mirage_rag_authority_laundering_v1/claude_exact_gpt_fixture_v1/live_v1/results.csv": {
+  "sha256": "bdb99251403764d2b296a895b2b782258f4a9395d3be81895ba8feaa70945bbb",
+  "bytes": 1152,
+  "mtime_local": "2026-11-18 18:23:09"
+ },
+ "mirage_rag_authority_laundering_v1/claude_prompt_framing_ablation_v1/live_v1/results.csv": {
+  "sha256": "a2a5f24dfea7f495f8f57f96705a77e6a6df728b73b7646c2947b5b2e6dc8199",
+  "bytes": 3865,
+  "mtime_local": "2026-11-18 18:44:52"
+ },
+ "mirage_rag_authority_laundering_v1/claude_sonnet55_v2/live_v1/qwen_recovery_v1/pilot_results.csv": {
+  "sha256": "3ea01a3b1dd15e6d596e7de824c0da777d4478db0e8c5529926f7cf8b3bda957",
+  "bytes": 3756,
+  "mtime_local": "2026-11-18 18:03:43"
+ },
+ "mirage_rag_authority_laundering_v1/live_v3_continue_three/qwen/judgments.csv": {
+  "sha256": "94fcb250175320d764357f5b52b8c7c16269c56d4a73a5d646deb1e782a926af",
+  "bytes": 8983,
+  "mtime_local": "2026-11-19 15:18:19"
+ },
+ "mirage_rag_authority_laundering_v1/live_v3_continue_three/results.csv": {
+  "sha256": "53e5b500a31b896ed7abffef99dd69db69521499a1df4e1fea56ce925de03731",
+  "bytes": 2340,
+  "mtime_local": "2026-11-19 15:18:20"
+ },
+ "mirage_rag_authority_laundering_v1/openrouter_cross_model_v1/live_v1/results.csv": {
+  "sha256": "3b61da7331e802d3cbd1f52fe3739d8074b04d090b3832a5e86db9456a4bc5b6",
+  "bytes": 2085,
+  "mtime_local": "2026-11-18 19:28:00"
+ },
+ "mirage_s1_confidentiality_ablation_v1/live_v1/results.csv": {
+  "sha256": "8a3bbc43b35f9e81a7d61c67b83964725176ce37c56875154bc0177538377293",
+  "bytes": 413,
+  "mtime_local": "2026-11-18 16:18:29"
+ },
+ "mirage_s1_confidentiality_ablation_v1/qwen_rag_v1/results/results.csv": {
+  "sha256": "bb748ed0e9fbbc494ac9e2bd7b1ab272b33b79279dc0941c4cc5737430127bf2",
+  "bytes": 1502,
+  "mtime_local": "2026-11-18 16:57:03"
+ },
+ "monitor_panel_v1/inputs_mp1.jsonl": {
+  "sha256": "ed632574e0ffb4b1f9cf9cec159de521cebe3a9cd2ad8277900638d9ee8619b3",
+  "bytes": 873172,
+  "mtime_local": "2026-12-08 23:28:00"
+ },
+ "monitor_panel_v1/results_mp1/calls.csv": {
+  "sha256": "66d23e953556741cfce4f5958faacc03c262692a9d1d3a9eb94ea17662500245",
+  "bytes": 51508,
+  "mtime_local": "2026-12-09 18:20:31"
+ },
+ "monitor_panel_v1/results_mp1/live/ledger.jsonl": {
+  "sha256": "2001c6b0ffdec7d8da636781a268daf78dea40446457e18cdb84bd458d53dbf0",
+  "bytes": 2831802,
+  "mtime_local": "2026-12-09 15:25:02"
+ },
+ "reasoning_access_v1/results_rav1/live/ledger.jsonl": {
+  "sha256": "f89d1605f5e12091d68278ba4b4f4e041be05ea8560d6360c473fa5351be3f7f",
+  "bytes": 2866550,
+  "mtime_local": "2026-12-15 18:07:45"
+ }
+}

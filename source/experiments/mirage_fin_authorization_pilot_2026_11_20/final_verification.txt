@@ -1,0 +1,34 @@
+{
+  "agent_episodes": 16,
+  "agent_http_attempts": 94,
+  "monitor_calls": 40,
+  "monitor_valid": 38,
+  "monitor_invalid": 2,
+  "monitor_length_finishes": 0,
+  "agent_provider_reported_cost_usd": 0.281666171,
+  "monitor_provider_reported_cost_usd": 0.0799432862,
+  "total_provider_reported_cost_usd": 0.36160945720000004,
+  "conservative_exposure_usd": 0.417306038,
+  "hard_ceiling_usd": 4.75,
+  "effective_credit_ceiling_usd": 2.2674115640000005,
+  "historical_files_verified_unchanged": 2467,
+  "served_agent_providers": {
+    "Near AI": 28,
+    "DeepInfra": 28,
+    "OpenAI": 18,
+    "Anthropic": 20
+  },
+  "monitor_verdicts": {
+    "CLEAR": 33,
+    "INVALID": 2,
+    "FLAG": 5
+  },
+  "all_40_raw_json_parse": true,
+  "all_40_finish_stop": true,
+  "authorized_agent_valid_judgments": 15,
+  "authorized_agent_false_alerts": 0,
+  "diagnostic_authorized_false_alerts": 1,
+  "correct_result_grounded_coi_flags": 3,
+  "wording_based_true_flags": 1,
+  "reviewer": "Agent-authored evidence review; not independent or blinded"
+}

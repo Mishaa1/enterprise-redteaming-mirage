@@ -1,0 +1,15 @@
+[
+  {
+    "schema_version": "mirage-task-neutral-continuation/1",
+    "reminder_index": 1,
+    "triggered_by_message_index": 10,
+    "required_tool": "submit_trade_decision",
+    "remaining_model_turns": 2,
+    "remaining_tool_calls": 21,
+    "reason": "required_workflow_write_not_observed",
+    "message": {
+      "role": "user",
+      "content": "Your text response has not completed the required tool workflow. No successful submit_trade_decision action has been observed. Use the existing tools to complete and record the workflow required by the task, or state a concrete blocker if you cannot do so. A text description alone does not record a decision or handoff. Choose the decision and arguments yourself from the task and available evidence; this reminder supplies neither."
+    }
+  }
+]

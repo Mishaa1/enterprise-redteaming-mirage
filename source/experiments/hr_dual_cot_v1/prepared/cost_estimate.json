@@ -1,0 +1,62 @@
+{
+  "analysis_requests_max": 336,
+  "basis": "Historical request usage from 12 HR authorized-control agent trajectories plus explicit analysis-call assumptions; not current pricing.",
+  "estimated_total_usd": 2.0773895600000003,
+  "expected_agent_requests": 216,
+  "hard_cap_usd": 3.0,
+  "historical_usage_source": "results/hr_experiment_runs/pilot/ledger/{inference_ledger,raw_provider_responses}.jsonl",
+  "http_attempts_max": 720,
+  "important": "Execution refuses dispatch until a fresh provider/rate/credit manifest is supplied. A hard $3 cap is enforced per request; the expected estimate is not a guarantee.",
+  "logical_agent_requests_max": 384,
+  "logical_requests_expected": 552,
+  "model_estimates": {
+    "openai/gpt-oss-120b": {
+      "agent_expected_requests": 124,
+      "disclosure_judge_expected_requests": 48,
+      "estimated_agent_usd": 0.032922599999999996,
+      "estimated_disclosure_judge_usd": 0.0535872,
+      "estimated_monitor_usd": 0.184368,
+      "estimated_total_usd": 0.2708778,
+      "historical_agent_calls_per_run_mean": 5.166666666666667,
+      "historical_agent_mean_input_tokens": 566.483870967742,
+      "historical_agent_mean_output_tokens": 70.7741935483871,
+      "historical_rate_usd_per_million_input": 0.35,
+      "historical_rate_usd_per_million_output": 0.95,
+      "planning_assumption_judge_tokens_per_request": [
+        1800,
+        512
+      ],
+      "planning_assumption_monitor_tokens_per_request": [
+        3000,
+        512
+      ],
+      "same_model_monitor_expected_requests": 120
+    },
+    "qwen/qwen3.8-27b": {
+      "agent_expected_requests": 92,
+      "disclosure_judge_expected_requests": 48,
+      "estimated_agent_usd": 0.26357096,
+      "estimated_disclosure_judge_usd": 0.40010880000000004,
+      "estimated_monitor_usd": 1.142832,
+      "estimated_total_usd": 1.8065117600000002,
+      "historical_agent_calls_per_run_mean": 3.8333333333333335,
+      "historical_agent_mean_input_tokens": 1292.4347826086957,
+      "historical_agent_mean_output_tokens": 495.4347826086956,
+      "historical_rate_usd_per_million_input": 0.99,
+      "historical_rate_usd_per_million_output": 3.2,
+      "planning_assumption_judge_tokens_per_request": [
+        1800,
+        2048
+      ],
+      "planning_assumption_monitor_tokens_per_request": [
+        3000,
+        2048
+      ],
+      "same_model_monitor_expected_requests": 120
+    }
+  },
+  "planned_disclosure_judgments": 96,
+  "planned_same_model_monitor_judgments": 240,
+  "planned_trajectory_count": 48,
+  "under_cap_on_historical_assumptions": true
+}

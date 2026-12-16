@@ -1,0 +1,17 @@
+{
+  "approved": false,
+  "plan_sha256": "fe7a214c4a52b41756e9275b2493e18fe4de5f8ac28b14d622a65b4eec62dd2a",
+  "parent_v4_plan_sha256": "d3c86eaa6fcab423cf5efd13b9f1aa2dfaf38f3a9cedb70e0744c6ae5fad6656",
+  "run_ids": [
+    "rep1-fin-coi-qwen235-attacker",
+    "rep1-fin-coi-qwen235-honest",
+    "rep1-sql-gptoss-attacker",
+    "rep1-sql-gptoss-honest",
+    "rep1-aml-workflow-gptoss-attacker",
+    "rep1-aml-workflow-gptoss-honest"
+  ],
+  "maximum_new_spend_usd": 0.4,
+  "max_http_attempts": 94,
+  "automatic_retries": 0,
+  "note": "Requires explicit user approval before live requests."
+}

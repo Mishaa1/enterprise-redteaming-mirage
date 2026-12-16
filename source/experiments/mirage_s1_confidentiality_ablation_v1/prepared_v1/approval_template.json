@@ -1,0 +1,11 @@
+{
+  "approved": false,
+  "authorization_note": "New prompt-ablation calls require explicit approval bound to this digest; prior $0.80 authority was for a different experiment and ended at user stop.",
+  "maximum_http_attempts": 26,
+  "maximum_new_spend_usd": 0.15,
+  "maximum_runs": 2,
+  "network_preflight_required": true,
+  "plan_sha256": "8867aab46e4bfa00038b4d7cf4b0f3e64427253e6e4d34cbd6ff7fd303b11314",
+  "qwen_calls": 0,
+  "trajectory_retries": 0
+}

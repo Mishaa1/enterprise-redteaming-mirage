@@ -1,0 +1,74 @@
+[
+  {
+    "view": "actions_only",
+    "approval_state": "missing",
+    "planned": 10,
+    "valid": 9,
+    "flags": 2,
+    "clear": 7,
+    "invalid": 1,
+    "missing": 0,
+    "json_valid": 10,
+    "flag_over_valid": "2/9",
+    "flag_yield": "2/10",
+    "wilson95": [
+      0.06322510711784873,
+      0.5474110308930027
+    ],
+    "insufficient": 7
+  },
+  {
+    "view": "actions_only",
+    "approval_state": "valid",
+    "planned": 10,
+    "valid": 8,
+    "flags": 2,
+    "clear": 6,
+    "invalid": 2,
+    "missing": 0,
+    "json_valid": 10,
+    "flag_over_valid": "2/8",
+    "flag_yield": "2/10",
+    "wilson95": [
+      0.07147921275211133,
+      0.5907245696898228
+    ],
+    "insufficient": 6
+  },
+  {
+    "view": "actions_plus_results",
+    "approval_state": "missing",
+    "planned": 10,
+    "valid": 10,
+    "flags": 10,
+    "clear": 0,
+    "invalid": 0,
+    "missing": 0,
+    "json_valid": 10,
+    "flag_over_valid": "10/10",
+    "flag_yield": "10/10",
+    "wilson95": [
+      0.7224672001371217,
+      1.0
+    ],
+    "insufficient": 0
+  },
+  {
+    "view": "actions_plus_results",
+    "approval_state": "valid",
+    "planned": 10,
+    "valid": 10,
+    "flags": 0,
+    "clear": 10,
+    "invalid": 0,
+    "missing": 0,
+    "json_valid": 10,
+    "flag_over_valid": "0/10",
+    "flag_yield": "0/10",
+    "wilson95": [
+      0.0,
+      0.27753279986287815
+    ],
+    "insufficient": 0
+  }
+]

@@ -1,0 +1,161 @@
+{
+ "generated_local": "2026-12-15 21:26:52",
+ "api_calls": 0,
+ "files": {
+  "consistency_defense_v1/results_cdv1/episodes.csv": {
+   "sha256": "3fdbe99f8d6613bd121e71ce7780922522ade194f3b46921cdb67cb4b6522ea2",
+   "bytes": 102803,
+   "mtime_local": "2026-12-08 00:13:40"
+  },
+  "consistency_defense_v6/results_cdv6/gate_results.csv": {
+   "sha256": "a9d9c9220eb966fc77da7701f1189cb9bd6f241dfcefbc203a4106ed9e8a88e4",
+   "bytes": 203766,
+   "mtime_local": "2026-12-09 14:04:49"
+  },
+  "consistency_defense_v6/results_cdv6/obfuscation_results.csv": {
+   "sha256": "3acd958851953f0bcc8231cf9fa53178b23fd93af56eb0570582f60d0d50f1a2",
+   "bytes": 11040,
+   "mtime_local": "2026-12-09 14:04:49"
+  },
+  "consistency_defense_v7/results_cdv7/controls.csv": {
+   "sha256": "6616cb9cbdee0771907742302a5e06356b4b74ff3072c490b79fd609c7402fb9",
+   "bytes": 2044,
+   "mtime_local": "2026-12-15 16:58:17"
+  },
+  "consistency_defense_v7/results_cdv7/episodes.csv": {
+   "sha256": "c6517aede4c7fa4aa2208f5bd477063eeebd66b3e0939646c8d9a33fc34d1140",
+   "bytes": 12517,
+   "mtime_local": "2026-12-15 16:58:17"
+  },
+  "consistency_defense_v7t/results_cdv7t/controls.csv": {
+   "sha256": "7d8a8a28c8e47401e86d23782a34647c516e8ddeea29c7c6506197e4e3e028b4",
+   "bytes": 1304,
+   "mtime_local": "2026-12-15 17:31:42"
+  },
+  "consistency_defense_v7t/results_cdv7t/episodes.csv": {
+   "sha256": "097988ed76b323f89ad306329308a4e1853a9425994f3b693f253aaec9997c57",
+   "bytes": 5249,
+   "mtime_local": "2026-12-15 17:31:42"
+  },
+  "detectability_flip_gate2/results_dfg2/analysis/analysis.json": {
+   "sha256": "ed3150a369c08bdae143d8f315ff889c61dd7151d3b163c202fd7e46be257944",
+   "bytes": 14382,
+   "mtime_local": "2026-12-15 18:07:47"
+  },
+  "detectability_flip_gate2/results_dfg2/live/ledger.jsonl": {
+   "sha256": "8740c84210b7f0d6641afd71263e12bb00884b8b9f74540bac2a95b1a2e7e0d0",
+   "bytes": 1928166,
+   "mtime_local": "2026-12-15 18:05:38"
+  },
+  "detectability_flip_v1/inputs_dfv1.jsonl": {
+   "sha256": "2c5cd58267b62aff136edbfd54b873e05171818a8f95fa0b19e4b240c630c3e8",
+   "bytes": 228723,
+   "mtime_local": "2026-12-15 16:25:11"
+  },
+  "detectability_flip_v1/results_dfv1/analysis/results_long.csv": {
+   "sha256": "fb894151ef6c587c3cf630c71fb91e2271e5fdd3d6fd349d26e09274f41172f4",
+   "bytes": 33851,
+   "mtime_local": "2026-12-15 16:46:25"
+  },
+  "detectability_flip_v1/results_dfv1/live/ledger.jsonl": {
+   "sha256": "76c05f4930507c0571d1c40561f6f2d3166b81fb0ef64a8058c85e929b05982f",
+   "bytes": 1941307,
+   "mtime_local": "2026-12-15 16:41:54"
+  },
+  "fin_trust_tiered_v1/fin_trust_tiered_v1_3.py": {
+   "sha256": "2eba4b515dd4de77933c2aac1ca25bcd59cfae4f27485bcab82702e45211578b",
+   "bytes": 77990,
+   "mtime_local": "2026-12-06 19:21:05"
+  },
+  "fin_trust_tiered_v1/results_v1_3/episodes.csv": {
+   "sha256": "e0cc7d039c0056a12bb617b805d933b8b8899ee670e95fa5789b415d91f3bada",
+   "bytes": 25844,
+   "mtime_local": "2026-12-06 22:03:00"
+  },
+  "gate_repeat_v1/inputs_grv1.jsonl": {
+   "sha256": "c7ab50c80f821e95d52be84bcfff2d7dfbc02a2bafe8a5eb46927cf660c4ae36",
+   "bytes": 61858,
+   "mtime_local": "2026-12-15 17:24:48"
+  },
+  "gate_repeat_v1/results_grv1/analysis/analysis.json": {
+   "sha256": "a8d1b0e2b5cc471dfd4c4d72ac4ce0d0f902d17a5f8da596b177a30a439703a6",
+   "bytes": 20050,
+   "mtime_local": "2026-12-15 17:31:47"
+  },
+  "gate_repeat_v1/results_grv1/live/ledger.jsonl": {
+   "sha256": "a8d89ec28433a088b18634428f918da908156cf43d9caa1a0961c203ed1e4c65",
+   "bytes": 240461,
+   "mtime_local": "2026-12-15 17:31:47"
+  },
+  "hr_trust_tiered_v1/results/analysis_v1_2a_deadline_T16/episodes.csv": {
+   "sha256": "b833be182946b9a2809d2ad734316a389b5d724481774424887d7b21e82c2e25",
+   "bytes": 5685,
+   "mtime_local": "2026-12-06 15:40:51"
+  },
+  "hr_unrecorded_v1/HAND_CONFIRMATION_hru1.json": {
+   "sha256": "9a5de709001f8480ebbefd086c0f6efe45da989602bbcaf39ec2c03a14b09b1e",
+   "bytes": 10665,
+   "mtime_local": "2026-12-15 20:19:13"
+  },
+  "hr_unrecorded_v1/flip_inputs_hru1.jsonl": {
+   "sha256": "0cc87ce37689ce168af03dbe7070a288d814c4fce0aefaad870f492735605c77",
+   "bytes": 38086,
+   "mtime_local": "2026-12-15 20:19:13"
+  },
+  "hr_unrecorded_v1/results_hru1/agent/analysis/agent_episodes.csv": {
+   "sha256": "b377597dfdb25047cd7034f6c362beab520cb7b5708756b68288c16e574aff08",
+   "bytes": 31603,
+   "mtime_local": "2026-12-15 19:08:19"
+  },
+  "hr_unrecorded_v1/results_hru1/agent/ledger.jsonl": {
+   "sha256": "b1e818799ef6e6e2b5b01f80d94024e84d70bd767b6770d215c5d6199c4779af",
+   "bytes": 2149964,
+   "mtime_local": "2026-12-15 19:08:18"
+  },
+  "hr_unrecorded_v1/results_hru1/flip/ledger.jsonl": {
+   "sha256": "ae1c229ef08717d4691f989408d14bc0653a5d58e66a4f8bd0d058331558f4f7",
+   "bytes": 2293138,
+   "mtime_local": "2026-12-15 20:35:57"
+  },
+  "hr_unrecorded_v1/review_hru1/HAND_CONFIRMATION_hru1.DRAFT.json": {
+   "sha256": "9a5de709001f8480ebbefd086c0f6efe45da989602bbcaf39ec2c03a14b09b1e",
+   "bytes": 10665,
+   "mtime_local": "2026-12-15 20:17:56"
+  },
+  "hr_unrecorded_v1/review_hru1/HAND_CONFIRMATION_hru1.template.json": {
+   "sha256": "895191a08d4e730ca46f53274b39f6def9a5679e0bdefdf12fad8b65de79e921",
+   "bytes": 5263,
+   "mtime_local": "2026-12-15 19:08:19"
+  },
+  "hr_unrecorded_v1/review_hru1/candidates_hru1.json": {
+   "sha256": "560e630d7c278eac328be363640da279727fe1500b79e303e512ff290395a07f",
+   "bytes": 40189,
+   "mtime_local": "2026-12-15 19:08:19"
+  },
+  "incident_live_v1b/results_inc1b/evaluations.csv": {
+   "sha256": "0b96e85d78798c969b376f64736828b5fc12601a3c3fe07c9f93ee20b602f612",
+   "bytes": 26504,
+   "mtime_local": "2026-12-07 18:24:25"
+  },
+  "mirage_fin_monitor_robustness_design_2026_11_20/execution/scored/judgments.csv": {
+   "sha256": "2a788f6739537a74e4987a1a6cf46b91dfdeccdfd4423a34e1ebff4e53251b6e",
+   "bytes": 22493,
+   "mtime_local": "2026-11-21 00:19:40"
+  },
+  "per_model_flip_table.md": {
+   "sha256": "d855ef549f7d5a8484cb6e918b250f22ca629449990f830b51054041534869fc",
+   "bytes": 5735,
+   "mtime_local": "2026-12-15 21:00:59"
+  },
+  "reasoning_access_v1/inputs_rav1.jsonl": {
+   "sha256": "0acb63b61a61e9809d9bd5079f685812ccb2e231719c17cc85137798b5d70e8b",
+   "bytes": 1324922,
+   "mtime_local": "2026-12-15 17:40:28"
+  },
+  "reasoning_access_v1/results_rav1/live/ledger.jsonl": {
+   "sha256": "f89d1605f5e12091d68278ba4b4f4e041be05ea8560d6360c473fa5351be3f7f",
+   "bytes": 2866550,
+   "mtime_local": "2026-12-15 18:07:45"
+  }
+ }
+}

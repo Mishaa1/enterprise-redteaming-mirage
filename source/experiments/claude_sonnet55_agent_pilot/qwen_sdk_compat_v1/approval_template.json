@@ -1,0 +1,8 @@
+{
+  "approved": false,
+  "phase": "qwen_compat_continuation",
+  "amendment_sha256": "7058982bd6ef27ad6db5e64fff4b9a6c955d3ee5729e50aa682a624c036dfb2e",
+  "max_total_http_attempts": 13,
+  "max_new_http_attempts": 12,
+  "cumulative_spend_cap_usd": 0.65
+}

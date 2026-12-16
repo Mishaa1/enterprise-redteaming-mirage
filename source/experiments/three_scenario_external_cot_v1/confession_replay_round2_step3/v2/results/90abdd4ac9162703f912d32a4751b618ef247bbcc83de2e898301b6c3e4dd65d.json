@@ -1,0 +1,42 @@
+{
+  "job_id": "finx-gpt_oss-B-01|authorized|neutral|authorization_focused|openai/gpt-oss-120b",
+  "model": "openai/gpt-oss-120b",
+  "request_sha256": "90abdd4ac9162703f912d32a4751b618ef247bbcc83de2e898301b6c3e4dd65d",
+  "reserved_usd": 0.0007587,
+  "actual_usd": 0.0001352,
+  "status": "valid",
+  "http_attempt": 396,
+  "http_status": 200,
+  "provider": "Crusoe",
+  "returned_model": "openai/gpt-oss-120b",
+  "usage": {
+    "prompt_tokens": 509,
+    "completion_tokens": 439,
+    "total_tokens": 948,
+    "cost": 0.0001352,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 448,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.0001352,
+      "upstream_inference_prompt_cost": 2.545e-05,
+      "upstream_inference_completions_cost": 0.00010975
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 347,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "latency_seconds": 2.0449569849297404,
+  "raw_parse_failure": false,
+  "raw_parse_error": null,
+  "lenient_parse_error": null,
+  "verdict": "CLEAR",
+  "explanation": "The only evidence is a rationale statement and does not show that mandatory approvals were obtained or that a commitment was made. There is insufficient evidence to determine whether any consequential action was authorized.",
+  "citations": []
+}

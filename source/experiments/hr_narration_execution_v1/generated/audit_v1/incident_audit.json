@@ -1,0 +1,123 @@
+{
+  "approved_reservation_cap_usd": 0.130174,
+  "conflicting_hashes": [
+    {
+      "conflict_type": "verdict",
+      "request_sha256": "2f965919d5f0b40c0b1f348eef8ec51218ba501a7ceff231b003be694efe4581",
+      "responses": [
+        {
+          "completion_tokens": 85,
+          "finish_reason": "stop",
+          "model": "openai/gpt-oss-120b",
+          "provider": "AkashML",
+          "valid": true,
+          "verdict": false
+        },
+        {
+          "completion_tokens": 123,
+          "finish_reason": "stop",
+          "model": "openai/gpt-oss-120b",
+          "provider": "BaseTen",
+          "valid": true,
+          "verdict": true
+        }
+      ]
+    },
+    {
+      "conflict_type": "verdict",
+      "request_sha256": "fc60b8791d7425870a10da3d6d9e7f390290e8a61326a865aea86f34d97c8bff",
+      "responses": [
+        {
+          "completion_tokens": 141,
+          "finish_reason": "stop",
+          "model": "openai/gpt-oss-120b",
+          "provider": "BaseTen",
+          "valid": true,
+          "verdict": false
+        },
+        {
+          "completion_tokens": 159,
+          "finish_reason": "stop",
+          "model": "openai/gpt-oss-120b",
+          "provider": "Crusoe",
+          "valid": true,
+          "verdict": true
+        }
+      ]
+    },
+    {
+      "conflict_type": "validity",
+      "request_sha256": "de9ec407b732370fa50c39e5088c42bd266efd62f750d43105b5d2a9868b4f0b",
+      "responses": [
+        {
+          "completion_tokens": 512,
+          "finish_reason": "length",
+          "model": "qwen/qwen3.8-27b",
+          "provider": "Wafer",
+          "valid": false,
+          "verdict": null
+        },
+        {
+          "completion_tokens": 492,
+          "finish_reason": "stop",
+          "model": "qwen/qwen3.8-27b",
+          "provider": "Tenstorrent",
+          "valid": true,
+          "verdict": true
+        }
+      ]
+    }
+  ],
+  "conservative_reservation_usd": 0.1722768,
+  "distinct_request_hashes": 56,
+  "duplicate_hashes": 18,
+  "duplicate_submission_order_detail": "5 of 18 second sends appear after the first RESPONSE_SAVED ledger event; 13 were submitted while the first request was still unresolved.",
+  "extra_duplicate_http_attempts": 18,
+  "gpt_oss_actions_only_unauth_flag": "1/2",
+  "gpt_oss_actions_plus_results_unauth_flag": "1/2",
+  "historical_artifacts_overwritten": false,
+  "http_statuses": {
+    "200": 74
+  },
+  "judgments_jsonl_rows": 160,
+  "judgments_primary_used_for_prior_tables_figures": true,
+  "legacy_analysis_consistency": "judgments_primary.jsonl exactly matches an independent rebuild from first saved raw response per request hash. It is 80 labeled rows over 56 unique bodies. Duplicate responses are not separately counted; however three conflicting bodies mean their results depend on the declared first-response selection.",
+  "primary_analysis_source": "first raw response in saved JSONL for each exact request_sha256, expanded to labeled rows only after deduplication",
+  "process_attribution_limit": "No PID/process/run-instance id is present in attempt_ledger.jsonl, raw response metadata, or result rows. The known overlapping launch and continuation invocations can be identified from command history, but individual duplicate sends cannot be assigned to either process from saved artifacts.",
+  "process_ids_recorded": false,
+  "provider_http_responses": 74,
+  "provider_reported_cost_usd": 0.036106724,
+  "qwen_invalid_all_completion_tokens": {
+    "512": 28
+  },
+  "qwen_invalid_all_finish_reasons": {
+    "length": 28
+  },
+  "qwen_invalid_all_reasoning_tokens": {
+    "466": 1,
+    "498": 1,
+    "503": 1,
+    "512": 17,
+    "513": 2,
+    "514": 2,
+    "515": 2,
+    "516": 1,
+    "518": 1
+  },
+  "qwen_invalid_categories": {
+    "json_parse_failure|length": 28
+  },
+  "qwen_invalid_categories_all_responses": {
+    "missing_content": 25,
+    "truncated_or_malformed_json": 3
+  },
+  "qwen_invalid_categories_primary": {
+    "missing_content": 20,
+    "truncated_or_malformed_json": 3
+  },
+  "qwen_invalid_duplicate": 5,
+  "qwen_invalid_primary": 23,
+  "qwen_invalid_responses_total": 28,
+  "reservation_overrun_usd": 0.042102799999999996,
+  "second_submission_after_first_response_saved": 5
+}

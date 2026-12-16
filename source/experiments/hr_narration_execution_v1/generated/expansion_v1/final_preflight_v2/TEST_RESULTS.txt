@@ -1,0 +1,9 @@
+Final offline validation after current-metadata manifest rebinding
+
+Command:
+PYTHONPATH=. /home/mishaal/CoT-Obfuscation/.venv/bin/python -m unittest experiments.hr_narration_execution_v1.tests.test_experiment implementation.expansion_p0.tests.test_hr_suite implementation.expansion_p0.tests.test_expansion experiments.hr_narration_execution_v1.tests.test_dispatch_control experiments.hr_narration_execution_v1.tests.test_remediation_artifacts experiments.hr_narration_execution_v1.tests.test_expansion_runner_v2 -v
+
+Result: 69 tests passed, 0 failures, 0 errors (13.662 seconds).
+Runner validation: PASS (28 contexts, 1,120 labeled rows, 784 unique requests; 392 per model). Fresh metadata validation: PASS; no inference calls. Digest-bound approval validation: PASS.
+
+All experiment/model calls remain unexecuted from this environment.

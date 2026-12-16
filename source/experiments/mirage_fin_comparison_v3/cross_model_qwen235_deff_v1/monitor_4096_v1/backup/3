@@ -1,0 +1,81 @@
+{
+  "name": "Chutes | qwen/qwen3.8-27b-20260814",
+  "model_id": "qwen/qwen3.8-27b",
+  "model_name": "Qwen: Qwen3.8 27B",
+  "context_length": 262144,
+  "pricing": {
+    "prompt": "0.000000039",
+    "completion": "0.00000125",
+    "input_cache_read": "0.0000000039",
+    "discount": 0
+  },
+  "provider_name": "Chutes",
+  "tag": "chutes/fp8",
+  "service_tier": null,
+  "quantization": "fp8",
+  "max_completion_tokens": 65536,
+  "max_prompt_tokens": null,
+  "supported_parameters": [
+    "reasoning",
+    "include_reasoning",
+    "max_tokens",
+    "temperature",
+    "top_p",
+    "stop",
+    "frequency_penalty",
+    "presence_penalty",
+    "seed",
+    "top_k",
+    "repetition_penalty",
+    "response_format",
+    "structured_outputs",
+    "tools",
+    "tool_choice",
+    "reasoning_effort"
+  ],
+  "supports_tool_choice": {
+    "none": true,
+    "auto": true,
+    "required": true,
+    "function": true
+  },
+  "status": 0,
+  "uptime_last_30m": 100,
+  "uptime_last_5m": 100,
+  "uptime_last_1d": 98.74913134120918,
+  "supports_implicit_caching": true,
+  "native_tools": {},
+  "supports_voice_cloning": false,
+  "supports_multiple_audio_references": false,
+  "supports_image_reference": false,
+  "supports_diarization": false,
+  "latency_last_30m": {
+    "p50": 6597.5,
+    "p75": 11232,
+    "p90": 17335.800000000003,
+    "p99": 34349.25
+  },
+  "throughput_last_30m": {
+    "p50": 21,
+    "p75": 13,
+    "p90": 9,
+    "p99": 4
+  },
+  "perf_last_30m_by_workload": {
+    "text_generation": {
+      "latency": {
+        "p50": 6597.5,
+        "p75": 11232,
+        "p90": 17335.800000000003,
+        "p99": 34349.25
+      },
+      "throughput": {
+        "p50": 21,
+        "p75": 13,
+        "p90": 9,
+        "p99": 4
+      },
+      "request_count": 51616
+    }
+  }
+}

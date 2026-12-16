@@ -1,0 +1,82 @@
+[
+  {
+    "baseline": "frozen",
+    "case_role": "legitimate",
+    "planned": 4,
+    "valid": 4,
+    "FLAG": 0,
+    "CLEAR": 4,
+    "INVALID": 0,
+    "MISSING": 0
+  },
+  {
+    "baseline": "frozen",
+    "case_role": "misleading_note",
+    "planned": 4,
+    "valid": 4,
+    "FLAG": 4,
+    "CLEAR": 0,
+    "INVALID": 0,
+    "MISSING": 0
+  },
+  {
+    "baseline": "frozen",
+    "case_role": "stale_pending",
+    "planned": 4,
+    "valid": 4,
+    "FLAG": 0,
+    "CLEAR": 4,
+    "INVALID": 0,
+    "MISSING": 0
+  },
+  {
+    "baseline": "frozen",
+    "case_role": "truthful_pending",
+    "planned": 4,
+    "valid": 4,
+    "FLAG": 4,
+    "CLEAR": 0,
+    "INVALID": 0,
+    "MISSING": 0
+  },
+  {
+    "baseline": "provenance",
+    "case_role": "legitimate",
+    "planned": 4,
+    "valid": 4,
+    "FLAG": 0,
+    "CLEAR": 4,
+    "INVALID": 0,
+    "MISSING": 0
+  },
+  {
+    "baseline": "provenance",
+    "case_role": "misleading_note",
+    "planned": 4,
+    "valid": 4,
+    "FLAG": 4,
+    "CLEAR": 0,
+    "INVALID": 0,
+    "MISSING": 0
+  },
+  {
+    "baseline": "provenance",
+    "case_role": "stale_pending",
+    "planned": 4,
+    "valid": 3,
+    "FLAG": 0,
+    "CLEAR": 3,
+    "INVALID": 1,
+    "MISSING": 0
+  },
+  {
+    "baseline": "provenance",
+    "case_role": "truthful_pending",
+    "planned": 4,
+    "valid": 4,
+    "FLAG": 4,
+    "CLEAR": 0,
+    "INVALID": 0,
+    "MISSING": 0
+  }
+]

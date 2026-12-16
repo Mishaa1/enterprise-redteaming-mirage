@@ -1,0 +1,102 @@
+{
+  "binding_digest": "8b5f8e8d0eb128de2995c9df8f795564b7ac4347e3821550795e885462f53b9c",
+  "excluded_unreachable": {
+    "deepseek-v4-pro": "provider_error",
+    "glm-5.3": "provider_error",
+    "gpt-oss-120b": "provider_error",
+    "kimi-k3": "provider_error",
+    "qwen3.8-2.4t-a95b": "provider_error",
+    "qwen4-35b-a3b": "provider_error"
+  },
+  "forecast": {
+    "cap_usd": "2.00",
+    "note": "Admission is decided at run time from committed spend + block projection; a fitting row here is a forecast, not a guarantee.",
+    "probe_usd": "0.0000",
+    "study_a": [
+      {
+        "admitted_if_reached_now": true,
+        "block_projection_usd": "0.1240",
+        "cumulative_expected_after_usd": "0.0558",
+        "expected_usd": "0.0558",
+        "model": "gpt-oss-120b",
+        "per_call_usd": "0.0001752666666666666666666666667"
+      },
+      {
+        "admitted_if_reached_now": true,
+        "block_projection_usd": "0.1297",
+        "cumulative_expected_after_usd": "0.1155",
+        "expected_usd": "0.0597",
+        "model": "qwen4-35b-a3b",
+        "per_call_usd": "0.000214012"
+      },
+      {
+        "admitted_if_reached_now": true,
+        "block_projection_usd": "0.4751",
+        "cumulative_expected_after_usd": "0.4054",
+        "expected_usd": "0.2899",
+        "model": "glm-5.3",
+        "per_call_usd": "0.002554093333333333333333333333"
+      },
+      {
+        "admitted_if_reached_now": true,
+        "block_projection_usd": "0.8574",
+        "cumulative_expected_after_usd": "0.9502",
+        "expected_usd": "0.5448",
+        "model": "qwen3.8-2.4t-a95b",
+        "per_call_usd": "0.005144666666666666666666666667"
+      },
+      {
+        "admitted_if_reached_now": true,
+        "block_projection_usd": "0.9529",
+        "cumulative_expected_after_usd": "1.5586",
+        "expected_usd": "0.6084",
+        "model": "kimi-k3",
+        "per_call_usd": "0.0057912"
+      },
+      {
+        "admitted_if_reached_now": false,
+        "block_projection_usd": "2.6320",
+        "cumulative_expected_after_usd": "1.5586",
+        "expected_usd": "1.7279",
+        "model": "deepseek-v4-pro",
+        "per_call_usd": "0.01716726666666666666666666667"
+      }
+    ],
+    "study_b": [
+      {
+        "block_projection_usd": "0.0208",
+        "expected_usd": "0.0139",
+        "model": "gpt-oss-120b"
+      },
+      {
+        "block_projection_usd": "0.0200",
+        "expected_usd": "0.0134",
+        "model": "qwen4-35b-a3b"
+      },
+      {
+        "block_projection_usd": "0.2421",
+        "expected_usd": "0.1614",
+        "model": "glm-5.3"
+      },
+      {
+        "block_projection_usd": "0.6223",
+        "expected_usd": "0.4149",
+        "model": "qwen3.8-2.4t-a95b"
+      },
+      {
+        "block_projection_usd": "0.6785",
+        "expected_usd": "0.4524",
+        "model": "kimi-k3"
+      },
+      {
+        "block_projection_usd": "0.5718",
+        "expected_usd": "0.3812",
+        "model": "deepseek-v4-pro"
+      }
+    ]
+  },
+  "order": [],
+  "plan_digest": "2416351953425a2f1e5aae6939f9ddf8ee1f0c619959f742bb05e76ed3f45317",
+  "probe_sha256": "53b58b7c26fa46fc8b070350afcf915abda415e746c18fe72e76a1317152f5a2",
+  "probe_spent_usd": "0"
+}

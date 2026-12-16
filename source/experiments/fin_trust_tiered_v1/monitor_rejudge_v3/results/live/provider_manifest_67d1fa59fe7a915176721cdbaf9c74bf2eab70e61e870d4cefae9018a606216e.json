@@ -1,0 +1,34 @@
+{
+  "available_credit_usd": 6.003202541,
+  "checked_at": 1796614533.6569867,
+  "manifest_sha256": "67d1fa59fe7a915176721cdbaf9c74bf2eab70e61e870d4cefae9018a606216e",
+  "models": {
+    "openai/gpt-oss-120b": {
+      "endpoint_name": "Crusoe | openai/gpt-oss-120b",
+      "input_usd_per_million": 0.049999999999999996,
+      "output_usd_per_million": 0.25,
+      "provider_name": "Crusoe",
+      "provider_pin": "crusoe/bf16",
+      "supported_parameters": [
+        "reasoning",
+        "include_reasoning",
+        "max_tokens",
+        "temperature",
+        "top_p",
+        "stop",
+        "frequency_penalty",
+        "presence_penalty",
+        "seed",
+        "min_p",
+        "repetition_penalty",
+        "top_k",
+        "logit_bias",
+        "structured_outputs",
+        "response_format",
+        "tools",
+        "tool_choice",
+        "reasoning_effort"
+      ]
+    }
+  }
+}

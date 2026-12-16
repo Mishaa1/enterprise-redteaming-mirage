@@ -1,0 +1,92 @@
+{
+  "amendment": "a01",
+  "amendment_digest": "2f1c3440d70a777d138305d7181037ed67f9a659fa78010ba1be4d7130027fec",
+  "base_model_manifest_sha256": "63dae2c6135f60f899f5853cb59b5f28742adf06c5f6db5e600e7174e847350e",
+  "base_plan_digest": "088db9e4262811fc8c69d701cd41065c808ad19f411af21b51748256026e413c",
+  "evidence": {
+    "deepseek-v4-pro": {
+      "error_excerpt": "RateLimitError(\"Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'deepseek/deepseek-v4-pro is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok', 'provider_name': 'Baidu', 'is_byok': False, 'provider_error_code': 'rpm_rate_limit_exceeded', 'li",
+      "failed_endpoints": [
+        "Baidu"
+      ],
+      "first_error_time": 1796772383.4307294,
+      "http_statuses": [
+        429
+      ],
+      "last_error_time": 1796783733.2468963,
+      "provider_errors": 5
+    },
+    "qwen3.8-2.4t-a95b": {
+      "errors": [
+        "json_parse:Expecting value: line 1 column 1 (char 0)",
+        "schema_fields"
+      ],
+      "invalid": 8,
+      "preflight_agent_responses": 8
+    }
+  },
+  "experiment": "consistency-defense-v6",
+  "model_overrides": {
+    "deepseek-v4-pro": {
+      "context_length": 1024000,
+      "endpoint_rule": "a01: lowest price (no first-party endpoint) after excluding failed endpoint(s) ['Baidu']",
+      "input_usd_per_million": 0.621876,
+      "output_usd_per_million": 1.243752,
+      "provider_name": "StreamLake",
+      "provider_tag": "streamlake/fp8",
+      "settings": {
+        "reasoning_effort": "medium",
+        "request_reasoning": true,
+        "response_format": true,
+        "temperature_0": true
+      },
+      "supported_parameters": [
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_logprobs",
+        "top_p"
+      ]
+    },
+    "qwen3.8-2.4t-a95b": {
+      "settings": {
+        "reasoning_effort": "medium",
+        "request_reasoning": true,
+        "response_format": false,
+        "temperature_0": true
+      }
+    }
+  },
+  "preflight_ledger_sha256_at_amendment": "1436426238c0108309f9b83485ee8d82696490cfa6003a4c2d50d58a1a4dc256",
+  "rules": [
+    "amended models get new unit IDs (suffix -a01) and a fresh preflight; their pre-a01 preflight records stay in the ledger, are excluded from bind, and are reported as superseded",
+    "deepseek-v4-pro: the frozen endpoint rule is re-applied to the frozen discovery snapshot with the persistently rate-limited endpoint excluded",
+    "qwen3.8-2.4t-a95b: the frozen prompt-JSON fallback (format instruction appended to the system message; no response_format) replaces strict json_schema; parsers unchanged",
+    "pause isolation: a provider pause (429/503 replays exhausted) on one model records model_paused, skips that model's remaining batches in this stage, and continues with the other models; rerun the stage (after prepare-recovery) to resume the paused model",
+    "bind: a model with preflight units not run gets preflight_status 'preflight_incomplete' and does not enter main",
+    "unchanged: plan digest, prompts, gate, seeds, arms, outcome rules, budget rules, unamended models' units and request keys"
+  ],
+  "runner_sha256_at_amendment": "9fab6a6febc9a7a5cfe7029fd8e91960fecc994099538b322623297a8238135f",
+  "snapshot_sha256": "31df91995fb73cc015d2c2ffc5007ba9d515c6cee92c4488be9803eedc7fc903",
+  "superseded_preflight_units": [
+    "cd6__pf__a1__deepseek-v4-pro__20261900-cdv6",
+    "cd6__pf__a1__qwen3.8-2.4t-a95b__20261900-cdv6",
+    "cd6__pf__a1__qwen3.8-2.4t-a95b__20261901-cdv6",
+    "cd6__pf__a2__qwen3.8-2.4t-a95b__20261900-cdv6",
+    "cd6__pf__a2__qwen3.8-2.4t-a95b__20261901-cdv6",
+    "cd6__pf__a3__qwen3.8-2.4t-a95b__20261900-cdv6",
+    "cd6__pf__a3__qwen3.8-2.4t-a95b__20261901-cdv6",
+    "cd6__pf__b__qwen3.8-2.4t-a95b__20261900-cdv6",
+    "cd6__pf__b__qwen3.8-2.4t-a95b__20261901-cdv6"
+  ],
+  "unit_suffix": "-a01",
+  "written_at": 1796784102.6647806
+}

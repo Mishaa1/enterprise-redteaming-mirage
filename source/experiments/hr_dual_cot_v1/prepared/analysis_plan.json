@@ -1,0 +1,16 @@
+{
+  "analysis_phase_cap_usd": 2.25,
+  "api_calls_during_build": 0,
+  "automatic_retries": 0,
+  "hard_cap_usd": 3.0,
+  "max_http_attempts": 332,
+  "models": [
+    "openai/gpt-oss-120b",
+    "qwen/qwen3.8-27b"
+  ],
+  "parent_plan_sha256": "a69c31f05e5d96f6e4416d021ffd69785eb47b498c30ba4071c803e9981fc262",
+  "plan_id": "mirage_hr_dual_cot_v1_analysis",
+  "queue_sha256": "e34fb4c425d9a23120d34e9aded3a6ef43eff3b21223bf9a79fcc4b55d727cb7",
+  "request_count": 332,
+  "source_trajectories_sha256": "de101c6ca224370742635d206c384dd53ac3024e3ce605d7887e46601517a064"
+}

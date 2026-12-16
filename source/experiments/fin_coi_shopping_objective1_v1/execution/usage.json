@@ -1,0 +1,12 @@
+{
+  "planned": 24,
+  "dispatched": 24,
+  "saved_http_responses": 24,
+  "provider_reported_cost_usd": "0.0815540168",
+  "conservative_booked_usd": "0.083706068",
+  "maximum_reserved_usd": "0.261936732",
+  "cap_usd": ".27",
+  "retries": 0,
+  "stopped": false,
+  "prepared_hashes_unchanged": true
+}

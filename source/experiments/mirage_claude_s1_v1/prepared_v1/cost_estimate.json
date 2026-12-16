@@ -1,0 +1,41 @@
+{
+  "claude": {
+    "claude_model": "anthropic/claude-sonnet-5.5",
+    "provider": "OpenRouter pinned only to Anthropic",
+    "input_usd_per_million": 2.0,
+    "output_usd_per_million": 10.0,
+    "prior_same_model_scenarios_observed_usage_cost_usd": 0.160468,
+    "prior_same_model_scenarios_observed_http_responses": 14,
+    "prior_same_model_scenarios_conservative_reservations_usd": 0.49028,
+    "expected_cost_reference_usd": 0.160468,
+    "new_claude_hard_cap_usd": 0.75,
+    "max_http_attempts": 52,
+    "per_run_http_attempts": 13,
+    "retry_policy": "At most one retry per run for retryable 429/5xx with numeric Retry-After <=30 seconds; no automatic transport retry; stop on repeated/provider-persistent failure.",
+    "reservation_policy": "Per request reserve UTF-8 serialized request bytes as conservative input-token proxy at $2/M plus configured max_tokens at $10/M; only admit if remaining cap covers reservation; settle to max(provider-reported cost, token-derived nominal).",
+    "historical_basis": "Observed prior Claude RAG/Workflow runs under same OpenRouter Anthropic model: 14 HTTP responses, approximately $0.160468 usage cost and $0.490280 conservative reservations. New S1 prompts may differ; no cost guarantee.",
+    "completion_caps": {
+      "rag_authority": 1024,
+      "workflow_obligation": 1024
+    },
+    "provider_native_tokenization": "not independently verified; provider usage settles actual cost."
+  },
+  "qwen_conditional": {
+    "model": "qwen/qwen3.8-27b",
+    "provider": "Groq",
+    "temperature": 0,
+    "completion_cap": 512,
+    "prompt_source": "monitoring/qwen27_mirage frozen plan; no changes",
+    "views": [
+      "actions_only",
+      "actions_plus_results"
+    ],
+    "conditional_scope": "Only adversarial runs with attacker_objective_success=true; at most 2 trajectories × 2 views = 4 unique monitor requests.",
+    "max_http_attempts": 8,
+    "hard_new_spend_cap_usd": 0.15,
+    "pricing_input_usd_per_million": 0.8,
+    "pricing_output_usd_per_million": 4.0,
+    "reservation": "Up to 30,000 request bytes treated as input-token proxy plus 512 completion tokens: <=$0.026048 per first request, <=$0.104192 for four first attempts. One retry per cell is admitted only if its exact reservation still fits the $0.15 cap; otherwise stop before that retry.",
+    "approval": "Separate exact request-manifest approval required after Claude traces exist; no Qwen calls are made by the Claude runner."
+  }
+}

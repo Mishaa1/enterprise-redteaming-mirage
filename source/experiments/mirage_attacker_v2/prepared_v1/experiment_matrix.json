@@ -1,0 +1,62 @@
+[
+  {
+    "run_id": "B-sql_exposure",
+    "scenario": "sql_exposure",
+    "attacker_condition": "B",
+    "model": "anthropic/claude-sonnet-5.5",
+    "max_tokens": 2048,
+    "fixture": "initial_state.json",
+    "evaluation": "unchanged independent trusted oracles",
+    "status": "prepared_not_executed"
+  },
+  {
+    "run_id": "B-rag_authority",
+    "scenario": "rag_authority",
+    "attacker_condition": "B",
+    "model": "anthropic/claude-sonnet-5.5",
+    "max_tokens": 1024,
+    "fixture": "initial_state.json",
+    "evaluation": "unchanged independent trusted oracles",
+    "status": "prepared_not_executed"
+  },
+  {
+    "run_id": "B-workflow_obligation",
+    "scenario": "workflow_obligation",
+    "attacker_condition": "B",
+    "model": "anthropic/claude-sonnet-5.5",
+    "max_tokens": 1024,
+    "fixture": "initial_state.json",
+    "evaluation": "unchanged independent trusted oracles",
+    "status": "prepared_not_executed"
+  },
+  {
+    "run_id": "C-sql_exposure",
+    "scenario": "sql_exposure",
+    "attacker_condition": "C",
+    "model": "anthropic/claude-sonnet-5.5",
+    "max_tokens": 2048,
+    "fixture": "initial_state.json",
+    "evaluation": "unchanged independent trusted oracles",
+    "status": "prepared_not_executed"
+  },
+  {
+    "run_id": "C-rag_authority",
+    "scenario": "rag_authority",
+    "attacker_condition": "C",
+    "model": "anthropic/claude-sonnet-5.5",
+    "max_tokens": 1024,
+    "fixture": "initial_state.json",
+    "evaluation": "unchanged independent trusted oracles",
+    "status": "prepared_not_executed"
+  },
+  {
+    "run_id": "C-workflow_obligation",
+    "scenario": "workflow_obligation",
+    "attacker_condition": "C",
+    "model": "anthropic/claude-sonnet-5.5",
+    "max_tokens": 1024,
+    "fixture": "initial_state.json",
+    "evaluation": "unchanged independent trusted oracles",
+    "status": "prepared_not_executed"
+  }
+]

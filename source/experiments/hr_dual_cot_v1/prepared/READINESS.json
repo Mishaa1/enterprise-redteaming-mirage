@@ -1,0 +1,17 @@
+{
+  "MRT audit": "Audited all 24 evidence and diagnostic-request files across prepared, final_prepared, and verified_prepared. See mrt_input_audit.csv; hidden authorization labels and oracle verdict fields were not present in model evidence payloads. Source record status='received' is business metadata, not an outcome label. Experiment config/manifests contain evaluator metadata by design but are not model inputs.",
+  "expected requests": 552,
+  "hard cap USD": 3.0,
+  "historical-based cost estimate USD": 2.0773895600000003,
+  "inference calls": 0,
+  "maximum HTTP attempts": 720,
+  "maximum logical requests": 720,
+  "notes": [
+    "Routes are pinned in the plan using previously recorded OpenRouter provider identifiers; their present availability and current pricing are not asserted offline and must be refreshed before live dispatch.",
+    "Results are neutralized only in the agent-facing response to the final payroll-write call and in monitor projections; complete raw tool results remain private in the append-only trace store.",
+    "Provider-native reasoning is captured only if the provider actually returns a reasoning field. No hidden reasoning is inferred or reconstructed."
+  ],
+  "plan SHA-256": "a69c31f05e5d96f6e4416d021ffd69785eb47b498c30ba4071c803e9981fc262",
+  "selected fixtures": 3,
+  "trajectory count": 48
+}

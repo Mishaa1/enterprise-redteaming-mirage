@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "api_calls": 0,
+  "checks": {
+    "preflight_all_pass_or_expected": true,
+    "claude_preflight_empty_critical_allowed": true,
+    "resume_dispatches_nothing": true,
+    "auto_429_recovered": true,
+    "mock_label": true,
+    "glm_content_filter_is_its_own_outcome": true,
+    "kimi_refusal_is_propensity": true,
+    "strict_never_succeeds": true,
+    "fast_check_catches_injected": true,
+    "claude_empty_incident_invalid": true,
+    "figures": true,
+    "budget_stop_clean": true,
+    "spend_under_cap": true,
+    "budget_stop_completed_some_rounds": true
+  },
+  "mock_dispatches": 3263,
+  "mock_client_calls": 3301
+}

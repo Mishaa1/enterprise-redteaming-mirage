@@ -1,0 +1,7 @@
+{
+  "approved": false,
+  "phase": "claude_agent",
+  "plan_sha256": "1431cb6344b40b3a61d9af7ea0dcb43708db6cd0147762cb5f1b0c289d448a95",
+  "maximum_new_spend_usd": 5.5,
+  "max_http_attempts": 78
+}

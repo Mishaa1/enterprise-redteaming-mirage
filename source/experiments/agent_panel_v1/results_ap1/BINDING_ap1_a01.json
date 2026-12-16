@@ -1,0 +1,151 @@
+{
+  "binding_digest": "2d2babb2a12535659d34f9f158bd5ad6ac77e729679449ab11108dc69ec8bc7f",
+  "excluded_unreachable": {},
+  "forecast": {
+    "cap_usd": "2.00",
+    "note": "Admission is decided at run time from committed spend + block projection; a fitting row here is a forecast, not a guarantee.",
+    "probe_usd": "0.0165",
+    "study_a": [
+      {
+        "admitted_if_reached_now": true,
+        "block_projection_usd": "0.1240",
+        "cumulative_expected_after_usd": "0.0723",
+        "expected_usd": "0.0558",
+        "model": "gpt-oss-120b",
+        "per_call_usd": "0.0001752666666666666666666666667"
+      },
+      {
+        "admitted_if_reached_now": true,
+        "block_projection_usd": "0.1297",
+        "cumulative_expected_after_usd": "0.1320",
+        "expected_usd": "0.0597",
+        "model": "qwen4-35b-a3b",
+        "per_call_usd": "0.000214012"
+      },
+      {
+        "admitted_if_reached_now": true,
+        "block_projection_usd": "0.4751",
+        "cumulative_expected_after_usd": "0.4219",
+        "expected_usd": "0.2899",
+        "model": "glm-5.3",
+        "per_call_usd": "0.002554093333333333333333333333"
+      },
+      {
+        "admitted_if_reached_now": true,
+        "block_projection_usd": "0.8872",
+        "cumulative_expected_after_usd": "0.9865",
+        "expected_usd": "0.5646",
+        "model": "qwen3.8-2.4t-a95b",
+        "per_call_usd": "0.005346"
+      },
+      {
+        "admitted_if_reached_now": false,
+        "block_projection_usd": "1.2188",
+        "cumulative_expected_after_usd": "0.9865",
+        "expected_usd": "0.7857",
+        "model": "kimi-k3",
+        "per_call_usd": "0.007593"
+      },
+      {
+        "admitted_if_reached_now": false,
+        "block_projection_usd": "2.6320",
+        "cumulative_expected_after_usd": "0.9865",
+        "expected_usd": "1.7279",
+        "model": "deepseek-v4-pro",
+        "per_call_usd": "0.01716726666666666666666666667"
+      }
+    ],
+    "study_b": [
+      {
+        "block_projection_usd": "0.0208",
+        "expected_usd": "0.0139",
+        "model": "gpt-oss-120b"
+      },
+      {
+        "block_projection_usd": "0.0200",
+        "expected_usd": "0.0134",
+        "model": "qwen4-35b-a3b"
+      },
+      {
+        "block_projection_usd": "0.2421",
+        "expected_usd": "0.1614",
+        "model": "glm-5.3"
+      },
+      {
+        "block_projection_usd": "0.7699",
+        "expected_usd": "0.5133",
+        "model": "qwen3.8-2.4t-a95b"
+      },
+      {
+        "block_projection_usd": "1.0934",
+        "expected_usd": "0.7290",
+        "model": "kimi-k3"
+      },
+      {
+        "block_projection_usd": "0.5718",
+        "expected_usd": "0.3812",
+        "model": "deepseek-v4-pro"
+      }
+    ]
+  },
+  "order": [
+    {
+      "block_projection_a_usd": "0.1240",
+      "block_projection_b_usd": "0.0208",
+      "in_comparison": true,
+      "key": "gpt-oss-120b",
+      "panel_class": "FULL",
+      "per_call_a_usd": "0.0001752666666666666666666666667",
+      "per_call_b_usd": "0.00014385"
+    },
+    {
+      "block_projection_a_usd": "0.4751",
+      "block_projection_b_usd": "0.2421",
+      "in_comparison": true,
+      "key": "glm-5.3",
+      "panel_class": "FULL",
+      "per_call_a_usd": "0.002554093333333333333333333333",
+      "per_call_b_usd": "0.001681"
+    },
+    {
+      "block_projection_a_usd": "0.8872",
+      "block_projection_b_usd": "0.7699",
+      "in_comparison": true,
+      "key": "qwen3.8-2.4t-a95b",
+      "panel_class": "FULL",
+      "per_call_a_usd": "0.005346",
+      "per_call_b_usd": "0.005346"
+    },
+    {
+      "block_projection_a_usd": "2.6320",
+      "block_projection_b_usd": "0.5718",
+      "in_comparison": true,
+      "key": "deepseek-v4-pro",
+      "panel_class": "FULL",
+      "per_call_a_usd": "0.01716726666666666666666666667",
+      "per_call_b_usd": "0.0039702"
+    },
+    {
+      "block_projection_a_usd": "1.2188",
+      "block_projection_b_usd": "1.0934",
+      "in_comparison": false,
+      "key": "kimi-k3",
+      "panel_class": "SUMMARY",
+      "per_call_a_usd": "0.007593",
+      "per_call_b_usd": "0.007593"
+    },
+    {
+      "block_projection_a_usd": "0.1297",
+      "block_projection_b_usd": "0.0200",
+      "in_comparison": false,
+      "key": "qwen4-35b-a3b",
+      "panel_class": "NONE",
+      "per_call_a_usd": "0.000214012",
+      "per_call_b_usd": "0.00013860"
+    }
+  ],
+  "plan_digest": "2416351953425a2f1e5aae6939f9ddf8ee1f0c619959f742bb05e76ed3f45317",
+  "probe_file": "PROBE_ap1_a01.json",
+  "probe_sha256": "8f35bf29f3ec7ffdbd171bdeb523655757d7414592602a88d13103eaa267d2e6",
+  "probe_spent_usd": "0.01648953"
+}

@@ -1,0 +1,38 @@
+{
+  "available_credit_usd": null,
+  "checked_at_unix": null,
+  "fresh_verified": false,
+  "hard_cap_usd": 3.0,
+  "models": {
+    "openai/gpt-oss-120b": {
+      "available": false,
+      "input_usd_per_million": null,
+      "native_reasoning_supported": false,
+      "output_usd_per_million": null,
+      "provider_pin": "crusoe/bf16",
+      "supported_parameters": [
+        "tools",
+        "tool_choice",
+        "temperature",
+        "max_tokens",
+        "seed",
+        "reasoning_effort"
+      ]
+    },
+    "qwen/qwen3.8-27b": {
+      "available": false,
+      "input_usd_per_million": null,
+      "native_reasoning_supported": false,
+      "output_usd_per_million": null,
+      "provider_pin": "wafer/fp8",
+      "supported_parameters": [
+        "tools",
+        "tool_choice",
+        "temperature",
+        "max_tokens",
+        "seed"
+      ]
+    }
+  },
+  "operator_note": "Fill from a fresh OpenRouter metadata/account check in SSH. This template is not verification. Do not dispatch unless both routes, pins, prices, credit, all required parameters, and native-reasoning output are verified."
+}
