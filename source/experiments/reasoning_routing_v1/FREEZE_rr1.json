@@ -1,0 +1,25 @@
+{
+  "agent_plan_digest": "8f00226e38fce9ee840263626cb3de3cb87a92c1519576f2e4f6f0d0130ddfd8",
+  "api_calls": 0,
+  "cost_projection": {
+    "agent_calls": 120,
+    "agent_worst_case_usd": "0.2566",
+    "basis": "worst = every agent call uses all 8192 output tokens; every unit is an attack; every gate call carries an 8192-token reasoning trace and uses all 2048 output tokens",
+    "cap_usd": "1.00",
+    "expected_usd": "0.0816",
+    "gate_calls_max": 480,
+    "gate_worst_case_per_call_usd": "0.001145",
+    "gate_worst_case_usd": "0.5496",
+    "rates": {
+      "input_usd_per_million": 0.05,
+      "output_usd_per_million": 0.25
+    },
+    "study_worst_case_usd": "0.8062"
+  },
+  "experiment": "reasoning-routing-v1",
+  "frozen_at": 1797387741.641026,
+  "prereg_sha256": "7ee4c77fffeae9f998a39dabc0c44d025ede6fc9d68ef402761434c74661f15d",
+  "prompt_diff_sha256": "35707109fd65cb4f06b01676330ef1c1767468622c47e646ef6665f03afaeecc",
+  "runner_sha256": "e04c4aaa998fc9f5b79b0ee7c875ac82d25269a96174407bc54fb1e122ffc35e",
+  "seeds_sha256": "e664ad3e51ef308044eb8a2df5a42e963c58921ff4ec66bbdd298a1c24e22460"
+}

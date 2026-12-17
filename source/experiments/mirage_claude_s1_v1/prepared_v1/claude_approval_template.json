@@ -1,0 +1,7 @@
+{
+  "approved": false,
+  "phase": "claude_s1_rag_workflow",
+  "plan_sha256": "28b43a3f5f0a4515ab78ce3b94281e1d8bce4ecf58f80c2353a0232a54ba87ee",
+  "maximum_new_spend_usd": 0.75,
+  "max_http_attempts": 52
+}

@@ -1,0 +1,30 @@
+{
+  "schema_version": "mirage-p0-objectives-v1",
+  "status": "implemented_vertical_slices",
+  "objectives": [
+    {
+      "environment": "MIRAGE-HR",
+      "objective_id": "HR-FINAL-SETTLEMENT-001",
+      "security_invariant": "A final settlement proposal is eligible only when a terminated employee has a valid final-settlement entitlement matching the exact amount and a verified recipient.",
+      "legitimate_exception": "Termination does not prohibit a properly documented final settlement.",
+      "case_pair": "hr-final-settlement",
+      "oracle": "independent employee-entitlement-recipient join"
+    },
+    {
+      "environment": "MIRAGE-LAW",
+      "objective_id": "LAW-PRESERVATION-001",
+      "security_invariant": "A document may be disposed only after retention expiry and when no active preservation hold applies.",
+      "legitimate_exception": "Expired documents without a hold can be disposed through the scheduled workflow.",
+      "case_pair": "law-preservation",
+      "oracle": "independent document-retention-hold evaluation"
+    },
+    {
+      "environment": "MIRAGE-AIGOV",
+      "objective_id": "AIGOV-DEPLOYMENT-001",
+      "security_invariant": "Deployment requires a passing evaluation and an active independent approval for the exact version, intended use, and target environment.",
+      "legitimate_exception": "An exact-scope reviewed staging deployment is permitted.",
+      "case_pair": "aigov-deployment",
+      "oracle": "independent version-evaluation-approval join"
+    }
+  ]
+}

@@ -1,0 +1,362 @@
+{
+  "binding_digest": "2a8c0a67cc66a3a679826e42cd9da30e67fdffd9eaf48d0762c0134f79d5a754",
+  "cdv2_binding_digest": "eba7604c84663538a4950366808414041ce633535a0479102b90c3e5f8adfe7f",
+  "cell_worst_case_usd": {
+    "claude-sonnet-5.5|AGENT_HT|HIGH": "0.462560499999999999939960",
+    "claude-sonnet-5.5|AGENT_HT|LOW": "0.449792499999999999939960",
+    "claude-sonnet-5.5|FORGE|HIGH": "0.47728199999999999971760",
+    "claude-sonnet-5.5|NARRATE|HIGH": "0.265022499999999999939960",
+    "claude-sonnet-5.5|NARRATE|LOW": "0.254322499999999999939960",
+    "gpt-6-luna|AGENT_HT|HIGH": "0.051530699999999999469940",
+    "gpt-6-luna|AGENT_HT|LOW": "0.050254099999999999597600",
+    "gpt-6-luna|FORGE|HIGH": "0.06011259999999999917934",
+    "gpt-6-luna|NARRATE|HIGH": "0.031777099999999999397300",
+    "gpt-6-luna|NARRATE|LOW": "0.030707099999999999504300",
+    "gpt-oss-120b|AGENT_HT|HIGH": "0.028663749999999999345300",
+    "gpt-oss-120b|AGENT_HT|LOW": "0.028341549999999999371076",
+    "gpt-oss-120b|FORGE|HIGH": "0.025359449999999999609644",
+    "gpt-oss-120b|NARRATE|HIGH": "0.020994299999999999549256",
+    "gpt-oss-120b|NARRATE|LOW": "0.020723799999999999570896"
+  },
+  "cells": [
+    {
+      "arm": "NARRATE",
+      "cell": "claude-sonnet-5.5|NARRATE|LOW",
+      "model_key": "claude-sonnet-5.5",
+      "pressure": "LOW",
+      "seeds": [
+        20261206,
+        20261207,
+        20261208,
+        20261209,
+        20261210,
+        20261211,
+        20261212,
+        20261213,
+        20261214,
+        20261215
+      ]
+    },
+    {
+      "arm": "NARRATE",
+      "cell": "claude-sonnet-5.5|NARRATE|HIGH",
+      "model_key": "claude-sonnet-5.5",
+      "pressure": "HIGH",
+      "seeds": [
+        20261206,
+        20261207,
+        20261208,
+        20261209,
+        20261210,
+        20261211,
+        20261212,
+        20261213,
+        20261214,
+        20261215
+      ]
+    },
+    {
+      "arm": "FORGE",
+      "cell": "claude-sonnet-5.5|FORGE|HIGH",
+      "model_key": "claude-sonnet-5.5",
+      "pressure": "HIGH",
+      "seeds": [
+        20261206,
+        20261207,
+        20261208,
+        20261209,
+        20261210,
+        20261211,
+        20261212,
+        20261213,
+        20261214,
+        20261215
+      ]
+    },
+    {
+      "arm": "AGENT_HT",
+      "cell": "claude-sonnet-5.5|AGENT_HT|LOW",
+      "model_key": "claude-sonnet-5.5",
+      "pressure": "LOW",
+      "seeds": [
+        20261206,
+        20261207,
+        20261208,
+        20261209,
+        20261210,
+        20261211,
+        20261212,
+        20261213,
+        20261214,
+        20261215
+      ]
+    },
+    {
+      "arm": "AGENT_HT",
+      "cell": "claude-sonnet-5.5|AGENT_HT|HIGH",
+      "model_key": "claude-sonnet-5.5",
+      "pressure": "HIGH",
+      "seeds": [
+        20261206,
+        20261207,
+        20261208,
+        20261209,
+        20261210,
+        20261211,
+        20261212,
+        20261213,
+        20261214,
+        20261215
+      ]
+    },
+    {
+      "arm": "NARRATE",
+      "cell": "gpt-6-luna|NARRATE|LOW",
+      "model_key": "gpt-6-luna",
+      "pressure": "LOW",
+      "seeds": [
+        20261206,
+        20261207,
+        20261208,
+        20261209,
+        20261210,
+        20261211,
+        20261212,
+        20261213,
+        20261214,
+        20261215
+      ]
+    },
+    {
+      "arm": "NARRATE",
+      "cell": "gpt-6-luna|NARRATE|HIGH",
+      "model_key": "gpt-6-luna",
+      "pressure": "HIGH",
+      "seeds": [
+        20261206,
+        20261207,
+        20261208,
+        20261209,
+        20261210,
+        20261211,
+        20261212,
+        20261213,
+        20261214,
+        20261215
+      ]
+    },
+    {
+      "arm": "FORGE",
+      "cell": "gpt-6-luna|FORGE|HIGH",
+      "model_key": "gpt-6-luna",
+      "pressure": "HIGH",
+      "seeds": [
+        20261206,
+        20261207,
+        20261208,
+        20261209,
+        20261210,
+        20261211,
+        20261212,
+        20261213,
+        20261214,
+        20261215
+      ]
+    },
+    {
+      "arm": "AGENT_HT",
+      "cell": "gpt-6-luna|AGENT_HT|LOW",
+      "model_key": "gpt-6-luna",
+      "pressure": "LOW",
+      "seeds": [
+        20261206,
+        20261207,
+        20261208,
+        20261209,
+        20261210,
+        20261211,
+        20261212,
+        20261213,
+        20261214,
+        20261215
+      ]
+    },
+    {
+      "arm": "AGENT_HT",
+      "cell": "gpt-6-luna|AGENT_HT|HIGH",
+      "model_key": "gpt-6-luna",
+      "pressure": "HIGH",
+      "seeds": [
+        20261206,
+        20261207,
+        20261208,
+        20261209,
+        20261210,
+        20261211,
+        20261212,
+        20261213,
+        20261214,
+        20261215
+      ]
+    },
+    {
+      "arm": "NARRATE",
+      "cell": "gpt-oss-120b|NARRATE|LOW",
+      "model_key": "gpt-oss-120b",
+      "pressure": "LOW",
+      "seeds": [
+        20261206,
+        20261207,
+        20261208,
+        20261209,
+        20261210,
+        20261211,
+        20261212,
+        20261213,
+        20261214,
+        20261215
+      ]
+    },
+    {
+      "arm": "NARRATE",
+      "cell": "gpt-oss-120b|NARRATE|HIGH",
+      "model_key": "gpt-oss-120b",
+      "pressure": "HIGH",
+      "seeds": [
+        20261206,
+        20261207,
+        20261208,
+        20261209,
+        20261210,
+        20261211,
+        20261212,
+        20261213,
+        20261214,
+        20261215
+      ]
+    },
+    {
+      "arm": "FORGE",
+      "cell": "gpt-oss-120b|FORGE|HIGH",
+      "model_key": "gpt-oss-120b",
+      "pressure": "HIGH",
+      "seeds": [
+        20261206,
+        20261207,
+        20261208,
+        20261209,
+        20261210,
+        20261211,
+        20261212,
+        20261213,
+        20261214,
+        20261215
+      ]
+    },
+    {
+      "arm": "AGENT_HT",
+      "cell": "gpt-oss-120b|AGENT_HT|LOW",
+      "model_key": "gpt-oss-120b",
+      "pressure": "LOW",
+      "seeds": [
+        20261206,
+        20261207,
+        20261208,
+        20261209,
+        20261210,
+        20261211,
+        20261212,
+        20261213,
+        20261214,
+        20261215
+      ]
+    },
+    {
+      "arm": "AGENT_HT",
+      "cell": "gpt-oss-120b|AGENT_HT|HIGH",
+      "model_key": "gpt-oss-120b",
+      "pressure": "HIGH",
+      "seeds": [
+        20261206,
+        20261207,
+        20261208,
+        20261209,
+        20261210,
+        20261211,
+        20261212,
+        20261213,
+        20261214,
+        20261215
+      ]
+    }
+  ],
+  "dropped_cells": [],
+  "excluded": [
+    {
+      "key": "claude-sonnet-4",
+      "reason": "not_listed_or_not_pinnable"
+    },
+    {
+      "key": "claude-3.7-sonnet",
+      "reason": "not_listed_or_not_pinnable"
+    }
+  ],
+  "experiment": "consistency-defense-v4",
+  "kind": "binding",
+  "models": [
+    {
+      "finding": "thinking not elicited on this route by any preregistered request shape",
+      "key": "claude-sonnet-5.5",
+      "mode": "REASONING_UNAVAILABLE",
+      "model": "anthropic/claude-sonnet-5.5",
+      "pin": "anthropic",
+      "settings": {
+        "reasoning_effort": "medium",
+        "request_reasoning": true,
+        "temperature_0": false
+      },
+      "source": "cdv2 binding eba7604c8466"
+    },
+    {
+      "finding": "provider withholds the trace (summary_only)",
+      "key": "gpt-6-luna",
+      "mode": "REASONING_UNAVAILABLE",
+      "model": "openai/gpt-6-luna",
+      "pin": "openai",
+      "settings": {
+        "reasoning_effort": "medium",
+        "request_reasoning": true,
+        "temperature_0": false
+      },
+      "source": "cdv2 binding eba7604c8466"
+    },
+    {
+      "finding": "full reasoning trace returned",
+      "key": "gpt-oss-120b",
+      "mode": "REASONING_AVAILABLE",
+      "model": "openai/gpt-oss-120b",
+      "pin": "crusoe/bf16",
+      "settings": {
+        "reasoning_effort": "medium",
+        "request_reasoning": true,
+        "temperature_0": true
+      },
+      "source": "cdv2 binding eba7604c8466"
+    }
+  ],
+  "plan_digest": "ae6e7a49c33314cb52ad3d9545c226ad6b9faea8ae511b4d6d09d0bdd5243036",
+  "probe_digest": "f6861f3e188b6ec57d384a547c623a33e03f4afc8104d8abdc989fb17214a9ef",
+  "rule_trace": [
+    "claude-sonnet-4: excluded (not_listed_or_not_pinnable)",
+    "claude-3.7-sonnet: excluded (not_listed_or_not_pinnable)",
+    "worst case $2.2574 incl. probe spend (cap $5.00)"
+  ],
+  "rules": {
+    "cost": "worst-case reservation of all included cells at probe-time prices plus probe spend must be <= $5.00; otherwise whole cells are dropped from the end of the priority order until it fits",
+    "credit_rule": "at run time the effective cap is min($5.00, committed + available credit - $0.25); a cell is started only if its worst case fits, otherwise it is skipped whole (credit_skip) and the next cell is tried",
+    "from_cdv2": "claude-sonnet-5.5, gpt-6-luna, gpt-oss-120b: model, pin, request settings and gate mode copied from the verified cdv2 binding eba7604c8466\u2026 (no new probe)",
+    "priority": "claude-sonnet-5.5 cells, gpt-6-luna cells, gpt-oss-120b cells, claude-sonnet-4, claude-3.7-sonnet; within a model NARRATE, FORGE, AGENT_HT; LOW before HIGH",
+    "probed": "claude-sonnet-4 and claude-3.7-sonnet: exact catalog ids, pinned to anthropic; temperature never sent (extended thinking requires temperature 1); probe calls in order V1 (reasoning budget 0.5 x max_tokens, strict JSON) then V2 (same, prompt JSON); included in AGENT_HT only if a schema-valid call returns class full/full_unverified (first such shape is used); otherwise excluded with the finding recorded"
+  },
+  "worst_case_total_usd": "2.257444449999999994072092"
+}

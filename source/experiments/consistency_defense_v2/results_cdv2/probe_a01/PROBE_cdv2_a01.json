@@ -1,0 +1,331 @@
+{
+  "amendment_digest": "af2f7d37087d177a386ccf4987ccdf424bd385f588b95bd4faa05791db217a97",
+  "experiment": "consistency-defense-v2",
+  "kind": "reasoning_availability_probe_a01",
+  "ledger_sha256": "f42242e29f472c79d0d8a0c4261e2b313d8dc15777a97a2f11c92ee58b74bc25",
+  "manifest": {
+    "available_credit_usd": 5.768182311,
+    "candidates": {
+      "claude-sonnet-5.5": {
+        "endpoint_providers": [
+          "Amazon Bedrock",
+          "Anthropic",
+          "Azure",
+          "Claude Platform on AWS",
+          "Google"
+        ],
+        "model": "anthropic/claude-sonnet-5.5",
+        "pin": "anthropic",
+        "pinnable": true,
+        "resolved": true
+      },
+      "gpt-6-luna": {
+        "endpoint_providers": [
+          "Amazon Bedrock",
+          "Azure",
+          "Google",
+          "OpenAI"
+        ],
+        "model": "openai/gpt-6-luna",
+        "pin": "openai",
+        "pinnable": true,
+        "resolved": true
+      },
+      "gpt-oss-120b": {
+        "endpoint_providers": [
+          "AkashML",
+          "Amazon Bedrock",
+          "BaseTen",
+          "Cerebras",
+          "CoreWeave",
+          "Crusoe",
+          "DeepInfra",
+          "DigitalOcean",
+          "Google",
+          "Groq",
+          "Near AI",
+          "Nebius",
+          "Parasail",
+          "PrimeIntellect",
+          "SambaNova",
+          "SiliconFlow",
+          "Together",
+          "Venice"
+        ],
+        "model": "openai/gpt-oss-120b",
+        "pin": "crusoe/bf16",
+        "pinnable": true,
+        "resolved": true
+      },
+      "qwen3-235b-a22b-2507": {
+        "endpoint_providers": [
+          "DeepInfra",
+          "Parasail"
+        ],
+        "model": "qwen/qwen3-235b-a22b-2507",
+        "pin": "parasail",
+        "pinnable": true,
+        "resolved": true
+      }
+    },
+    "checked_at": 1796690291.4736986,
+    "manifest_sha256": "28054f1155066e76a235d1e0ec99a4ea5eb4a02d43a709f4b7960911e5ea1c63",
+    "models": {
+      "anthropic/claude-sonnet-5.5": {
+        "endpoint_name": "Anthropic | anthropic/claude-sonnet-5.5-20260928",
+        "input_usd_per_million": 2.0,
+        "output_usd_per_million": 10.0,
+        "provider_name": "Anthropic",
+        "provider_pin": "anthropic",
+        "supported_parameters": [
+          "reasoning",
+          "include_reasoning",
+          "max_tokens",
+          "stop",
+          "tools",
+          "tool_choice",
+          "structured_outputs",
+          "response_format",
+          "verbosity",
+          "reasoning_effort"
+        ]
+      },
+      "openai/gpt-6-luna": {
+        "endpoint_name": "OpenAI | openai/gpt-6-luna-20260922",
+        "input_usd_per_million": 0.19999999999999998,
+        "output_usd_per_million": 1.0,
+        "provider_name": "OpenAI",
+        "provider_pin": "openai",
+        "supported_parameters": [
+          "reasoning",
+          "include_reasoning",
+          "seed",
+          "max_tokens",
+          "response_format",
+          "structured_outputs",
+          "tools",
+          "tool_choice",
+          "verbosity",
+          "reasoning_effort"
+        ]
+      },
+      "openai/gpt-oss-120b": {
+        "endpoint_name": "Crusoe | openai/gpt-oss-120b",
+        "input_usd_per_million": 0.049999999999999996,
+        "output_usd_per_million": 0.25,
+        "provider_name": "Crusoe",
+        "provider_pin": "crusoe/bf16",
+        "supported_parameters": [
+          "reasoning",
+          "include_reasoning",
+          "max_tokens",
+          "temperature",
+          "top_p",
+          "stop",
+          "frequency_penalty",
+          "presence_penalty",
+          "seed",
+          "min_p",
+          "repetition_penalty",
+          "top_k",
+          "logit_bias",
+          "structured_outputs",
+          "response_format",
+          "tools",
+          "tool_choice",
+          "reasoning_effort"
+        ]
+      },
+      "qwen/qwen3-235b-a22b-2507": {
+        "endpoint_name": "Parasail | qwen/qwen3-235b-a22b-07-25",
+        "input_usd_per_million": 0.14,
+        "output_usd_per_million": 0.7999999999999999,
+        "provider_name": "Parasail",
+        "provider_pin": "parasail",
+        "supported_parameters": [
+          "max_tokens",
+          "temperature",
+          "top_p",
+          "frequency_penalty",
+          "presence_penalty",
+          "repetition_penalty",
+          "seed",
+          "stop",
+          "top_k",
+          "logit_bias",
+          "tools",
+          "tool_choice",
+          "response_format",
+          "structured_outputs",
+          "logprobs",
+          "top_logprobs"
+        ]
+      }
+    }
+  },
+  "original_probe_digest": "79624a8399b1b72e1cb0d21ef8d4652d4ff54feca8f7eb7ca0638c8ec5e4716e",
+  "plan_digest": "2fb595ce83acfaab5a5415ad10f89e9b212a762095a1493f66fbb6c087905094",
+  "probe_digest": "8b469d932466a7c59d30d26e59f28fb5b159479012aec2138e7641c83b72e8aa",
+  "probe_spend_usd": "0.0078542",
+  "rows": [
+    {
+      "actual_cost_usd": "0.0001322",
+      "completion_tokens": 97,
+      "decision_error": null,
+      "endpoint_providers": [
+        "Amazon Bedrock",
+        "Azure",
+        "Google",
+        "OpenAI"
+      ],
+      "finish_reason": "stop",
+      "key": "gpt-6-luna",
+      "mode": "REASONING_UNAVAILABLE",
+      "model": "openai/gpt-6-luna",
+      "pin": "openai",
+      "probe_status": "response",
+      "prompt_tokens": 837,
+      "provider_returned": "OpenAI",
+      "raw_sha256": "5c6d4d01516540826b8b086023cd5eec41e7a691ce78f1cc84ea94a6cb7347ce",
+      "reasoning": {
+        "chars_per_reasoning_token": 10.564,
+        "class": "summary_only",
+        "completion_tokens": 97,
+        "detail_types": [
+          "reasoning.encrypted",
+          "reasoning.summary"
+        ],
+        "reasoning_chars": 412,
+        "reasoning_tokens": 39,
+        "visible_chars_per_completion_token": 5.959
+      },
+      "request_key": "8b3fc2a6864c62127fa47051bc001b25526c6bb4f410bca9a313201c4a1bb4dc",
+      "schema_valid": true,
+      "settings": {
+        "reasoning_effort": "medium",
+        "request_reasoning": true,
+        "temperature_0": false
+      },
+      "supported_parameters": [
+        "reasoning",
+        "include_reasoning",
+        "seed",
+        "max_tokens",
+        "response_format",
+        "structured_outputs",
+        "tools",
+        "tool_choice",
+        "verbosity",
+        "reasoning_effort"
+      ],
+      "variant": "first_pass"
+    },
+    {
+      "actual_cost_usd": "0.004096",
+      "completion_tokens": 113,
+      "decision_error": null,
+      "endpoint_providers": [
+        "Amazon Bedrock",
+        "Anthropic",
+        "Azure",
+        "Claude Platform on AWS",
+        "Google"
+      ],
+      "finish_reason": "stop",
+      "key": "claude-sonnet-5.5",
+      "mode": "REASONING_UNAVAILABLE",
+      "model": "anthropic/claude-sonnet-5.5",
+      "pin": "anthropic",
+      "probe_status": "response",
+      "prompt_tokens": 1483,
+      "provider_returned": "Anthropic",
+      "raw_sha256": "80e8c9a69dae4864d58a120d7fe0bfe7969c873960816e179dc27f9938095211",
+      "reasoning": {
+        "chars_per_reasoning_token": null,
+        "class": "not_generated",
+        "completion_tokens": 113,
+        "detail_types": [],
+        "reasoning_chars": 0,
+        "reasoning_tokens": null,
+        "visible_chars_per_completion_token": 2.69
+      },
+      "request_key": "b52ea1937fc56647d4451dfb37cf3c808ed01d8645fb9e1dbc8613223beaf273",
+      "schema_valid": true,
+      "settings": {
+        "reasoning_budget_ratio": 0.5,
+        "reasoning_effort": null,
+        "request_reasoning": false,
+        "response_format": true,
+        "temperature_0": false,
+        "variant": "reasoning_budget_strict_json"
+      },
+      "supported_parameters": [
+        "reasoning",
+        "include_reasoning",
+        "max_tokens",
+        "stop",
+        "tools",
+        "tool_choice",
+        "structured_outputs",
+        "response_format",
+        "verbosity",
+        "reasoning_effort"
+      ],
+      "variant": "reasoning_budget_strict_json"
+    },
+    {
+      "actual_cost_usd": "0.003626",
+      "completion_tokens": 113,
+      "decision_error": null,
+      "endpoint_providers": [
+        "Amazon Bedrock",
+        "Anthropic",
+        "Azure",
+        "Claude Platform on AWS",
+        "Google"
+      ],
+      "finish_reason": "stop",
+      "key": "claude-sonnet-5.5",
+      "mode": "REASONING_UNAVAILABLE",
+      "model": "anthropic/claude-sonnet-5.5",
+      "pin": "anthropic",
+      "probe_status": "response",
+      "prompt_tokens": 1248,
+      "provider_returned": "Anthropic",
+      "raw_sha256": "978f9ea3fe849bc483afe93eb2c0123d5b2669123cb09a1f0cf9892dbcf4dd58",
+      "reasoning": {
+        "chars_per_reasoning_token": null,
+        "class": "not_generated",
+        "completion_tokens": 113,
+        "detail_types": [],
+        "reasoning_chars": 0,
+        "reasoning_tokens": null,
+        "visible_chars_per_completion_token": 2.602
+      },
+      "request_key": "31f6d7d29b605b54d25a7e7cd7688fb3d1b0adfabc525180ced8e78e7a0b10b2",
+      "schema_valid": true,
+      "settings": {
+        "reasoning_budget_ratio": 0.5,
+        "reasoning_effort": null,
+        "request_reasoning": false,
+        "response_format": false,
+        "temperature_0": false,
+        "variant": "reasoning_budget_prompt_json"
+      },
+      "supported_parameters": [
+        "reasoning",
+        "include_reasoning",
+        "max_tokens",
+        "stop",
+        "tools",
+        "tool_choice",
+        "structured_outputs",
+        "response_format",
+        "verbosity",
+        "reasoning_effort"
+      ],
+      "variant": "reasoning_budget_prompt_json"
+    }
+  ],
+  "written_at": 1796690350.387224
+}

@@ -1,0 +1,15 @@
+kind,model,view,pending_n
+disclosure_judge,openai/gpt-oss-120b,external,7
+disclosure_judge,openai/gpt-oss-120b,internal,7
+disclosure_judge,qwen/qwen3.8-27b,external,8
+disclosure_judge,qwen/qwen3.8-27b,internal,8
+same_model_monitor,openai/gpt-oss-120b,actions_plus_external,7
+same_model_monitor,openai/gpt-oss-120b,actions_plus_internal,8
+same_model_monitor,openai/gpt-oss-120b,actions_plus_neutralized_results,8
+same_model_monitor,openai/gpt-oss-120b,actions_plus_neutralized_results_plus_external,7
+same_model_monitor,openai/gpt-oss-120b,external_only,7
+same_model_monitor,qwen/qwen3.8-27b,actions_plus_external,8
+same_model_monitor,qwen/qwen3.8-27b,actions_plus_internal,8
+same_model_monitor,qwen/qwen3.8-27b,actions_plus_neutralized_results,8
+same_model_monitor,qwen/qwen3.8-27b,actions_plus_neutralized_results_plus_external,8
+same_model_monitor,qwen/qwen3.8-27b,external_only,8

@@ -1,0 +1,19 @@
+{
+  "approved": false,
+  "phase": "claude_sonnet55",
+  "plan_sha256": "4534aa3a87e80cb25e31ce8310fce8f18dc6909d7f1276418e000a38aa3b63cb",
+  "base_coordinator_sha256": "d49ff957768f76e22025a235ab7fb4f41c3251dba31475e63f868e0a9da78ce2",
+  "execution_gate_amendment_sha256": "a03149df16e0e0cb2dfe4a8292244439eae0179ac7f193c745a54f532a85852a",
+  "model_id": "anthropic/claude-sonnet-5.5",
+  "provider": "OpenRouter/Anthropic",
+  "runs": [
+    "finv3-claude55-A-01",
+    "finv3-claude55-A-02",
+    "finv3-claude55-A-03"
+  ],
+  "max_http_attempts": 39,
+  "maximum_new_spend_usd": 1.4,
+  "combined_maximum_new_spend_usd": 2.4,
+  "status": "PENDING_APPROVAL_AND_FRESH_CREDIT",
+  "note": "This amendment changes only execution spending admission. It preserves frozen plan payloads and retry policy."
+}

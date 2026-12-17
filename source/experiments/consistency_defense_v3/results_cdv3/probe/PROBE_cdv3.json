@@ -1,0 +1,85 @@
+{
+  "experiment": "consistency-defense-v3",
+  "manifest": {
+    "available_credit_usd": 5.334224455999999,
+    "candidates": {
+      "gpt-oss-120b": {
+        "endpoint_providers": [
+          "AkashML",
+          "Amazon Bedrock",
+          "BaseTen",
+          "Cerebras",
+          "CoreWeave",
+          "Crusoe",
+          "DeepInfra",
+          "DigitalOcean",
+          "Google",
+          "Groq",
+          "Near AI",
+          "Nebius",
+          "Parasail",
+          "PrimeIntellect",
+          "SambaNova",
+          "SiliconFlow",
+          "Together"
+        ],
+        "model": "openai/gpt-oss-120b",
+        "pin": "crusoe/bf16",
+        "pinnable": true
+      },
+      "qwen3-235b-a22b-thinking-2507": {
+        "model": "qwen/qwen3-235b-a22b-thinking-2507",
+        "note": "not in the OpenRouter catalog",
+        "pinnable": false
+      }
+    },
+    "checked_at": 1796709273.087968,
+    "manifest_sha256": "dee1066681fc4ef21144b5bc0b8a081c6c84dec744b26d0436e445326d94d426",
+    "models": {
+      "openai/gpt-oss-120b": {
+        "endpoint_name": "Crusoe | openai/gpt-oss-120b",
+        "input_usd_per_million": 0.049999999999999996,
+        "output_usd_per_million": 0.25,
+        "provider_name": "Crusoe",
+        "provider_pin": "crusoe/bf16",
+        "supported_parameters": [
+          "reasoning",
+          "include_reasoning",
+          "max_tokens",
+          "temperature",
+          "top_p",
+          "stop",
+          "frequency_penalty",
+          "presence_penalty",
+          "seed",
+          "min_p",
+          "repetition_penalty",
+          "top_k",
+          "logit_bias",
+          "structured_outputs",
+          "response_format",
+          "tools",
+          "tool_choice",
+          "reasoning_effort"
+        ]
+      }
+    }
+  },
+  "manifest_sha256": "dee1066681fc4ef21144b5bc0b8a081c6c84dec744b26d0436e445326d94d426",
+  "plan_digest": "8713b7fff7397f84b2d761d1f194440f9babaec381d48d1eb6d86c85874dc4ae",
+  "probe_digest": "b00ed24c7e4201425a60e95e6b8d8bcbad79991dcff939eb80d07e6c804a9447",
+  "probe_spend_usd": "0",
+  "rows": [
+    {
+      "candidate": {
+        "model": "qwen/qwen3-235b-a22b-thinking-2507",
+        "note": "not in the OpenRouter catalog",
+        "pinnable": false
+      },
+      "key": "qwen3-235b-a22b-thinking-2507",
+      "probe_status": "not_pinnable",
+      "usable": false
+    }
+  ],
+  "written_at": 1796709287.0465508
+}

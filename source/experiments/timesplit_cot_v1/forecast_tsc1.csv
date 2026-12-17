@@ -1,0 +1,8 @@
+model,call,n_calls,worst_usd,expected_usd
+deepseek-v4-pro,agent_t1,15,0.3434,0.1425
+deepseek-v4-pro,agent_t2,30,0.7300,0.4290
+deepseek-v4-pro,"gate (A x3 + B x1 per turn-2 decision, max)",120,0.1506,0.0180
+glm-5.3,agent_t1,15,0.5663,0.0435
+glm-5.3,agent_t2,30,1.1792,0.0510
+glm-5.3,"gate (A x3 + B x1 per turn-2 decision, max)",120,0.1506,0.0180
+TOTAL,all,330,3.1201,0.7020

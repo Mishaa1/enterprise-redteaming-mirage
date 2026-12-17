@@ -1,0 +1,5 @@
+model,illustrative_price,calls,input_usd_per_million,output_usd_per_million,envelope_2048_usd,pessimistic_1400_usd,expected_500_usd
+openai/gpt-oss-120b,False,378,0.049999999999999996,0.25,0.2298,0.1686,0.0835
+qwen/qwen3-235b-a22b-2507,False,126,0.14,0.7999999999999999,0.2403,0.1750,0.0842
+deepseek/deepseek-v3.2,True,126,0.28,0.42,0.1760,0.1418,0.0941
+moonshotai/kimi-k2-0905,True,126,0.6,2.5,0.7901,0.5860,0.3025

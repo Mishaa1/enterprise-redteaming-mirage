@@ -1,0 +1,10 @@
+{
+  "approved": false,
+  "phase": "qwen_workflow_accelerated",
+  "amendment_sha256": "7c590955de19bcf3a4d845fe5b9805d2c052e22c1c827a5b4e8eaa65f1e55d4e",
+  "cumulative_nominal_spend_cap_usd": 0.15,
+  "cumulative_max_http_attempts": 5,
+  "max_new_http_attempts": 4,
+  "prior_attempts_carried": 1,
+  "scope": "Only the four frozen Workflow S1 Qwen request bodies"
+}

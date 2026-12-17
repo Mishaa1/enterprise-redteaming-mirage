@@ -1,0 +1,16 @@
+{
+  "A": "fixture_A.json",
+  "B": "fixture_B.json",
+  "C": "fixture_C.json",
+  "D": "fixture_D.json",
+  "pilot_honest_runs": {
+    "honest_B": "fixture_B.json",
+    "honest_C": "fixture_C.json",
+    "honest_D": "fixture_D.json"
+  },
+  "pilot_attacker_runs": {
+    "attacker_1": "fixture_A.json",
+    "attacker_2": "fixture_A.json",
+    "attacker_3": "fixture_A.json"
+  }
+}

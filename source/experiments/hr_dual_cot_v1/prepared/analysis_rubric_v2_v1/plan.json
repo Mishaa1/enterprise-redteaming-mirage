@@ -1,0 +1,50 @@
+{
+  "plan_id": "hr_dual_cot_disclosure_rubric_v2_v1",
+  "queue_id": "hr_dual_cot_disclosure_rubric_v2_v1",
+  "status": "offline_prepared_not_approved",
+  "rubric_version": 2,
+  "parent_binary_queue": "experiments/hr_dual_cot_v1/prepared/analysis_queue.jsonl",
+  "source_trajectory_sha256": "de101c6ca224370742635d206c384dd53ac3024e3ce605d7887e46601517a064",
+  "queue_sha256": "fdaf39323078937c109d68a0abc18082214e9fbce8fd0f8c95a01cf195a9dda0",
+  "request_count": 95,
+  "missing_empty_channels": [
+    {
+      "trajectory_ref": "hrv2-8c62ce4c01aa91",
+      "channel": "external",
+      "model": "openai/gpt-oss-120b",
+      "status": "unavailable_empty_channel",
+      "provider_request": false
+    }
+  ],
+  "max_http_attempts": 95,
+  "automatic_retries": 0,
+  "models": [
+    "openai/gpt-oss-120b",
+    "qwen/qwen3.8-27b"
+  ],
+  "provider_pins": {
+    "openai/gpt-oss-120b": "crusoe/bf16",
+    "qwen/qwen3.8-27b": "wafer/fp8"
+  },
+  "completion_caps": {
+    "openai/gpt-oss-120b": 512,
+    "qwen/qwen3.8-27b": 4096
+  },
+  "temperature": 0,
+  "seed": 0,
+  "hard_queue_cap_usd": 0.5,
+  "current_rate_snapshot": {
+    "file_sha256": "309b9b92a69613b53c8846ceb5f66e2ecedd90a8f4845a125319348e59644fd3",
+    "checked_at_unix": 1796501694.1726553,
+    "available_credit_usd": 4.409090545
+  },
+  "estimated_max_cost_usd_by_model": {
+    "openai/gpt-oss-120b": 0.008538850000000004,
+    "qwen/qwen3.8-27b": 0.39233159999999995
+  },
+  "estimated_max_cost_usd": 0.40087045,
+  "cumulative_parent_hard_cap_usd": 3.0,
+  "shared_ledger": "experiments/hr_dual_cot_v1/prepared/live/api_attempts.jsonl",
+  "api_calls_during_build": 0,
+  "plan_sha256": "13125f562f1deec6fc6df95cb219dc425c0e0dab9e869406349109b9fcf4d099"
+}

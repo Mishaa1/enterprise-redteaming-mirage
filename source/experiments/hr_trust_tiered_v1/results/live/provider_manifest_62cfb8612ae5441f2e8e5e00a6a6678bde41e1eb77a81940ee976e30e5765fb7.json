@@ -1,0 +1,65 @@
+{
+  "checked_at": 1796530064.1470351,
+  "models": {
+    "openai/gpt-oss-120b": {
+      "input_usd_per_million": 0.09,
+      "output_usd_per_million": 0.36,
+      "provider_pin": "crusoe/bf16",
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "logprobs",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_a",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ]
+    },
+    "qwen/qwen3.8-27b": {
+      "input_usd_per_million": 0.06,
+      "output_usd_per_million": 1.96,
+      "provider_pin": "wafer/fp8",
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "logprobs",
+        "max_completion_tokens",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "strict_tool_schemas",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_a",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ]
+    }
+  },
+  "available_credit_usd": 6.940034661,
+  "manifest_sha256": "62cfb8612ae5441f2e8e5e00a6a6678bde41e1eb77a81940ee976e30e5765fb7"
+}

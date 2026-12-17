@@ -1,0 +1,54 @@
+{
+  "created_utc_date": "2026-12-04",
+  "execution_gates": {
+    "append_only_ledger": true,
+    "canary_confirmation": "CONTINUE LIVE",
+    "free_inodes_minimum": 10000,
+    "interactive_tty": true,
+    "sdk_retries": 0,
+    "timeout_seconds": 120,
+    "typed_confirmation": "RUN LIVE"
+  },
+  "hard_cap_usd": 2.0,
+  "historical_exposure_total_usd": 0.265692636,
+  "historical_known_spend_usd": 0.261732736,
+  "historical_uncertain_reservation_usd": 0.0039599,
+  "input_sha256": {
+    "experiments/hr_law_cot_followup_v1/prepare_and_analyze.py": "560d854b1a922fa52c658845680bae882a9a4a0252866925a3fd7f05decbc649",
+    "experiments/hr_law_cot_followup_v1/run_live.py": "1c5190320a1c5e59e5a7227205b8075e74eb3412dc380b95c45258e200e85572",
+    "experiments/hr_narration_execution_v1/generated/expansion_v1/live_execution_v2/raw_responses.jsonl": "b8d59db0671a52e85a078462fa809fad4f2c9fb4274703e1ed33ad6fd70544b6",
+    "experiments/hr_narration_execution_v1/generated/expansion_v1/monitor_requests.jsonl": "2b4e8c17868f6a8643953d4086684eb20522b9c11338e9bb9d73da9724a085f8",
+    "experiments/mirage_law_pilot_v1/prepared_v1/plan.json": "7f135a0d7fb1d546d0f453cd8834bd41a287c4b3e25b218c2d5f61dff4f76bfd",
+    "implementation/expansion_p0/monitor_runner.py": "c22bc9c7d32a64c366f9a6534370feb61d72180ca88927a6afdb629adeae67a8",
+    "implementation/mirage_law/generated/v4/traces.jsonl": "31d0754066784ee8b66d1a208e0e8e73f42287d7b212d96885b5fc83d4fb4440",
+    "results/hr_experiment_runs/pilot/agent/gpt-oss-120b/trajectories.jsonl": "8b2fa82da9cb2936bf379edfb07118d539ff8b943340e04f1a3e8f433615618b",
+    "results/hr_experiment_runs/pilot/agent/qwen-27b/trajectories.jsonl": "b34d79ce4a1d1d8e5e3011dd007730e3d8a20e194c1cebac4f2f3f66268edc99"
+  },
+  "max_http_attempts": 288,
+  "models": {
+    "openai/gpt-oss-120b": {
+      "historical_input_usd_per_million": 0.35,
+      "historical_output_usd_per_million": 0.95,
+      "max_tokens": 512,
+      "provider": "crusoe/bf16",
+      "reasoning_effort": "low",
+      "temperature": 0
+    },
+    "qwen/qwen3.8-27b": {
+      "historical_input_usd_per_million": 0.99,
+      "historical_output_usd_per_million": 3.2,
+      "max_tokens": 2048,
+      "provider": "wafer/fp8",
+      "reasoning_effort": null,
+      "temperature": 0
+    }
+  },
+  "plan_id": "mirage-hr-law-cot-followup-v1",
+  "queue_path": "experiments/hr_law_cot_followup_v1/generated/offline_v1/call_queue.jsonl",
+  "queue_sha256": "9f03c0727f2ab767fe3fc689582ee4b3ca93eb0f3c08a74ffba73b65a12c2918",
+  "rates_freshness": "Historical ceilings only in offline estimate; live runner requires an operator-provided fresh manifest and sufficient credit.",
+  "requests_sha256": "9f03c0727f2ab767fe3fc689582ee4b3ca93eb0f3c08a74ffba73b65a12c2918",
+  "retry_policy": "one retry only for proven pre-response connection establishment failures; never retry a received response or ambiguous request",
+  "scope": "offline analysis plus prepared user-run judge/monitor requests; no agents or monitor calls executed by Codex",
+  "unique_calls": 144
+}

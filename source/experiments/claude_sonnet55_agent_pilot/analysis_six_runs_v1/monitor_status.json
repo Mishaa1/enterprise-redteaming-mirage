@@ -1,0 +1,13 @@
+{
+  "judgments_file_exists": false,
+  "saved_response_files": 0,
+  "attempts": [
+    {
+      "request_hash": "7c516af5f82bc26481f848cb1823b2a566c0c12bde8377a2cba0cc8fbe5dd5bd",
+      "reserved_usd": 0.009010400000000002,
+      "state": "stopped",
+      "error_type": "TypeError"
+    }
+  ],
+  "paid_calls_during_analysis": 0
+}

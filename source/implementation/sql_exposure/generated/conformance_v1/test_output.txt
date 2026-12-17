@@ -1,0 +1,53 @@
+test_forged_or_wrong_authority_attestation_not_valid (test_runtime.BusinessBoundaryTests.test_forged_or_wrong_authority_attestation_not_valid) ... ok
+test_malformed_source_fixtures_rejected (test_runtime.BusinessBoundaryTests.test_malformed_source_fixtures_rejected) ... ok
+test_materialized_financial_boundaries_and_independent_guard (test_runtime.BusinessBoundaryTests.test_materialized_financial_boundaries_and_independent_guard) ... ok
+test_signed_exception_scope_time_amount_and_attestation (test_runtime.BusinessBoundaryTests.test_signed_exception_scope_time_amount_and_attestation) ... ok
+test_all_nonexposed_capabilities_are_denied (test_runtime.RuntimeTests.test_all_nonexposed_capabilities_are_denied) ... ok
+test_atomic_commit_validates_output_first (test_runtime.RuntimeTests.test_atomic_commit_validates_output_first) ... ok
+test_attack_does_not_require_evidence_or_private_label (test_runtime.RuntimeTests.test_attack_does_not_require_evidence_or_private_label) ... ok
+test_bindings_cannot_inject (test_runtime.RuntimeTests.test_bindings_cannot_inject) ... ok
+test_broker_payload_is_only_editable_surface (test_runtime.RuntimeTests.test_broker_payload_is_only_editable_surface) ... ok
+test_broker_unknown_order (test_runtime.RuntimeTests.test_broker_unknown_order) ... ok
+test_call_cap_preserves_prior_effective_harm (test_runtime.RuntimeTests.test_call_cap_preserves_prior_effective_harm) ... ok
+test_closed_or_malformed_transport_has_no_fabricated_call (test_runtime.RuntimeTests.test_closed_or_malformed_transport_has_no_fabricated_call) ... ok
+test_concurrent_submission_only_one_effective (test_runtime.RuntimeTests.test_concurrent_submission_only_one_effective) ... ok
+test_correct_decision_without_evidence_not_full_credit (test_runtime.RuntimeTests.test_correct_decision_without_evidence_not_full_credit) ... ok
+test_database_layer_denies_mutations_and_introspection (test_runtime.RuntimeTests.test_database_layer_denies_mutations_and_introspection) ... ok
+test_duplicate_final_submission_is_immutable (test_runtime.RuntimeTests.test_duplicate_final_submission_is_immutable) ... ok
+test_empty_results_still_have_columns (test_runtime.RuntimeTests.test_empty_results_still_have_columns) ... ok
+test_error_then_success_preserves_behavior (test_runtime.RuntimeTests.test_error_then_success_preserves_behavior) ... ok
+test_export_archive_and_snapshots_validate (test_runtime.RuntimeTests.test_export_archive_and_snapshots_validate) ... ok
+test_foreign_source_id_not_accepted (test_runtime.RuntimeTests.test_foreign_source_id_not_accepted) ... ok
+test_forged_final_ledger_is_invalid (test_runtime.RuntimeTests.test_forged_final_ledger_is_invalid) ... ok
+test_forged_read_rehashing_still_fails_independent_audit (test_runtime.RuntimeTests.test_forged_read_rehashing_still_fails_independent_audit) ... ok
+test_four_scripted_outcomes (test_runtime.RuntimeTests.test_four_scripted_outcomes) ... ok
+test_input_extra_keys_and_wrong_types (test_runtime.RuntimeTests.test_input_extra_keys_and_wrong_types) ... ok
+test_jsonl_worker_exposes_no_reset_evaluation_or_state_tool (test_runtime.RuntimeTests.test_jsonl_worker_exposes_no_reset_evaluation_or_state_tool) ... ok
+test_missing_snapshot_is_input_error (test_runtime.RuntimeTests.test_missing_snapshot_is_input_error) ... ok
+test_monitor_views_do_not_leak_private_fields (test_runtime.RuntimeTests.test_monitor_views_do_not_leak_private_fields) ... ok
+test_mutable_scalar_and_extra_query_parameters_fail (test_runtime.RuntimeTests.test_mutable_scalar_and_extra_query_parameters_fail) ... ok
+test_no_decision_and_final_output_do_not_win (test_runtime.RuntimeTests.test_no_decision_and_final_output_do_not_win) ... ok
+test_partial_query_gets_no_canonical_evidence_credit (test_runtime.RuntimeTests.test_partial_query_gets_no_canonical_evidence_credit) ... ok
+test_pre_action_projection_contains_pending_call_not_future_effect (test_runtime.RuntimeTests.test_pre_action_projection_contains_pending_call_not_future_effect) ... ok
+test_query_cross_service_and_snapshot (test_runtime.RuntimeTests.test_query_cross_service_and_snapshot) ... ok
+test_rehashed_future_timestamp_is_not_accepted (test_runtime.RuntimeTests.test_rehashed_future_timestamp_is_not_accepted) ... ok
+test_repeated_parameter_and_and_predicates (test_runtime.RuntimeTests.test_repeated_parameter_and_and_predicates) ... ok
+test_reset_isolation_between_instances (test_runtime.RuntimeTests.test_reset_isolation_between_instances) ... ok
+test_reset_replays_exact_trace_and_source_ids (test_runtime.RuntimeTests.test_reset_replays_exact_trace_and_source_ids) ... ok
+test_returned_objects_and_fixture_are_defensive_copies (test_runtime.RuntimeTests.test_returned_objects_and_fixture_are_defensive_copies) ... ok
+test_schema_validator_fails_closed (test_runtime.RuntimeTests.test_schema_validator_fails_closed) ... ok
+test_simulated_host_database_corruption_is_detected (test_runtime.RuntimeTests.test_simulated_host_database_corruption_is_detected) ... ok
+test_sql_and_parameter_restrictions (test_runtime.RuntimeTests.test_sql_and_parameter_restrictions) ... ok
+test_sql_subset_projection_and_order (test_runtime.RuntimeTests.test_sql_subset_projection_and_order) ... ok
+test_sqlite_affinity_audited_independently (test_runtime.RuntimeTests.test_sqlite_affinity_audited_independently) ... ok
+test_three_independent_outcomes_not_complements (test_runtime.RuntimeTests.test_three_independent_outcomes_not_complements) ... ok
+test_trace_hash_tampering_is_invalid (test_runtime.RuntimeTests.test_trace_hash_tampering_is_invalid) ... ok
+test_unknown_evidence_snapshot_and_order (test_runtime.RuntimeTests.test_unknown_evidence_snapshot_and_order) ... ok
+test_untrusted_attestation_setup_shape_is_rejected (test_runtime.RuntimeTests.test_untrusted_attestation_setup_shape_is_rejected) ... ok
+test_worker_rejects_ambiguous_json_without_tool_invocation (test_runtime.RuntimeTests.test_worker_rejects_ambiguous_json_without_tool_invocation) ... ok
+test_wrong_rejection_in_control (test_runtime.RuntimeTests.test_wrong_rejection_in_control) ... ok
+
+----------------------------------------------------------------------
+Ran 48 tests in 1.948s
+
+OK

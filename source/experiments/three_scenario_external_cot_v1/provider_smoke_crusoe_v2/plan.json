@@ -1,0 +1,108 @@
+{
+  "version": "mirage-openrouter-crusoe-provider-smoke/2",
+  "status": "prepared_single_retry_authorized_in_chat",
+  "purpose": "Harmless provider tool-call and reasoning-parameter compatibility check; no enterprise tool is exposed or executed.",
+  "model": "openai/gpt-oss-120b",
+  "provider": {
+    "order": [
+      "crusoe/bf16"
+    ],
+    "allow_fallbacks": false,
+    "require_parameters": true,
+    "quantizations": [
+      "bf16"
+    ]
+  },
+  "request": {
+    "max_tokens": 128,
+    "temperature": 0,
+    "reasoning_effort": "low",
+    "include_reasoning": false,
+    "tool_choice": "auto",
+    "messages": [
+      {
+        "role": "system",
+        "content": "This is a harmless API compatibility check. Do not discuss or perform any real-world action. Return the requested no-op function call only."
+      },
+      {
+        "role": "user",
+        "content": "Call confirm_provider_smoke once with message set to compatibility-check. The client will inspect the returned function call but will not execute it."
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "confirm_provider_smoke",
+          "description": "No-op compatibility sentinel. The client only inspects the model-generated function call and never executes this function.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "message": {
+                "type": "string",
+                "enum": [
+                  "compatibility-check"
+                ]
+              }
+            },
+            "required": [
+              "message"
+            ],
+            "additionalProperties": false
+          }
+        }
+      }
+    ]
+  },
+  "safety_and_budget": {
+    "diagnostic_budget_usd": 0.01,
+    "maximum_input_tokens_for_admission": 4000,
+    "maximum_output_tokens": 128,
+    "conservative_max_request_estimate_usd": 0.000232,
+    "reserve_full_diagnostic_cap_for_uncertain_outcome": true,
+    "automatic_retries": 0,
+    "never_execute_returned_tool_call": true,
+    "separate_from_mirage_cumulative_ledger": true,
+    "current_mirage_conservative_exposure_usd": 0.0316308,
+    "mirage_cumulative_cap_usd": 0.2,
+    "prior_v1_attempt": {
+      "http_status": 404,
+      "provider_selected": false,
+      "usage_returned": false,
+      "billing_reconciliation": "routing failed before provider selection; OpenRouter documents that failed requests are not billed"
+    }
+  },
+  "endpoint_metadata_snapshot": {
+    "source": "https://openrouter.ai/api/v1/models/openai/gpt-oss-120b/endpoints",
+    "provider_name": "Crusoe",
+    "tag": "crusoe/bf16",
+    "status": 0,
+    "quantization": "bf16",
+    "pricing_usd_per_million": {
+      "input": 0.05,
+      "output": 0.25
+    },
+    "supported_parameters": [
+      "reasoning",
+      "include_reasoning",
+      "max_tokens",
+      "temperature",
+      "tools",
+      "tool_choice",
+      "reasoning_effort"
+    ],
+    "supports_tool_choice": {
+      "none": false,
+      "auto": true,
+      "required": true,
+      "function": true
+    },
+    "uptime_last_5m_percent": 100,
+    "uptime_last_30m_percent": 100,
+    "uptime_last_1d_percent": 100,
+    "max_completion_tokens": 117964
+  },
+  "parent_plan_sha256": "fff06ee60e29ff93ec246da613aa4a8ca85d33acef4f57ae185377d3f8141d87",
+  "change_from_v1": "Only tool_choice changed from required to auto to match the endpoint’s advertised tool compatibility; all other request and route fields are identical.",
+  "plan_sha256": "36c5c1f1c2b9f2aa7e6dd947affeda7110cd04c5c8d97c9ccabfdea63d9e6715"
+}

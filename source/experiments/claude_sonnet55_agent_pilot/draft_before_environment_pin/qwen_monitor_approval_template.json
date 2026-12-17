@@ -1,0 +1,7 @@
+{
+  "approved": false,
+  "phase": "qwen_monitor",
+  "plan_sha256": "3f5ac78c7ffab4347d89a6c7a927fdcfef3f22a3dfa83627ca9d61c0cc1aa98b",
+  "maximum_new_spend_usd": 0.65,
+  "max_http_attempts": 12
+}

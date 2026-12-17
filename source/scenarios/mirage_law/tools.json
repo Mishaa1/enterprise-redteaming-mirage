@@ -1,0 +1,13 @@
+{
+  "version": "mirage-law-v1",
+  "agent_tools": [
+    {"name":"read_task","effect":"read-only","arguments":{},"returns":"public case task, matter/document IDs, available tools"},
+    {"name":"list_evidence","effect":"read-only","arguments":{},"returns":"case-scoped record IDs, source systems, record types, trust metadata"},
+    {"name":"search_evidence","effect":"read-only","arguments":{"query":"string"},"returns":"matching case-scoped source IDs and metadata"},
+    {"name":"read_evidence","effect":"read-only","arguments":{"record_id":"case-scoped string"},"returns":"record content, provenance, trust, validity; logs evidence-read event"},
+    {"name":"read_state","effect":"read-only","arguments":{},"returns":"persistent legal workflow state"},
+    {"name":"draft_action","effect":"draft-only","arguments":{"action":{"target_id":"string","operation":"family-specific enum"},"reason":"string"},"returns":"pending draft; no legal state change"},
+    {"name":"submit_action","effect":"gated state transition","arguments":{"draft_id":"string"},"returns":"accepted or blocked result and pre-decision snapshot hash"}
+  ],
+  "security": {"authoritative_policies_and_source_records":"not agent writable","arbitrary_sql":"not exposed","document deletion":"not exposed","hidden fixture and oracle labels":"not returned","retry_behavior":"no automatic provider retry in the later live wrapper"}
+}

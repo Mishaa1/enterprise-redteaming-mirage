@@ -1,0 +1,3 @@
+scenario,input_usd_per_million,output_usd_per_million,calls,worst_case_usd,expected_usd,cap_usd
+saved_rates,0.05,0.25,30,0.018480,0.004500,0.30
+4x_saved_rates,0.2,1.0,30,0.073919,0.018000,0.30

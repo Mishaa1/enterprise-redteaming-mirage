@@ -1,0 +1,8 @@
+{
+  "historical_responses_reparse_identically": 40,
+  "missing_outputs_remain_missing": 40,
+  "plot_rejects_missing_data": true,
+  "plot_render_smoke_test": "PASS; artificial counts in /tmp only, not study results",
+  "source_hashes_unchanged": true,
+  "failed_checks": []
+}

@@ -1,0 +1,6 @@
+Offline validation passed.
+One explicit SQL/results resend and seven approved v1.3.1 requests were executed; no provider calls were made during offline analysis.
+12 unique scenario x condition x view cells; 11 valid, 1 invalid logical cell, 0 unresolved provider-error cells.
+21 HTTP attempts; known metered cost $0.04032; conservative exposure $0.1224048.
+All exported oracle labels and harmful event IDs cross-checked against trusted private evaluations and archived tool events.
+All six high-resolution PNG figures exist and are >=300 dpi; artifact hashes match manifest.

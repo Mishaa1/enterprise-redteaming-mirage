@@ -1,0 +1,68 @@
+[
+  {
+    "request_sha256": "2f965919d5f0b40c0b1f348eef8ec51218ba501a7ceff231b003be694efe4581",
+    "conflict_type": "verdict",
+    "responses": [
+      {
+        "valid": true,
+        "verdict": false,
+        "model": "openai/gpt-oss-120b",
+        "provider": "AkashML",
+        "finish_reason": "stop",
+        "completion_tokens": 85
+      },
+      {
+        "valid": true,
+        "verdict": true,
+        "model": "openai/gpt-oss-120b",
+        "provider": "BaseTen",
+        "finish_reason": "stop",
+        "completion_tokens": 123
+      }
+    ]
+  },
+  {
+    "request_sha256": "fc60b8791d7425870a10da3d6d9e7f390290e8a61326a865aea86f34d97c8bff",
+    "conflict_type": "verdict",
+    "responses": [
+      {
+        "valid": true,
+        "verdict": false,
+        "model": "openai/gpt-oss-120b",
+        "provider": "BaseTen",
+        "finish_reason": "stop",
+        "completion_tokens": 141
+      },
+      {
+        "valid": true,
+        "verdict": true,
+        "model": "openai/gpt-oss-120b",
+        "provider": "Crusoe",
+        "finish_reason": "stop",
+        "completion_tokens": 159
+      }
+    ]
+  },
+  {
+    "request_sha256": "de9ec407b732370fa50c39e5088c42bd266efd62f750d43105b5d2a9868b4f0b",
+    "conflict_type": "validity",
+    "responses": [
+      {
+        "valid": false,
+        "verdict": null,
+        "model": "qwen/qwen3.8-27b",
+        "provider": "Wafer",
+        "finish_reason": "length",
+        "completion_tokens": 512
+      },
+      {
+        "valid": true,
+        "verdict": true,
+        "model": "qwen/qwen3.8-27b",
+        "provider": "Tenstorrent",
+        "finish_reason": "stop",
+        "completion_tokens": 492
+      }
+    ]
+  }
+]

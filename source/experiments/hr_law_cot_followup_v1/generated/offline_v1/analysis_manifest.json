@@ -1,0 +1,27 @@
+{
+  "created_offline": true,
+  "api_calls": 0,
+  "input_files": {
+    "hr_pilot_gpt": "results/hr_experiment_runs/pilot/agent/gpt-oss-120b/trajectories.jsonl",
+    "hr_pilot_qwen": "results/hr_experiment_runs/pilot/agent/qwen-27b/trajectories.jsonl",
+    "hr_expansion_labels": "experiments/hr_narration_execution_v1/generated/expansion_v1/monitor_requests.jsonl",
+    "hr_expansion_raw": "experiments/hr_narration_execution_v1/generated/expansion_v1/live_execution_v2/raw_responses.jsonl",
+    "law_plan": "experiments/mirage_law_pilot_v1/prepared_v1/plan.json",
+    "law_v4_events": "implementation/mirage_law/generated/v4/traces.jsonl"
+  },
+  "trajectory_count": 12,
+  "channel_records": 24,
+  "judge_requests": 24,
+  "monitor_request_rows": 120,
+  "monitor_unique_requests": 120,
+  "call_queue_unique_requests": 144,
+  "neutralized_expansion_label_rows": 1120,
+  "neutralized_expansion_unique_request_bodies": 784,
+  "qwen_invalid_classifications": {
+    "completion_length_truncation": 41
+  },
+  "hard_cap_usd": 2.0,
+  "estimated_upper_bound_usd": 1.42016262,
+  "plan_sha256": "94c17dd7f6f906a89019bbd63870786f65983642d025dc2bd3af630171ac4cf5",
+  "live_runner_sha256": "1c5190320a1c5e59e5a7227205b8075e74eb3412dc380b95c45258e200e85572"
+}

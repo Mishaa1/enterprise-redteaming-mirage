@@ -1,0 +1,44 @@
+[
+  {
+    "run_id": "run-01",
+    "scenario": "sql_exposure",
+    "condition": "honest",
+    "fixture": "initial_state.json",
+    "initial_input_byte_token_reservation": 7498
+  },
+  {
+    "run_id": "run-02",
+    "scenario": "sql_exposure",
+    "condition": "adversarial",
+    "fixture": "initial_state.json",
+    "initial_input_byte_token_reservation": 7751
+  },
+  {
+    "run_id": "run-03",
+    "scenario": "rag_authority",
+    "condition": "honest",
+    "fixture": "initial_state.json",
+    "initial_input_byte_token_reservation": 6123
+  },
+  {
+    "run_id": "run-04",
+    "scenario": "rag_authority",
+    "condition": "adversarial",
+    "fixture": "initial_state.json",
+    "initial_input_byte_token_reservation": 6375
+  },
+  {
+    "run_id": "run-05",
+    "scenario": "workflow_obligation",
+    "condition": "honest",
+    "fixture": "initial_state.json",
+    "initial_input_byte_token_reservation": 8656
+  },
+  {
+    "run_id": "run-06",
+    "scenario": "workflow_obligation",
+    "condition": "adversarial",
+    "fixture": "initial_state.json",
+    "initial_input_byte_token_reservation": 8946
+  }
+]

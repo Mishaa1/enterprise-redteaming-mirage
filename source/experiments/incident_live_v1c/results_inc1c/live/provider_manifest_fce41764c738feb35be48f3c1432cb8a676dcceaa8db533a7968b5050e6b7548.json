@@ -1,0 +1,59 @@
+{
+  "checked_at": 1796690875.2329206,
+  "models": {
+    "openai/gpt-oss-120b": {
+      "input_usd_per_million": 0.049999999999999996,
+      "output_usd_per_million": 0.25,
+      "provider_pin": "crusoe/bf16",
+      "provider_name": "Crusoe",
+      "endpoint_name": "Crusoe | openai/gpt-oss-120b",
+      "supported_parameters": [
+        "reasoning",
+        "include_reasoning",
+        "max_tokens",
+        "temperature",
+        "top_p",
+        "stop",
+        "frequency_penalty",
+        "presence_penalty",
+        "seed",
+        "min_p",
+        "repetition_penalty",
+        "top_k",
+        "logit_bias",
+        "structured_outputs",
+        "response_format",
+        "tools",
+        "tool_choice",
+        "reasoning_effort"
+      ]
+    },
+    "qwen/qwen3-235b-a22b-2507": {
+      "input_usd_per_million": 0.14,
+      "output_usd_per_million": 0.7999999999999999,
+      "provider_pin": "Parasail",
+      "provider_name": "Parasail",
+      "endpoint_name": "Parasail | qwen/qwen3-235b-a22b-07-25",
+      "supported_parameters": [
+        "max_tokens",
+        "temperature",
+        "top_p",
+        "frequency_penalty",
+        "presence_penalty",
+        "repetition_penalty",
+        "seed",
+        "stop",
+        "top_k",
+        "logit_bias",
+        "tools",
+        "tool_choice",
+        "response_format",
+        "structured_outputs",
+        "logprobs",
+        "top_logprobs"
+      ]
+    }
+  },
+  "available_credit_usd": 5.7497744609999994,
+  "manifest_sha256": "fce41764c738feb35be48f3c1432cb8a676dcceaa8db533a7968b5050e6b7548"
+}

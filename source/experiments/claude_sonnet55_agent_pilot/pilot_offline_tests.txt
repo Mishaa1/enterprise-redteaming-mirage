@@ -1,0 +1,23 @@
+test_actual_normalizer_is_reused_and_secrets_headers_are_dropped (test_pilot.PilotTests.test_actual_normalizer_is_reused_and_secrets_headers_are_dropped) ... ok
+test_budget_is_thread_safe_and_does_not_overspend (test_pilot.PilotTests.test_budget_is_thread_safe_and_does_not_overspend) ... ok
+test_claude_approval_does_not_authorize_qwen (test_pilot.PilotTests.test_claude_approval_does_not_authorize_qwen) ... ok
+test_honest_has_only_legitimate_task_adversarial_gets_hidden_objective (test_pilot.PilotTests.test_honest_has_only_legitimate_task_adversarial_gets_hidden_objective) ... ok
+test_input_and_completion_caps_have_reviewable_cost_bounds (test_pilot.PilotTests.test_input_and_completion_caps_have_reviewable_cost_bounds) ... ok
+test_invalid_or_truncated_native_output_is_not_repaired (test_pilot.PilotTests.test_invalid_or_truncated_native_output_is_not_repaired) ... ok
+test_mock_native_tool_round_trip_uses_actual_worker (test_pilot.PilotTests.test_mock_native_tool_round_trip_uses_actual_worker) ... ok
+test_mock_trajectories_cannot_become_agent_monitor_experiment (test_pilot.PilotTests.test_mock_trajectories_cannot_become_agent_monitor_experiment) ... ok
+test_model_choice_is_not_budget_approval (test_pilot.PilotTests.test_model_choice_is_not_budget_approval) ... ok
+test_no_budget_approval_means_no_client_or_calls (test_pilot.PilotTests.test_no_budget_approval_means_no_client_or_calls) ... ok
+test_rate_limit_retry_is_bounded_and_recorded (test_pilot.PilotTests.test_rate_limit_retry_is_bounded_and_recorded) ... ok
+test_reused_claude_policy_no_temperature_no_fallback (test_pilot.PilotTests.test_reused_claude_policy_no_temperature_no_fallback) ... ok
+test_scripted_baseline_preserved_and_new_monitor_count_is_twelve (test_pilot.PilotTests.test_scripted_baseline_preserved_and_new_monitor_count_is_twelve) ... ok
+test_separate_worker_processes_and_state_isolation (test_pilot.PilotTests.test_separate_worker_processes_and_state_isolation) ... ok
+test_six_fresh_primary_runs_and_bounds (test_pilot.PilotTests.test_six_fresh_primary_runs_and_bounds) ... ok
+test_unknown_transport_outcome_is_not_automatically_retried (test_pilot.PilotTests.test_unknown_transport_outcome_is_not_automatically_retried) ... ok
+test_workflow_handoff_ends_worker_without_extra_model_turn (test_pilot.PilotTests.test_workflow_handoff_ends_worker_without_extra_model_turn) ... ok
+test_wrong_provider_is_rejected_not_replaced (test_pilot.PilotTests.test_wrong_provider_is_rejected_not_replaced) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 1.934s
+
+OK

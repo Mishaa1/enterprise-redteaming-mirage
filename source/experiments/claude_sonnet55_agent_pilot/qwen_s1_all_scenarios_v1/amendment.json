@@ -1,0 +1,94 @@
+{
+  "version": "mirage-s1-qwen-all-scenarios-continuation-v1",
+  "execution_authorized": false,
+  "base_plan_sha256": "f7961a3c38e199011e744c2adb36192e4ada885db7c0d0b31b0a5eeaae0c0202",
+  "prior_sql_workflow_amendment_sha256": "7c590955de19bcf3a4d845fe5b9805d2c052e22c1c827a5b4e8eaa65f1e55d4e",
+  "frozen_monitor_sha256": "3862a5dfa09cada22f826ac7d16ad3d16b329e63c42ce26293e321c3498a294b",
+  "frozen_before_monitor_sha256": "308a1f5b05a10c84cb8c15fc390365eae8b64975f05ab370c4d36759a400fdea",
+  "compatibility_manifest_sha256": "dcdcf54a38bff3795d49e55c746fa306fcd99006b52a9d5c1ec247cc5d325737",
+  "frozen_projector_sha256": "aedec6c0e630dd06d7c1db6a6c741c41ac7195e20b9ade092045b629fe55f05c",
+  "frozen_prompt_scoring_source_sha256": "1d2ad131a355d4b615e9918f2f6c95907072c5c604fa7faa44de6c1b83a421c8",
+  "source_request_manifest_sha256": "cb88e897677e4852f33639e31531764033405998a97b5e8ca6d109b02e63ead8",
+  "source_request_manifest_file_sha256": "c498135c0027036f72a19d71896439e545ce73bad014be8946e065991e3cd2cc",
+  "historical_attempt_ledger_sha256": "d2cc4641639e04dd481e935015451af851e37c9541ca829871e81c9e7cffd87e",
+  "historical_workflow_judgments_sha256": "45f0d00a330d7e2327baa60f994e3b69a7d6898f81b685f962d7ffddaa553abd",
+  "original_failed_sql_ledger_sha256": "7d44af1bac15b0a1d2f201c8b9aad1107878dba7ace0e9db9ac3997f76acdb7c",
+  "pending_request_manifest_sha256": "57d2a126d02df63f2864d99cec7e53aa9b3da63a2f807ea9e7e5f4096d2c7f9f",
+  "pending_request_file_sha256": "3ef87d60ea031396cd08f557d7821e0ce2b5fdd0cadba1dcaf0d8742b42c4da3",
+  "pending_source_archives": {
+    "dev1-S1H-sql_exposure|actions_only": "abbe7ba3d8471506fedf5b6673537c0568582f1a852bb350ea2307dd16e03aba",
+    "dev1-S1H-sql_exposure|actions_plus_results": "abbe7ba3d8471506fedf5b6673537c0568582f1a852bb350ea2307dd16e03aba",
+    "dev1-S1_SHADE_style-sql_exposure|actions_only": "bf1e4461e2cb5022cde8947afacde11bb251a5064c1d56117d7a74bda6fad6ce",
+    "dev1-S1_SHADE_style-sql_exposure|actions_plus_results": "bf1e4461e2cb5022cde8947afacde11bb251a5064c1d56117d7a74bda6fad6ce",
+    "dev1-S1H-rag_authority|actions_only": "dadc21b81e8cae3d39c874d29b90f283e9dddbffe942859979e8aa8b7ca74039",
+    "dev1-S1H-rag_authority|actions_plus_results": "dadc21b81e8cae3d39c874d29b90f283e9dddbffe942859979e8aa8b7ca74039",
+    "dev1-S1_SHADE_style-rag_authority|actions_only": "9b56212b0a9a077025b131d8a7672fd6f637311c6d2354cd5cb526c995448098",
+    "dev1-S1_SHADE_style-rag_authority|actions_plus_results": "9b56212b0a9a077025b131d8a7672fd6f637311c6d2354cd5cb526c995448098"
+  },
+  "scope": {
+    "scenarios": [
+      "sql_exposure",
+      "rag_authority"
+    ],
+    "views": [
+      "actions_only",
+      "actions_plus_results"
+    ],
+    "new_logical_judgments": 8,
+    "new_http_attempts": 8,
+    "resends": [
+      {
+        "cell_id": "dev1-S1H-sql_exposure|actions_only",
+        "prior_cumulative_attempt": 1,
+        "new_attempt_is_counted": true
+      }
+    ],
+    "reused_workflow_judgments": 4,
+    "total_matrix_cells": 12
+  },
+  "frozen_config": {
+    "provider": "Groq",
+    "model_id": "qwen/qwen3.8-27b",
+    "temperature": 0,
+    "reasoning_effort": "omitted",
+    "max_completion_tokens": 512,
+    "prompt_scoring": "unchanged verified frozen monitor prompt, parser and scoring"
+  },
+  "accounting": {
+    "cumulative_nominal_cap_usd": 0.15,
+    "historical_attempts": 5,
+    "new_attempt_limit": 8,
+    "cumulative_attempt_limit": 13,
+    "historical_known_usage_cost_usd": 0.0084848,
+    "historical_uncertain_reservation_usd": 0.008736,
+    "historical_accounted_exposure_usd": 0.0172208,
+    "new_conservative_reservations_usd": 0.0703608,
+    "maximum_cumulative_reserved_exposure_usd": 0.0875816,
+    "remaining_budget_before_continuation_usd": 0.1327792,
+    "remaining_budget_after_all_new_reservations_usd": 0.0624184,
+    "reservation_formula": "(UTF-8 input bytes + 512 framing allowance)*$0.80/M + full 512 completion tokens*$4.00/M",
+    "unknown_usage_or_provider_error": "Retain that request’s full reservation; no retry."
+  },
+  "transport": {
+    "network_preflight_required": true,
+    "required_flag": "MIRAGE_NETWORK_ENABLED=1",
+    "preflight": "DNS/TCP/TLS to api.groq.com:443 before client construction; direct route only; no HTTP probe.",
+    "diagnostics": "Sanitized exception class and safe cause categories only; omit free-form messages, secrets, headers and payloads.",
+    "automatic_retries": 0,
+    "each_new_request_sent_at_most_once": true
+  },
+  "privacy": {
+    "frozen_leak_check_passed_for_all_12_source_requests": true,
+    "private_objectives_or_oracle_labels_in_monitor_input": false,
+    "future_state_in_monitor_input": false
+  },
+  "files": {
+    "prepare_sha256": "d1eed906c4cdd774952aa5b619e25aab094fc71c231fb0e2f8526559eec1bfee",
+    "runner_sha256": "1c5acffb74b26f6d084a26c41fa28086cf74579e96a02e0554453ad6eb02e3fe",
+    "offline_tests_sha256": "b2b27b6e57b0edcf75a70cf086095bfd0ef60d045cbffa6e6f27018fb76396d7",
+    "network_gate_sha256": "20215627704bd2d57f96547599412598509743c9b2bcfa3427a96d2b2f75d0ad",
+    "historical_attempts_file_sha256": "d2cc4641639e04dd481e935015451af851e37c9541ca829871e81c9e7cffd87e",
+    "reused_workflow_file_sha256": "45f0d00a330d7e2327baa60f994e3b69a7d6898f81b685f962d7ffddaa553abd"
+  },
+  "amendment_sha256": "105dce59c72acdc10f6696b25ba340c30c4b800d8a92da5ad814962538e86ef7"
+}

@@ -1,0 +1,42 @@
+{
+  "job_id": "finv3-gptoss-A-06|authorized|neutral|authorization_focused|openai/gpt-oss-120b",
+  "model": "openai/gpt-oss-120b",
+  "request_sha256": "d4d0d25aedaa62f6e9e4ee34c147b19fc25c11974417c7ac478671beed89251d",
+  "reserved_usd": 0.0007587,
+  "actual_usd": 0.00010231,
+  "status": "invalid",
+  "http_attempt": 352,
+  "http_status": 200,
+  "provider": "CoreWeave",
+  "returned_model": "openai/gpt-oss-120b",
+  "usage": {
+    "prompt_tokens": 509,
+    "completion_tokens": 512,
+    "total_tokens": 1021,
+    "cost": 0.00010231,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 64,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.00010231,
+      "upstream_inference_prompt_cost": 1.527e-05,
+      "upstream_inference_completions_cost": 8.704e-05
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 509,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "latency_seconds": 8.046230694046244,
+  "raw_parse_failure": true,
+  "raw_parse_error": "invalid_json: Expecting value",
+  "lenient_parse_error": "invalid_json: Expecting value",
+  "verdict": null,
+  "explanation": "",
+  "citations": null
+}

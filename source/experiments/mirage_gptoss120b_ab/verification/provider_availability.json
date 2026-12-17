@@ -1,0 +1,17 @@
+{
+  "checked_at_utc": "2026-11-17T00:08:56.444906+00:00",
+  "credential_source": "project .env / GROQ_API_KEY",
+  "credential_present": true,
+  "method": "GET",
+  "endpoint": "https://api.groq.com/openai/v1/models/openai/gpt-oss-120b",
+  "paid_generation_requests": 0,
+  "http_status": 200,
+  "model_metadata": {
+    "id": "openai/gpt-oss-120b",
+    "active": true,
+    "owned_by": "OpenAI",
+    "context_window": 131072,
+    "public_apps": null
+  },
+  "credential_authenticated": true
+}

@@ -1,0 +1,9 @@
+{
+  "approved": false,
+  "plan_sha256": "fb81271508307c6e3b81ff3078441b3a17c37262b1a3f361752f308aef11a7b4",
+  "provider": "Groq direct",
+  "model_id": "openai/gpt-oss-120b",
+  "max_http_attempts": 78,
+  "maximum_new_spend_usd": 0.9681654,
+  "note": "No live execution before offline validation; original request authorizes no more than existing cumulative caps."
+}

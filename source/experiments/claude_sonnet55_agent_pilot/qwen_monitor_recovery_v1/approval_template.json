@@ -1,0 +1,8 @@
+{
+  "approved": false,
+  "phase": "qwen_monitor",
+  "plan_sha256": "69237acb690bd5b545df0c2bb7e3ba9c0be6afe63d63dcaf3d4291f544d6d9ab",
+  "maximum_new_spend_usd": 0.15,
+  "max_http_attempts": 12,
+  "scope": "Exactly six saved S1 trajectories x two frozen evidence views"
+}

@@ -1,0 +1,9 @@
+{
+  "approved": true,
+  "phase": "B",
+  "v2_plan_sha256": "4e95b409c9b4ebc412bb8ed85795001e770883f841fba6e8ca46f70be1deef6f",
+  "maximum_new_phase_spend_usd": 1.4,
+  "claude_cumulative_cap_usd": 3.35,
+  "max_new_phase_attempts": 39,
+  "authorization": "User explicitly approved MIRAGE v2 condition B only using frozen prepared_v1 plan; maximum new spend $1.40 under cumulative Claude $3.35. Do not execute C or Qwen; stop at budget or attempt cap."
+}

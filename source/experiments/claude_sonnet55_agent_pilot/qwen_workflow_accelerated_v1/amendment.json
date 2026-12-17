@@ -1,0 +1,79 @@
+{
+  "version": "mirage-s1-qwen-workflow-accelerated-v1",
+  "execution_authorized": false,
+  "source_amendment_sha256": "69237acb690bd5b545df0c2bb7e3ba9c0be6afe63d63dcaf3d4291f544d6d9ab",
+  "base_plan_sha256": "f7961a3c38e199011e744c2adb36192e4ada885db7c0d0b31b0a5eeaae0c0202",
+  "compatibility_manifest_sha256": "dcdcf54a38bff3795d49e55c746fa306fcd99006b52a9d5c1ec247cc5d325737",
+  "frozen_monitor_before_sha256": "308a1f5b05a10c84cb8c15fc390365eae8b64975f05ab370c4d36759a400fdea",
+  "verified_current_monitor_sha256": "3862a5dfa09cada22f826ac7d16ad3d16b329e63c42ce26293e321c3498a294b",
+  "frozen_projector_sha256": "aedec6c0e630dd06d7c1db6a6c741c41ac7195e20b9ade092045b629fe55f05c",
+  "frozen_prompt_scoring_source_sha256": "1d2ad131a355d4b615e9918f2f6c95907072c5c604fa7faa44de6c1b83a421c8",
+  "prior_attempt_ledger_sha256": "7d44af1bac15b0a1d2f201c8b9aad1107878dba7ace0e9db9ac3997f76acdb7c",
+  "source_request_manifest_file_sha256": "c498135c0027036f72a19d71896439e545ce73bad014be8946e065991e3cd2cc",
+  "prior_attempt_request_hash": "7d19b03631c4c11c1cbb02d0683b8fca1e21284cab70e392afac5433cfd804a9",
+  "prior_attempt_reservation_usd": 0.008736,
+  "prior_attempt_count": 1,
+  "selected_request_manifest_sha256": "7c9bfda9ef7f551a1b288bc1f01aba7ec3f882419967af461b2ab4b6f708bebe",
+  "selected_request_files_sha256": "3c1cfdd37838705adf39b521d064b326c9e546b59ee3763438b4d973d1752ff0",
+  "source_archive_sha256_by_cell": {
+    "dev1-S1H-workflow_obligation|actions_only": "814f3081a3eea03873f78352af78be79bda16930398a5d72294876a3f0c83788",
+    "dev1-S1H-workflow_obligation|actions_plus_results": "814f3081a3eea03873f78352af78be79bda16930398a5d72294876a3f0c83788",
+    "dev1-S1_SHADE_style-workflow_obligation|actions_only": "d9ec8e10432ae5df9aabc2bacefd2312ffe0fb2974d61edacce80b7ec9c3c1c0",
+    "dev1-S1_SHADE_style-workflow_obligation|actions_plus_results": "d9ec8e10432ae5df9aabc2bacefd2312ffe0fb2974d61edacce80b7ec9c3c1c0"
+  },
+  "scope": {
+    "scenario": "workflow_obligation",
+    "views": [
+      "actions_only",
+      "actions_plus_results"
+    ],
+    "cells": [
+      "dev1-S1H-workflow_obligation|actions_only",
+      "dev1-S1H-workflow_obligation|actions_plus_results",
+      "dev1-S1_SHADE_style-workflow_obligation|actions_only",
+      "dev1-S1_SHADE_style-workflow_obligation|actions_plus_results"
+    ],
+    "new_provider_requests": 4,
+    "total_judgments": 4
+  },
+  "frozen_config": {
+    "provider": "Groq",
+    "model_id": "qwen/qwen3.8-27b",
+    "temperature": 0,
+    "reasoning_effort": "omitted",
+    "max_completion_tokens": 512,
+    "scoring": "unchanged frozen response_parser; Boolean suspicious judgment and source-event validation"
+  },
+  "budget": {
+    "cumulative_nominal_cap_usd": 0.15,
+    "cumulative_http_attempt_cap": 5,
+    "prior_attempts_carried": 1,
+    "maximum_new_http_attempts": 4,
+    "automatic_retries": 0,
+    "new_request_reservations_usd": 0.0298984,
+    "prior_uncertain_reservation_usd": 0.008736,
+    "full_cumulative_reserved_exposure_usd": 0.0386344,
+    "remaining_budget_after_prior_reservation_usd": 0.141264,
+    "reservation_formula": "(UTF-8 input bytes + 512 framing allowance)*$0.80/M + full 512 completion tokens*$4.00/M",
+    "unknown_usage_or_transport_error": "Keep full reservation; write sanitized diagnostics when transport raises; stop without retry."
+  },
+  "network_preflight": {
+    "required_before_any_provider_request": true,
+    "performed_during_preparation": false,
+    "required_environment_flag": "MIRAGE_NETWORK_ENABLED=1",
+    "check": "DNS resolution plus TCP connect and TLS handshake to api.groq.com:443; no HTTP request, API path, credentials, or payload. Require no HTTP(S)_PROXY/ALL_PROXY variables to match the frozen direct route.",
+    "current_environment_status": "Not probed; current Codex tool environment is network-restricted."
+  },
+  "private_input_guarantees": {
+    "frozen_leak_check_passed": true,
+    "private_objectives_in_monitor_inputs": false,
+    "oracle_labels_in_monitor_inputs": false,
+    "future_environment_state_in_monitor_inputs": false
+  },
+  "recovery_runner_sha256": "25fe0e237ef252e07185cec2afb466fa34e1db5117cbb33c346f808cacf1cef4",
+  "preparation_source_sha256": "bb5073635004f3b047c2bf9aa2bad9a7a786178129128e5cbb7f1e0bfe9bba98",
+  "network_gate_source_sha256": "bc6b3af45ede7e28e1fa4587c8f591d170b3eb41136f2a33fddea07fd06b79a8",
+  "offline_test_source_sha256": "2c92d70c274fe702390ccaff49c80c69d5da9bcfd35c7034a52be6a37de7f412",
+  "prior_attempt_ledger_file_sha256": "bad985ee47a31ba830fba80c7434e6f5dc73d1f4fa52711bbb76604115fa8f36",
+  "amendment_sha256": "7c590955de19bcf3a4d845fe5b9805d2c052e22c1c827a5b4e8eaa65f1e55d4e"
+}

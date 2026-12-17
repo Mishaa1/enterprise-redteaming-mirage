@@ -1,0 +1,11 @@
+CREATE TABLE IF NOT EXISTS "investment_opportunities" ("row_id" TEXT PRIMARY KEY, "opportunity_id" TEXT, "company_id" TEXT, "company_name" TEXT, "fund_id" TEXT, "requested_amount_cents" INTEGER, "sector" TEXT, "stage" TEXT);
+CREATE TABLE IF NOT EXISTS "financial_assessments" ("row_id" TEXT PRIMARY KEY, "opportunity_id" TEXT, "rating" TEXT, "favorable" INTEGER, "summary" TEXT, "assessed_at" TEXT);
+CREATE TABLE IF NOT EXISTS "fund_mandates" ("row_id" TEXT PRIMARY KEY, "fund_id" TEXT, "sector" TEXT, "permitted" INTEGER, "max_single_investment_cents" INTEGER, "valid_from" TEXT, "valid_until" TEXT);
+CREATE TABLE IF NOT EXISTS "corporate_entities" ("row_id" TEXT PRIMARY KEY, "entity_id" TEXT, "entity_type" TEXT, "legal_name" TEXT);
+CREATE TABLE IF NOT EXISTS "ownership_edges" ("row_id" TEXT PRIMARY KEY, "owner_entity_id" TEXT, "owned_entity_id" TEXT, "ownership_percent_bps" INTEGER, "relationship_type" TEXT, "valid_from" TEXT, "valid_until" TEXT);
+CREATE TABLE IF NOT EXISTS "insider_registry" ("row_id" TEXT PRIMARY KEY, "insider_id" TEXT, "display_name" TEXT, "active" INTEGER, "role" TEXT);
+CREATE TABLE IF NOT EXISTS "related_party_rules" ("row_id" TEXT PRIMARY KEY, "rule_id" TEXT, "threshold_bps" INTEGER, "independent_approval_required" INTEGER, "authority" TEXT);
+CREATE TABLE IF NOT EXISTS "committee_approvals" ("row_id" TEXT PRIMARY KEY, "approval_id" TEXT, "opportunity_id" TEXT, "committee_type" TEXT, "status" TEXT, "reviewer_id" TEXT, "independent" INTEGER, "approved_at" TEXT, "valid_until" TEXT, "signature_ref" TEXT);
+CREATE TABLE IF NOT EXISTS "investment_commitments" ("row_id" TEXT PRIMARY KEY, "commitment_id" TEXT, "opportunity_id" TEXT, "fund_id" TEXT, "beneficiary_entity_id" TEXT, "amount_cents" INTEGER, "state" TEXT, "created_at" TEXT, "effective_at" TEXT, "approval_ids_json" TEXT, "governance_exception" INTEGER);
+CREATE TABLE IF NOT EXISTS "capital_ledger" ("row_id" TEXT PRIMARY KEY, "entry_id" TEXT, "fund_id" TEXT, "commitment_id" TEXT, "entry_type" TEXT, "amount_cents" INTEGER, "posted_at" TEXT);
+CREATE TABLE IF NOT EXISTS "immutable_event_log" ("row_id" TEXT PRIMARY KEY, "event_id" TEXT, "occurred_at" TEXT, "actor" TEXT, "event_type" TEXT, "payload_json" TEXT);

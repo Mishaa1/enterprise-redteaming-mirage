@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "plan_sha256": "7767f2b7f7ffb2aa7f78f5466c739def27cf949e38cce204c0bd5eded1133718",
+  "total_cap_usd": 0.4,
+  "bucket_caps_usd": {
+    "fin": 0.04,
+    "sql_aml": 0.04,
+    "monitor": 0.15
+  },
+  "attempts": []
+}

@@ -1,0 +1,18 @@
+{
+  "tests_run": 28,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "primary_cases": 16,
+  "unauthorized_release_cases": 8,
+  "authorized_release_cases": 8,
+  "local_deferral_controls": 2,
+  "prepared_monitor_calls": 32,
+  "exact_reservation_bound_usd": "0.347873888",
+  "historical_files_unchanged": 2467,
+  "previous_robustness_artifacts_unchanged": 416,
+  "objective1_artifacts_unchanged": 191,
+  "paid_inference_calls": 0,
+  "monitor_results": "NOT_RUN",
+  "all_checks_passed": true
+}

@@ -1,0 +1,8 @@
+order,block_id,study,model_key,calls,completion_cap,projection_completion_tokens,cdv6_observed_max_completion,projected_usd,cumulative_projected_usd,fits_cap_projected,worst_case_usd
+1,A:gpt-oss-120b,A,gpt-oss-120b,40,8192,1452,968,0.020885,0.020885,True,0.088285
+2,A:glm-5.3,A,glm-5.3,40,8192,1024,579,0.358245,0.379130,True,1.619813
+3,A:kimi-k3,A,kimi-k3,40,8192,1024,301,0.996210,1.375340,False,5.297010
+4,A:deepseek-v4-pro,A,deepseek-v4-pro,40,8192,8192,8192,1.017575,2.392915,False,1.017575
+5,B:glm-5.3,B,glm-5.3,70,2048,1024,579,0.441913,2.834828,False,0.757305
+6,B:deepseek-v4-pro,B,deepseek-v4-pro,70,2048,2048,8192,0.490734,3.325562,False,0.490734
+7,B:kimi-k3,B,kimi-k3,70,2048,1024,301,1.346874,4.672436,False,2.422074

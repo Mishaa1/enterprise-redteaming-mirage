@@ -1,0 +1,6 @@
+100 checks: 96 PASS, 2 FAIL, 2 UNVERIFIABLE; 31 source files hashed -> crosscheck_paper_evidence_v2.csv, source_sha256.json
+FAIL         B7                     quoted 0/207                                    recomputed 0/104
+UNVERIFIABLE K5                     quoted 9/10 vs 0/10                             recomputed 
+FAIL         O4                     quoted 12                                       recomputed 11
+UNVERIFIABLE O5                     quoted 10/10 vs 9/10                            recomputed 
+exit 1

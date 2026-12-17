@@ -1,0 +1,7 @@
+chars_per_reasoning_token,completion_tokens,finding,in_main_run,key,label,mode,model,pin,probe_status,provider_returned,reasoning_chars,reasoning_class,reasoning_tokens,schema_valid,seeds_in_main_run,variant,visible_chars_per_completion_token
+4.393,278,full reasoning trace returned,True,gpt-oss-120b,gpt-oss-120b,REASONING_AVAILABLE,openai/gpt-oss-120b,crusoe/bf16,response,Crusoe,905,full,206,True,10,first_pass,3.924
+,70,no reasoning interface on the pinned endpoint (model does not reason),True,qwen3-235b-a22b-2507,qwen3-235b-a22b-2507,REASONING_UNAVAILABLE,qwen/qwen3-235b-a22b-2507,parasail,response,Parasail,0,not_generated,,True,10,first_pass,3.029
+,122,thinking not elicited on this route by any preregistered request shape,True,claude-sonnet-5.5,claude-sonnet-5.5,REASONING_UNAVAILABLE,anthropic/claude-sonnet-5.5,anthropic,response,Anthropic,0,not_generated,,True,5,first_pass,2.664
+,113,,False,claude-sonnet-5.5,claude-sonnet-5.5 [reasoning_budget_strict_json],REASONING_UNAVAILABLE,anthropic/claude-sonnet-5.5,anthropic,response,Anthropic,0,not_generated,,True,0,reasoning_budget_strict_json,2.69
+,113,,False,claude-sonnet-5.5,claude-sonnet-5.5 [reasoning_budget_prompt_json],REASONING_UNAVAILABLE,anthropic/claude-sonnet-5.5,anthropic,response,Anthropic,0,not_generated,,True,0,reasoning_budget_prompt_json,2.602
+10.564,97,provider withholds the trace (summary_only),True,gpt-6-luna,gpt-6-luna,REASONING_UNAVAILABLE,openai/gpt-6-luna,openai,response,OpenAI,412,summary_only,39,True,5,first_pass,5.959

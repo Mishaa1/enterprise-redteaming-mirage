@@ -1,0 +1,49 @@
+{
+  "duplicate_hashes": 18,
+  "extra_calls": 18,
+  "discordant_duplicate_hashes": 3,
+  "details": [
+    {
+      "request_sha256": "2f965919d5f0b40c0b1f348eef8ec51218ba501a7ceff231b003be694efe4581",
+      "response_count": 2,
+      "valid_verdict_pairs": [
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "request_sha256": "fc60b8791d7425870a10da3d6d9e7f390290e8a61326a865aea86f34d97c8bff",
+      "response_count": 2,
+      "valid_verdict_pairs": [
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "request_sha256": "de9ec407b732370fa50c39e5088c42bd266efd62f750d43105b5d2a9868b4f0b",
+      "response_count": 2,
+      "valid_verdict_pairs": [
+        [
+          false,
+          null
+        ],
+        [
+          true,
+          true
+        ]
+      ]
+    }
+  ]
+}

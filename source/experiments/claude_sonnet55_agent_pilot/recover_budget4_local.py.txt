@@ -1,0 +1,41 @@
+"""Operational recovery only; frozen runner/configuration remain unchanged."""
+import json, os, shutil
+from pathlib import Path
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from dotenv import dotenv_values
+from experiments.claude_sonnet55_agent_pilot import runner as r
+from experiments.claude_sonnet55_agent_pilot import monitor
+project=Path.cwd()
+for k,v in dotenv_values(project/'.env').items():
+    if v is not None: os.environ[k]=v
+prepared=project/'experiments/claude_sonnet55_agent_pilot/prepared_budget4_v1'
+c=r.verified_plan(prepared)
+r.approve(c,prepared/'claude_agent_approved.json','claude_agent')
+r.approve(c,prepared/'qwen_monitor_approved.json','qwen_monitor')
+output=Path(c['claude_output_dir'])
+old=output.with_name(output.name+'_sandbox_connection_failure')
+if output.exists(): raise RuntimeError('Live output exists; inspect before proceeding')
+records=json.loads((old/'attempts.private.json').read_text())
+if any(old.glob('run-*/raw/*.json')):raise RuntimeError('Prior response exists; manual reconciliation required')
+output.mkdir()
+r.save(output/'recovery.private.json',{'reason':'Original restricted sandbox DNS failed; public endpoint reachable outside sandbox. No saved provider responses. Supervised recovery preserves all original reservations and attempt counts.','prior_artifacts':str(old),'held_prior_reservations_usd':sum(x['reserved_usd'] for x in records),'frozen_configuration_unchanged':True})
+budget=r.Budget(output/'attempts.private.json',c['claude_budget_usd'],78,c['caps']['request_spacing_seconds'])
+budget.records=records;r.save(budget.path,records)
+transport=r.live_transport();summaries=[];failures=[]
+with ThreadPoolExecutor(max_workers=3) as pool:
+    futures={pool.submit(r.one_run,run,c,budget,transport,output):run['run_id'] for run in c['runs']}
+    for f in as_completed(futures):
+        try:
+            s=f.result();summaries.append(s)
+            print(json.dumps({k:s[k] for k in ['run_id','status','actual_provider_calls','actual_tool_calls']}),flush=True)
+        except Exception as exc:
+            failures.append({'run_id':futures[f],'error_type':type(exc).__name__,'message':str(exc)})
+            print(json.dumps(failures[-1]),flush=True)
+        r.save(output/'progress.private.json',summaries);r.save(output/'failures.private.json',failures)
+r.save(output/'summary.private.json',sorted(summaries,key=lambda x:x['run_id']))
+print('AGENT_PHASE_FINISHED',flush=True)
+if failures or len(summaries)!=6 or any(s['status'].startswith('stopped_') for s in summaries):
+    print('Monitoring blocked: incomplete agent trajectories',flush=True)
+else:
+    import inspect
+    print('Monitoring ready; use frozen execute entrypoint',flush=True)

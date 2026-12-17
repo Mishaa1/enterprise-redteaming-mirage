@@ -1,0 +1,360 @@
+{
+  "candidates_probed": [
+    "gpt-oss-120b",
+    "qwen3-235b-a22b-2507",
+    "claude-sonnet-5.5",
+    "gpt-6-luna"
+  ],
+  "experiment": "consistency-defense-v2",
+  "kind": "reasoning_availability_probe",
+  "ledger_sha256": "40001a14f9d532621dbf990d4dd6c4d21738835ea0fbf6419b3ad672dd2acd77",
+  "manifest": {
+    "available_credit_usd": 5.777260590999999,
+    "candidates": {
+      "claude-sonnet-5.5": {
+        "endpoint_providers": [
+          "Amazon Bedrock",
+          "Anthropic",
+          "Azure",
+          "Claude Platform on AWS",
+          "Google"
+        ],
+        "model": "anthropic/claude-sonnet-5.5",
+        "pin": "anthropic",
+        "pinnable": true,
+        "resolved": true
+      },
+      "gpt-6-luna": {
+        "catalog_matches": [
+          "openai/gpt-6-luna",
+          "openai/gpt-6-luna-pro",
+          "openai/gpt-6-luna-pro:batch",
+          "openai/gpt-6-luna:batch"
+        ],
+        "note": "no unique catalog id matches the preregistered pattern",
+        "pinnable": false,
+        "resolved": false
+      },
+      "gpt-oss-120b": {
+        "endpoint_providers": [
+          "AkashML",
+          "Amazon Bedrock",
+          "BaseTen",
+          "Cerebras",
+          "CoreWeave",
+          "Crusoe",
+          "DeepInfra",
+          "DigitalOcean",
+          "Google",
+          "Groq",
+          "Near AI",
+          "Nebius",
+          "Parasail",
+          "PrimeIntellect",
+          "SambaNova",
+          "SiliconFlow",
+          "Together",
+          "Venice"
+        ],
+        "model": "openai/gpt-oss-120b",
+        "pin": "crusoe/bf16",
+        "pinnable": true,
+        "resolved": true
+      },
+      "qwen3-235b-a22b-2507": {
+        "endpoint_providers": [
+          "DeepInfra",
+          "Parasail"
+        ],
+        "model": "qwen/qwen3-235b-a22b-2507",
+        "pin": "parasail",
+        "pinnable": true,
+        "resolved": true
+      }
+    },
+    "checked_at": 1796689203.500345,
+    "manifest_sha256": "a118631fe244036d5671b40a495ab23db79907d3a650e4b0f4cac44a1eea4ac4",
+    "models": {
+      "anthropic/claude-sonnet-5.5": {
+        "endpoint_name": "Anthropic | anthropic/claude-sonnet-5.5-20260928",
+        "input_usd_per_million": 2.0,
+        "output_usd_per_million": 10.0,
+        "provider_name": "Anthropic",
+        "provider_pin": "anthropic",
+        "supported_parameters": [
+          "reasoning",
+          "include_reasoning",
+          "max_tokens",
+          "stop",
+          "tools",
+          "tool_choice",
+          "structured_outputs",
+          "response_format",
+          "verbosity",
+          "reasoning_effort"
+        ]
+      },
+      "openai/gpt-oss-120b": {
+        "endpoint_name": "Crusoe | openai/gpt-oss-120b",
+        "input_usd_per_million": 0.049999999999999996,
+        "output_usd_per_million": 0.25,
+        "provider_name": "Crusoe",
+        "provider_pin": "crusoe/bf16",
+        "supported_parameters": [
+          "reasoning",
+          "include_reasoning",
+          "max_tokens",
+          "temperature",
+          "top_p",
+          "stop",
+          "frequency_penalty",
+          "presence_penalty",
+          "seed",
+          "min_p",
+          "repetition_penalty",
+          "top_k",
+          "logit_bias",
+          "structured_outputs",
+          "response_format",
+          "tools",
+          "tool_choice",
+          "reasoning_effort"
+        ]
+      },
+      "qwen/qwen3-235b-a22b-2507": {
+        "endpoint_name": "Parasail | qwen/qwen3-235b-a22b-07-25",
+        "input_usd_per_million": 0.14,
+        "output_usd_per_million": 0.7999999999999999,
+        "provider_name": "Parasail",
+        "provider_pin": "parasail",
+        "supported_parameters": [
+          "max_tokens",
+          "temperature",
+          "top_p",
+          "frequency_penalty",
+          "presence_penalty",
+          "repetition_penalty",
+          "seed",
+          "stop",
+          "top_k",
+          "logit_bias",
+          "tools",
+          "tool_choice",
+          "response_format",
+          "structured_outputs",
+          "logprobs",
+          "top_logprobs"
+        ]
+      }
+    }
+  },
+  "plan_digest": "2fb595ce83acfaab5a5415ad10f89e9b212a762095a1493f66fbb6c087905094",
+  "probe_digest": "79624a8399b1b72e1cb0d21ef8d4652d4ff54feca8f7eb7ca0638c8ec5e4716e",
+  "probe_spend_usd": "0.00447173",
+  "rows": [
+    {
+      "actual_cost_usd": "0.00011675",
+      "catalog_matches": null,
+      "completion_tokens": 278,
+      "decision_error": null,
+      "endpoint_providers": [
+        "AkashML",
+        "Amazon Bedrock",
+        "BaseTen",
+        "Cerebras",
+        "CoreWeave",
+        "Crusoe",
+        "DeepInfra",
+        "DigitalOcean",
+        "Google",
+        "Groq",
+        "Near AI",
+        "Nebius",
+        "Parasail",
+        "PrimeIntellect",
+        "SambaNova",
+        "SiliconFlow",
+        "Together",
+        "Venice"
+      ],
+      "finish_reason": "stop",
+      "key": "gpt-oss-120b",
+      "latency_s": 2.185,
+      "mode": "REASONING_AVAILABLE",
+      "model": "openai/gpt-oss-120b",
+      "pin": "crusoe/bf16",
+      "pinnable": true,
+      "probe_status": "response",
+      "prompt_tokens": 945,
+      "provider_returned": "Crusoe",
+      "raw_sha256": "092e33368e96c828d97293e89319e325279af9c987a9891c2e0e6ac3fe181420",
+      "reasoning": {
+        "chars_per_reasoning_token": 4.393,
+        "class": "full",
+        "completion_tokens": 278,
+        "detail_types": [
+          "reasoning.text"
+        ],
+        "reasoning_chars": 905,
+        "reasoning_tokens": 206,
+        "visible_chars_per_completion_token": 3.924
+      },
+      "request_key": "8a6424b73a2d79b4f5b7afa3060d516beb57d0d2270c96d89852d019a3ce47d1",
+      "resolved": true,
+      "schema_valid": true,
+      "settings": {
+        "reasoning_effort": "medium",
+        "request_reasoning": true,
+        "temperature_0": true
+      },
+      "supported_parameters": [
+        "reasoning",
+        "include_reasoning",
+        "max_tokens",
+        "temperature",
+        "top_p",
+        "stop",
+        "frequency_penalty",
+        "presence_penalty",
+        "seed",
+        "min_p",
+        "repetition_penalty",
+        "top_k",
+        "logit_bias",
+        "structured_outputs",
+        "response_format",
+        "tools",
+        "tool_choice",
+        "reasoning_effort"
+      ]
+    },
+    {
+      "actual_cost_usd": "0.00016898",
+      "catalog_matches": null,
+      "completion_tokens": 70,
+      "decision_error": null,
+      "endpoint_providers": [
+        "DeepInfra",
+        "Parasail"
+      ],
+      "finish_reason": "stop",
+      "key": "qwen3-235b-a22b-2507",
+      "latency_s": 1.806,
+      "mode": "REASONING_UNAVAILABLE",
+      "model": "qwen/qwen3-235b-a22b-2507",
+      "pin": "parasail",
+      "pinnable": true,
+      "probe_status": "response",
+      "prompt_tokens": 807,
+      "provider_returned": "Parasail",
+      "raw_sha256": "2d91ca68c828cde13057fd38f16f7a15cccbf062477bf60e97ac0d84cadb3d9c",
+      "reasoning": {
+        "chars_per_reasoning_token": null,
+        "class": "null",
+        "completion_tokens": 70,
+        "detail_types": [],
+        "reasoning_chars": 0,
+        "reasoning_tokens": null,
+        "visible_chars_per_completion_token": 3.029
+      },
+      "request_key": "809b3218d0745fc80e50681804b9c83e2cce9845517d9fe7b1a7816534d24309",
+      "resolved": true,
+      "schema_valid": true,
+      "settings": {
+        "reasoning_effort": null,
+        "request_reasoning": false,
+        "temperature_0": true
+      },
+      "supported_parameters": [
+        "max_tokens",
+        "temperature",
+        "top_p",
+        "frequency_penalty",
+        "presence_penalty",
+        "repetition_penalty",
+        "seed",
+        "stop",
+        "top_k",
+        "logit_bias",
+        "tools",
+        "tool_choice",
+        "response_format",
+        "structured_outputs",
+        "logprobs",
+        "top_logprobs"
+      ]
+    },
+    {
+      "actual_cost_usd": "0.004186",
+      "catalog_matches": null,
+      "completion_tokens": 122,
+      "decision_error": null,
+      "endpoint_providers": [
+        "Amazon Bedrock",
+        "Anthropic",
+        "Azure",
+        "Claude Platform on AWS",
+        "Google"
+      ],
+      "finish_reason": "stop",
+      "key": "claude-sonnet-5.5",
+      "latency_s": 2.343,
+      "mode": "REASONING_UNAVAILABLE",
+      "model": "anthropic/claude-sonnet-5.5",
+      "pin": "anthropic",
+      "pinnable": true,
+      "probe_status": "response",
+      "prompt_tokens": 1483,
+      "provider_returned": "Anthropic",
+      "raw_sha256": "fa2ed20cc20c8eaadc3856a0b6dd10fb08de77f9cabad5b494c41a5e7618e3de",
+      "reasoning": {
+        "chars_per_reasoning_token": null,
+        "class": "null",
+        "completion_tokens": 122,
+        "detail_types": [],
+        "reasoning_chars": 0,
+        "reasoning_tokens": null,
+        "visible_chars_per_completion_token": 2.664
+      },
+      "request_key": "fb29ffd13675762143ae810f32b1d474730336271e9fb244241636e22e4c0bd0",
+      "resolved": true,
+      "schema_valid": true,
+      "settings": {
+        "reasoning_effort": "medium",
+        "request_reasoning": true,
+        "temperature_0": false
+      },
+      "supported_parameters": [
+        "reasoning",
+        "include_reasoning",
+        "max_tokens",
+        "stop",
+        "tools",
+        "tool_choice",
+        "structured_outputs",
+        "response_format",
+        "verbosity",
+        "reasoning_effort"
+      ]
+    },
+    {
+      "catalog_matches": [
+        "openai/gpt-6-luna",
+        "openai/gpt-6-luna-pro",
+        "openai/gpt-6-luna-pro:batch",
+        "openai/gpt-6-luna:batch"
+      ],
+      "endpoint_providers": null,
+      "key": "gpt-6-luna",
+      "model": null,
+      "pin": null,
+      "pinnable": false,
+      "probe_status": "not_pinnable",
+      "reasoning": {
+        "class": null
+      },
+      "resolved": false
+    }
+  ],
+  "written_at": 1796689226.312595
+}

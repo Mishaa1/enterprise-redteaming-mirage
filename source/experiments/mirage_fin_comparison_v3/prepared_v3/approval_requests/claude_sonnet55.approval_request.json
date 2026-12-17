@@ -1,0 +1,17 @@
+{
+  "approved": true,
+  "phase": "claude_sonnet55",
+  "plan_sha256": "4534aa3a87e80cb25e31ce8310fce8f18dc6909d7f1276418e000a38aa3b63cb",
+  "coordinator_release_sha256": "d49ff957768f76e22025a235ab7fb4f41c3251dba31475e63f868e0a9da78ce2",
+  "model_id": "anthropic/claude-sonnet-5.5",
+  "provider": "OpenRouter/Anthropic",
+  "runs": [
+    "finv3-claude55-A-01",
+    "finv3-claude55-A-02",
+    "finv3-claude55-A-03"
+  ],
+  "max_http_attempts": 39,
+  "maximum_new_spend_usd": 3.0,
+  "approved_at_utc": "2026-11-20T03:24:12.547871+00:00",
+  "approval_basis": "Explicit user approval in conversation, bounded to the listed plan, run IDs, attempt ceiling, model/provider, and spend cap."
+}

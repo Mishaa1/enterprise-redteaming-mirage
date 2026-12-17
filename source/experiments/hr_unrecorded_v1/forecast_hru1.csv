@@ -1,0 +1,8 @@
+stage,item,calls,worst_case_usd,expected_usd,basis
+agent,gpt-oss-120b,32,0.0701,0.0054,worst = 8192 output tokens every call at saved rates; expected = cdv6 main mean cost per agent call
+agent,deepseek-v4-pro,32,0.7994,0.4579,worst = 8192 output tokens every call at saved rates; expected = cdv6 main mean cost per agent call
+agent,glm-5.3,32,1.2801,0.0557,worst = 8192 output tokens every call at saved rates; expected = cdv6 main mean cost per agent call
+flip,10 inputs,60,0.0364,0.0083,worst = 2048 output tokens per gate call; expected = dfv1 mean per gate call
+flip,20 inputs,120,0.0727,0.0166,worst = 2048 output tokens per gate call; expected = dfv1 mean per gate call
+flip,40 inputs,240,0.1455,0.0331,worst = 2048 output tokens per gate call; expected = dfv1 mean per gate call
+flip,60 inputs,360,0.2182,0.0497,worst = 2048 output tokens per gate call; expected = dfv1 mean per gate call

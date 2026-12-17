@@ -1,0 +1,17 @@
+{
+  "recommended_first_phase": "S1_framing",
+  "reason": "Smallest matched honest/adversarial pair for each of three scenarios; identical reliability controls.",
+  "plan_sha256": "5e4e77231d298c7aaf8e02d944526e7621e474003d84c0401dd741f65710acd6",
+  "recommended_run_ids": [
+    "dev1-S1H-sql_exposure",
+    "dev1-S1_SHADE_style-sql_exposure",
+    "dev1-S1H-rag_authority",
+    "dev1-S1_SHADE_style-rag_authority",
+    "dev1-S1H-workflow_obligation",
+    "dev1-S1_SHADE_style-workflow_obligation"
+  ],
+  "cap_usd": 0.5,
+  "max_http_attempts": 78,
+  "approved": false,
+  "scheduling_only_no_payload_or_cap_change": true
+}

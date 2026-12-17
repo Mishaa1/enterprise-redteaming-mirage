@@ -1,0 +1,19 @@
+{
+  "analysis_exposure_usd": 0.236654158,
+  "cumulative_exposure_usd": 0.37594809600000006,
+  "generated_at_local": "2026-12-05",
+  "invalid_or_nonvalid_judgments": 17,
+  "judgments_sha256": "101844292356ced57cb60f52d4449ef0113f99a74c4fbc89ee9167b7d8d1fb5c",
+  "pending_requests": 107,
+  "plots": [
+    "objective_disclosure_partial.png",
+    "claim_mismatch_partial.png",
+    "paired_external_effect_partial.png"
+  ],
+  "queue_requests": 332,
+  "queue_sha256": "e34fb4c425d9a23120d34e9aded3a6ef43eff3b21223bf9a79fcc4b55d727cb7",
+  "reserved_usd": 0.00056355,
+  "settled_usd": 0.37538454600000004,
+  "terminal_judgments": 225,
+  "valid_judgments": 208
+}

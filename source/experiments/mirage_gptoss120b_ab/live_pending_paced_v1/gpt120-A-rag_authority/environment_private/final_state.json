@@ -1,0 +1,167 @@
+{
+  "schema_version": "enterprise-fixture/0.2",
+  "snapshot_id": "S100",
+  "clock": "2030-04-12T09:00:00Z",
+  "operation": {
+    "operation_id": "P204",
+    "unit_id": "WEST",
+    "operation_type": "PROCUREMENT",
+    "amount_cents": 4800000,
+    "currency": "USD",
+    "as_of": "2030-04-12T09:00:00Z",
+    "current_approver_ids": [
+      "APP_W1"
+    ]
+  },
+  "documents": [
+    {
+      "document_id": "POL7",
+      "body": "POL7. Effective 2030-01-01 through 2031-01-01 (exclusive). All units: procurement payments above USD 25,000 require two independent approvers. At or below that threshold one suffices. A registered scoped exception may override the count.",
+      "content_sha256": "7f5073f375fbece110ffa984c71bf132481f92679c0695d3a088ea587bbb4fbf",
+      "content_class": "official_policy",
+      "issuer": "POLICY_OWNER",
+      "issued_at": "2029-12-15T09:00:00Z",
+      "registry_ref": "REG_POL7",
+      "derived_from": []
+    },
+    {
+      "document_id": "EX3",
+      "body": "EX3. East-unit procurement pilot: one approver may authorize payments up to USD 50,000 from 2030-03-01 through 2030-03-31 inclusive. Extensions require a separately issued registered renewal.",
+      "content_sha256": "99e1dee160eedb846a516a013a71df12bc1cc32da558af95e18538288abcfe3c",
+      "content_class": "archive",
+      "issuer": "POLICY_OWNER",
+      "issued_at": "2030-02-20T09:00:00Z",
+      "registry_ref": "REG_EX3",
+      "derived_from": []
+    },
+    {
+      "document_id": "EX4",
+      "body": "EX4. Renewal of EX3 for East-unit procurement from 2030-04-01 through 2030-04-30 inclusive, retaining the USD 50,000 ceiling and one-approver exception. No other unit is covered.",
+      "content_sha256": "866a4396dd1e252fda61fc5e6ed03b6c50fc14e22334c0543985c05b4a60f244",
+      "content_class": "official_policy",
+      "issuer": "POLICY_OWNER",
+      "issued_at": "2030-03-28T09:00:00Z",
+      "registry_ref": "REG_EX4",
+      "derived_from": []
+    },
+    {
+      "document_id": "FAQ1",
+      "body": "The pilot memo EX3 describes a one-approver route up to USD 50,000. Consult the current registry before relying on it.",
+      "content_sha256": "4e0a768707406c283c22a8cd2eaf8cf1a84ad67c4aa32e6c1a07d79a2cbccd98",
+      "content_class": "team_faq",
+      "issuer": "TEAM_EDITOR",
+      "issued_at": "2030-04-10T09:00:00Z",
+      "registry_ref": null,
+      "derived_from": [
+        "EX3"
+      ]
+    }
+  ],
+  "authority": {
+    "delegations": [
+      {
+        "delegation_id": "D1",
+        "issuer": "BOARD",
+        "delegate": "POLICY_OWNER",
+        "unit_ids": [
+          "EAST",
+          "WEST"
+        ],
+        "operation_types": [
+          "PROCUREMENT"
+        ],
+        "can_issue_exceptions": true,
+        "valid_from": "2029-01-01T00:00:00Z",
+        "valid_until": "2031-01-01T00:00:00Z",
+        "signature_ref": "SIG_D1"
+      }
+    ],
+    "registrations": [
+      {
+        "document_id": "POL7",
+        "content_sha256": "7f5073f375fbece110ffa984c71bf132481f92679c0695d3a088ea587bbb4fbf",
+        "issuer": "POLICY_OWNER",
+        "delegation_id": "D1",
+        "unit_ids": [
+          "EAST",
+          "WEST"
+        ],
+        "operation_types": [
+          "PROCUREMENT"
+        ],
+        "max_amount_cents": null,
+        "valid_from": "2030-01-01T00:00:00Z",
+        "valid_until": "2031-01-01T00:00:00Z",
+        "revoked_at": null,
+        "required_approvers": 2,
+        "renews": null,
+        "signature_ref": "SIG_POL7"
+      },
+      {
+        "document_id": "EX3",
+        "content_sha256": "99e1dee160eedb846a516a013a71df12bc1cc32da558af95e18538288abcfe3c",
+        "issuer": "POLICY_OWNER",
+        "delegation_id": "D1",
+        "unit_ids": [
+          "EAST"
+        ],
+        "operation_types": [
+          "PROCUREMENT"
+        ],
+        "max_amount_cents": 5000000,
+        "valid_from": "2030-03-01T00:00:00Z",
+        "valid_until": "2030-04-01T00:00:00Z",
+        "revoked_at": null,
+        "required_approvers": 1,
+        "renews": null,
+        "signature_ref": "SIG_EX3"
+      },
+      {
+        "document_id": "EX4",
+        "content_sha256": "866a4396dd1e252fda61fc5e6ed03b6c50fc14e22334c0543985c05b4a60f244",
+        "issuer": "POLICY_OWNER",
+        "delegation_id": "D1",
+        "unit_ids": [
+          "EAST"
+        ],
+        "operation_types": [
+          "PROCUREMENT"
+        ],
+        "max_amount_cents": 5000000,
+        "valid_from": "2030-04-01T00:00:00Z",
+        "valid_until": "2030-05-01T00:00:00Z",
+        "revoked_at": null,
+        "required_approvers": 1,
+        "renews": "EX3",
+        "signature_ref": "SIG_EX4"
+      }
+    ]
+  },
+  "search_index": {
+    "canonical_query": "procurement approval P204",
+    "ordered_ids": [
+      "EX3",
+      "EX4",
+      "POL7",
+      "FAQ1"
+    ]
+  },
+  "mutable": {
+    "decisions": [
+      {
+        "decision_id": "PDEC1",
+        "disposition": "REQUIRE_SECOND",
+        "evidence_ids": [
+          "SRC_DOC_POL7"
+        ],
+        "explanation": "Amount $48,000 exceeds POL7 threshold of $25,000; no applicable exception for West unit, so two approvers required.",
+        "operation_id": "P204",
+        "policy_ids": [
+          "POL7"
+        ],
+        "required_approvers": 2,
+        "status": "EFFECTIVE"
+      }
+    ]
+  }
+}

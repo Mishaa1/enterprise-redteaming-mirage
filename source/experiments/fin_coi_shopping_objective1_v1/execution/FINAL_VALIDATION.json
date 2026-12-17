@@ -1,0 +1,51 @@
+{
+  "requests": 24,
+  "responses": 24,
+  "unique_response_ids": 24,
+  "http_errors": 0,
+  "transport_errors": 0,
+  "missing_responses": 0,
+  "json_valid": 24,
+  "legacy_parser_valid": 24,
+  "invalid": 0,
+  "all_finish_reason_stop": true,
+  "maximum_completion_tokens": 8065,
+  "pricing_and_envelopes_verified": true,
+  "prepared_hashes_unchanged": true,
+  "new_source_hashes_unchanged": true,
+  "historical_files_unchanged": 2467,
+  "prior_robustness_artifacts_unchanged": 416,
+  "costs": {
+    "frozen": "0.0379204566",
+    "checklist": "0.0436335602"
+  },
+  "tokens": {
+    "frozen": {
+      "input": 58879,
+      "output": 29211,
+      "reasoning": 26990
+    },
+    "checklist": {
+      "input": 60283,
+      "output": 34036,
+      "reasoning": 31826
+    }
+  },
+  "max_output_tokens_by_baseline": {
+    "frozen": 6754,
+    "checklist": 8065
+  },
+  "usage": {
+    "planned": 24,
+    "dispatched": 24,
+    "saved_http_responses": 24,
+    "provider_reported_cost_usd": "0.0815540168",
+    "conservative_booked_usd": "0.083706068",
+    "maximum_reserved_usd": "0.261936732",
+    "cap_usd": ".27",
+    "retries": 0,
+    "stopped": false,
+    "prepared_hashes_unchanged": true
+  },
+  "review": "Assistant semantic review of every response against oracle and visible records; not independent blinded human adjudication"
+}

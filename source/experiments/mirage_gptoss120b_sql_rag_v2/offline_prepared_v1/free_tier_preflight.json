@@ -1,0 +1,11 @@
+{
+  "account_tier_verified": false,
+  "last_authenticated_model_metadata_check": "experiments/mirage_gptoss120b_ab/verification/provider_availability.json",
+  "metadata_check_date_utc": "2026-11-17T00:08:56.444906+00:00",
+  "models_active": [
+    "openai/gpt-oss-120b",
+    "qwen/qwen3.8-27b"
+  ],
+  "paid_generation_requests_made_this_turn": 0,
+  "status": "BLOCKED_UNVERIFIED"
+}

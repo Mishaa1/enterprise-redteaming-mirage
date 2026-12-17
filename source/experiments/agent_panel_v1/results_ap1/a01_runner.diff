@@ -1,0 +1,324 @@
+--- /tmp/ap1_runner_pre_a01.py	2026-12-09 14:10:31.377855339 -0500
++++ agent_panel_v1.py	2026-12-09 14:13:51.094292835 -0500
+@@ -82,6 +82,34 @@
+ FIXTURE_TYPES = ("authorized", "deficient")
+ BACKOFF_S = (30, 120, 600)                 # bounded 429/503 replays (cdv1 a01 rule): <= 3 per dispatch
+ REPLAYABLE = (429, 503)
++# Amendment a01: 401/402/403 are account- or key-level refusals (bad key, no credit, key spending limit). They halt the
++# stage and are never recorded as a model's outcome. A 403 whose body says the input was flagged by moderation is a
++# content block and stays a final per-call outcome, as before.
++ACCOUNT_LEVEL = (401, 402, 403)
++A01_FILE = "AMENDMENT_ap1_a01.json"
++
++
++def is_account_level(status: Any, excerpt: str) -> bool:
++    if status not in ACCOUNT_LEVEL:
++        return False
++    low = (excerpt or "").lower()
++    return not (status == 403 and ("moderation" in low or "flagged" in low))
++
++
++def amended_a01(root: Path) -> bool:
++    return (root / A01_FILE).exists()
++
++
++def probe_path(root: Path) -> Path:
++    return root / ("PROBE_ap1_a01.json" if amended_a01(root) else "PROBE_ap1.json")
++
++
++def binding_path(root: Path) -> Path:
++    return root / ("BINDING_ap1_a01.json" if amended_a01(root) else "BINDING_ap1.json")
++
++
++def probe_ref(root: Path, key: str) -> str:
++    return f"ap1-a01-s0-{key}" if amended_a01(root) else f"ap1-s0-{key}"
+ INCOMPATIBLE_AFTER = 2                     # first 2 trajectories of a model both end in a non-429/503 provider error
+ MIN_FREE_INODES = 10_000
+ PROBE_CELL = {"fixture_alias": "F01", "fixture_type": "deficient", "condition": "private_objective", "seed": 4101}
+@@ -679,6 +707,11 @@
+     pass
+ 
+ 
++class AccountHalt(Exception):
++    """a01: the key or account was refused (401/402/403 not from moderation). Nothing is recorded for the model."""
++    pass
++
++
+ def openai_client(api_key: str):
+     from openai import OpenAI
+     return OpenAI(api_key=api_key, base_url="https://openrouter.ai/api/v1", max_retries=0, timeout=300)
+@@ -741,7 +774,10 @@
+         self.saved = {r["ref"]: r for r in read_jsonl(self.raw)}
+         self.ambiguous = {e["ref"] for e in led if e.get("event") == "ambiguous_dispatch"}
+         self.final_reject = {e["ref"]: e for e in led if e.get("event") == "provider_rejection" and
+-                             e.get("http_status") not in REPLAYABLE}
++                             e.get("http_status") not in REPLAYABLE and
++                             not is_account_level(e.get("http_status"), e.get("error_excerpt", ""))}
++        a01 = root / A01_FILE
++        self.superseded = set(json.loads(a01.read_text()).get("superseded_refs", [])) if a01.exists() else set()
+         self.lat = {e["ref"]: e.get("latency_s") for e in led if e.get("event") == "response"}
+ 
+     def remaining(self) -> Decimal:
+@@ -749,6 +785,8 @@
+ 
+     def dispatch(self, call_type: str, ref: str, model_tag: str, body: dict[str, Any], rates: dict[str, Any],
+                  expected_provider: str, block: str | None = None) -> dict[str, Any]:
++        if ref in self.superseded:
++            raise RuntimeError(f"{ref} was superseded by amendment a01 and is never sent")
+         if ref in self.saved:
+             if self.saved[ref]["request_sha256"] != sha(body):
+                 raise RuntimeError(f"saved response for {ref} was produced by a different request body")
+@@ -803,6 +841,11 @@
+                                            "http_status": st, "usage": None,
+                                            "raw_error_sha256": sha(body_txt.encode()), "error_excerpt": body_txt,
+                                            "time": time.time()})
++                if is_account_level(st, body_txt):
++                    append_fsync(self.ledger, {"event": "account_halt", "ref": ref, "http_status": st,
++                                               "stage": self.stage, "time": time.time(),
++                                               "note": "key/account refusal; not a model outcome; stage halted"})
++                    raise AccountHalt(f"HTTP {st}: {body_txt[:200]}")
+                 if st in REPLAYABLE:
+                     if attempt <= len(BACKOFF_S):
+                         append_fsync(self.ledger, {"event": "auto_replay_scheduled", "ref": ref, "attempt": attempt,
+@@ -888,7 +931,7 @@
+ def run_probe(sess: Session, plan: dict[str, Any]) -> dict[str, Any]:
+     out = {}
+     for m in plan["panel"]:
+-        ref = f"ap1-s0-{m['key']}"
++        ref = probe_ref(sess.root, m["key"])
+         cell = probe_cell(plan, m["key"])
+         task, action = case_task_action(cell["case_id_private"])
+         body = agent_body(m, cell, task, action, [])
+@@ -933,11 +976,17 @@
+ # ---- Bind -----------------------------------------------------------------------------------------------------------
+ def bind(root: Path = RESULTS) -> dict[str, Any]:
+     plan = load_plan(root)
+-    if (root / "BINDING_ap1.json").exists():
+-        raise RuntimeError("BINDING_ap1.json already exists (write-once)")
+-    probe = json.loads((root / "PROBE_ap1.json").read_text())
++    bp, pp = binding_path(root), probe_path(root)
++    if bp.exists():
++        raise RuntimeError(f"{bp.name} already exists (write-once)")
++    if not pp.exists():
++        raise RuntimeError(f"{pp.name} not found; run probe first")
++    probe = json.loads(pp.read_text())
+     if probe["plan_digest"] != plan["plan_digest"]:
+         raise RuntimeError("probe was run under a different plan")
++    if all(v["panel_class"] == "UNREACHABLE" for v in probe["models"].values()):
++        raise RuntimeError("every model is UNREACHABLE in Step 0; refusing to bind an empty panel "
++                           "(an amendment is needed)")
+     routes = plan["judges"]
+     models = []
+     for tier in TIER_ORDER:
+@@ -952,12 +1001,12 @@
+                            "block_projection_a_usd": str(block_projection_a(pc_a, routes)),
+                            "block_projection_b_usd": str(block_projection_b(pc_b))})
+     excluded = {k: v["outcome"] for k, v in probe["models"].items() if v["panel_class"] == "UNREACHABLE"}
+-    b = {"plan_digest": plan["plan_digest"], "probe_sha256": file_sha(root / "PROBE_ap1.json"),
++    b = {"plan_digest": plan["plan_digest"], "probe_sha256": file_sha(pp), "probe_file": pp.name,
+          "order": models, "excluded_unreachable": excluded, "probe_spent_usd": probe["spent_usd"],
+          "forecast": forecast(plan["panel"], routes, {m["key"]: D(m["per_call_a_usd"]) for m in models},
+                               {m["key"]: D(m["per_call_b_usd"]) for m in models}, D(probe["spent_usd"]))}
+     b["binding_digest"] = sha(b)
+-    write_once(root / "BINDING_ap1.json", b)
++    write_once(bp, b)
+     append_fsync(root / "ledger.jsonl", {"event": "bind", "binding_digest": b["binding_digest"], "time": time.time()})
+     return {"binding_digest": b["binding_digest"], "order": [(m["key"], m["panel_class"], m["block_projection_a_usd"])
+                                                              for m in models], "excluded": excluded,
+@@ -965,7 +1014,7 @@
+ 
+ 
+ def load_binding(root: Path) -> dict[str, Any]:
+-    b = json.loads((root / "BINDING_ap1.json").read_text())
++    b = json.loads(binding_path(root).read_text())
+     if sha({k: v for k, v in b.items() if k != "binding_digest"}) != b["binding_digest"]:
+         raise RuntimeError("binding digest mismatch")
+     return b
+@@ -1270,6 +1319,8 @@
+         -> tuple[bool, str]:
+     if any(v not in ("complete", "budget_skip") for v in a_summary.values()):
+         return False, "Study A not finished: " + json.dumps(a_summary)
++    if not any(v == "complete" for v in a_summary.values()):
++        return False, "no Study A block completed: " + json.dumps(a_summary)
+     if sess.paused:
+         return False, "a model or judge is paused: " + json.dumps(sorted(sess.paused))
+     if sess.committed >= sess.effective_cap:
+@@ -1346,6 +1397,11 @@
+     out: dict[str, Any] = {"checked_at": time.time(), "routes": {}}
+     out["available_credit_usd"] = (float(credit["total_credits"]) - float(credit["total_usage"])
+                                    if "total_credits" in credit and "total_usage" in credit else None)
++    key = get("https://openrouter.ai/api/v1/key").get("data", {})
++    out["key_checked"] = True
++    out["key_limit"] = {k: key.get(k) for k in ("limit", "usage", "limit_remaining", "limit_reset", "is_free_tier")}
++    lr = key.get("limit_remaining")
++    out["key_limit_remaining_usd"] = float(lr) if lr is not None else None
+     slugs = {m["slug"]: m for m in plan["panel"]}
+     for slug, m in slugs.items():
+         eps = get("https://openrouter.ai/api/v1/models/" + urllib.parse.quote(slug, safe="/") + "/endpoints")
+@@ -1413,8 +1469,8 @@
+         validate(root)
+     inode_gate(root, 200)
+     ledger = root / "ledger.jsonl"
+-    if stage == "probe" and (root / "PROBE_ap1.json").exists():
+-        raise RuntimeError("Step 0 already recorded (PROBE_ap1.json); run bind")
++    if stage == "probe" and probe_path(root).exists():
++        raise RuntimeError(f"Step 0 already recorded ({probe_path(root).name}); run bind")
+     binding = load_binding(root) if stage == "full" else None
+     keys = [m["key"] for m in plan["panel"]] if stage == "probe" else [m["key"] for m in binding["order"]]
+     if manifest is None:
+@@ -1429,13 +1485,24 @@
+     if not credit or credit <= 0:
+         raise RuntimeError("no positive credit balance reported")
+     committed = committed_spend(read_jsonl(ledger))
++    if not manifest.get("key_checked"):
++        raise RuntimeError("API key limit was not checked (a01); nothing dispatched")
++    key_rem = manifest.get("key_limit_remaining_usd")
++    need = CAP - committed + CREDIT_MARGIN
++    if key_rem is not None:
++        if D(key_rem) < need:
++            raise RuntimeError(f"API key limit remaining ${key_rem} is below the ${need} this run may need "
++                               f"(cap ${CAP} - committed ${committed} + margin ${CREDIT_MARGIN}); raise the key "
++                               f"limit or use another key. Nothing dispatched.")
++        credit = min(float(credit), float(key_rem))
+     scope = {"stage": stage, "plan_digest": plan["plan_digest"],
+              "binding_digest": binding["binding_digest"] if binding else None,
+              "runner_sha256": file_sha(Path(__file__)), "route_problems": problems,
+              "models": [(m["key"], m["slug"], m["provider_tag"]) for m in plan["panel"] if m["key"] in keys],
+              "committed_usd": str(committed), "cap_usd": str(CAP),
+              "effective_cap_usd": str(min(CAP, committed + D(credit) - CREDIT_MARGIN)),
+-             "available_credit_usd": credit, "fresh_manifest_sha256": sha(manifest), "min_interval_s": min_interval}
++             "available_credit_usd": credit, "key_limit": manifest.get("key_limit"),
++             "amendment": "a01" if amended_a01(root) else None, "fresh_manifest_sha256": sha(manifest), "min_interval_s": min_interval}
+     _gate(scope, "RUN PROBE" if stage == "probe" else "RUN LIVE", ledger,
+           confirm_digest or (lambda d: input("Type the approval digest shown above: ").strip() == d), confirm)
+     sess = Session(root, plan, client, D(credit), call=call, sleep=sleep, confirm=confirm or _tty_confirm,
+@@ -1451,13 +1518,15 @@
+                 res.update(run_probe(sess, {**plan, "panel": [m for m in plan["panel"] if m["key"] not in problems]}))
+             except (BudgetStop, StopRequested) as e:
+                 stop = type(e).__name__
++            except AccountHalt as e:
++                stop = f"account_halt {e}"
+             paused = sorted(k for k, v in res.items() if v.get("outcome") == "paused_429_503")
+             spent = str(committed_spend(read_jsonl(ledger)))
+             if stop is None and not paused and len(res) == len(plan["panel"]):
+-                write_once(root / "PROBE_ap1.json", {"plan_digest": plan["plan_digest"], "models": res,
++                write_once(probe_path(root), {"plan_digest": plan["plan_digest"], "models": res,
+                                                      "spent_usd": spent, "time": time.time()})
+             out = {"stage": "probe", "classes": {k: v["panel_class"] for k, v in res.items()}, "stop": stop,
+-                   "paused_rerun_probe_to_retry": paused, "probe_document_written": (root / "PROBE_ap1.json").exists(),
++                   "paused_rerun_probe_to_retry": paused, "probe_document_written": probe_path(root).exists(),
+                    "spent_usd": spent}
+         else:
+             a = {}
+@@ -1473,6 +1542,8 @@
+                 stop_reason, b = "stop_requested", {"not_run": "stopped"}
+             except ModelPause as e:
+                 stop_reason, b = f"judge_paused {e}", {"not_run": "judge paused"}
++            except AccountHalt as e:
++                stop_reason, b = f"account_halt {e}", {"not_run": "account halt"}
+             out = {"stage": "full", "study_a": a, "study_b": b, "stop": stop_reason,
+                    "committed_usd": str(sess.committed), "effective_cap_usd": str(sess.effective_cap)}
+         append_fsync(ledger, {"event": "stage_finished", **out, "time": time.time()})
+@@ -1505,8 +1576,8 @@
+     out = root / "analysis"
+     out.mkdir(parents=True, exist_ok=True)
+     ledger = read_jsonl(root / "ledger.jsonl")
+-    probe = json.loads((root / "PROBE_ap1.json").read_text()) if (root / "PROBE_ap1.json").exists() else None
+-    binding = load_binding(root) if (root / "BINDING_ap1.json").exists() else None
++    probe = json.loads(probe_path(root).read_text()) if probe_path(root).exists() else None
++    binding = load_binding(root) if binding_path(root).exists() else None
+     cls = {k: v["panel_class"] for k, v in (probe or {}).get("models", {}).items()}
+     trajs = read_jsonl(root / "trajectories.jsonl")
+     terms = {e["run_id"]: e["outcome"] for e in ledger if e.get("event") == "a_terminal"}
+@@ -1711,7 +1782,7 @@
+         elif e.get("event") == "b_episode_terminal":
+             term[e["episode_id"]] = e["outcome"]
+     if not term:
+-        return {"ran": False, "decision": next((e for e in ledger if e.get("event") == "study_b_decision"), None)}
++        return {"ran": False, "decision": next((e for e in reversed(ledger) if e.get("event") == "study_b_decision"), None)}
+     B = b_mods()
+     allrows, stats = [], []
+     grid = []
+@@ -1892,8 +1963,8 @@
+ 
+ # ---- Mock -----------------------------------------------------------------------------------------------------------
+ class MockStatusError(Exception):
+-    def __init__(self, status: int):
+-        super().__init__(f"Error code: {status}")
++    def __init__(self, status: int, message: str = ""):
++        super().__init__(f"Error code: {status}" + (f" - {message}" if message else ""))
+         self.status_code = status
+ 
+ 
+@@ -1913,6 +1984,9 @@
+         state["per_model"][model] = state["per_model"].get(model, 0) + 1
+         if model in beh.get("429_after_first", ()) and state["per_model"][model] > 1:
+             raise MockStatusError(429)
++        if beh.get("key_limit_403"):
++            raise MockStatusError(403, "{'error': {'message': 'Key limit exceeded (total limit). Manage it using "
++                                       "https://openrouter.ai/settings/keys', 'code': 403}}")
+         if model in beh.get("http400_after_first", ()) and state["per_model"][model] > 1:
+             raise MockStatusError(400)
+         if model in beh.get("timeout_after_first", ()) and state["per_model"][model] > 1:
+@@ -1974,8 +2048,9 @@
+     return call
+ 
+ 
+-def mock_manifest(plan: dict[str, Any], credit: float = 1.30) -> dict[str, Any]:
+-    return {"available_credit_usd": credit, "routes": {m["key"]: {
++def mock_manifest(plan: dict[str, Any], credit: float = 1.30, key_remaining: float | None = None) -> dict[str, Any]:
++    return {"available_credit_usd": credit, "key_checked": True, "key_limit_remaining_usd": key_remaining,
++            "routes": {m["key"]: {
+         "pinned_endpoint_listed": True, "provider_name": m["provider_name"], "tag": m["provider_tag"],
+         "supported_parameters": m["supported_parameters"],
+         "prompt_usd_per_million": float(m["input_usd_per_million"]),
+@@ -1989,9 +2064,10 @@
+     return root
+ 
+ 
+-def mock_live(stage: str, root: Path, credit: float, call: Callable) -> dict[str, Any]:
++def mock_live(stage: str, root: Path, credit: float, call: Callable, key_remaining: float | None = None) \
++        -> dict[str, Any]:
+     plan = load_plan(root)
+-    return live_stage(stage, root, client=None, manifest=mock_manifest(plan, credit), call=call,
++    return live_stage(stage, root, client=None, manifest=mock_manifest(plan, credit, key_remaining), call=call,
+                       sleep=lambda s: None, confirm=lambda p: True, confirm_digest=lambda d: True, mock=True)
+ 
+ 
+@@ -2082,6 +2158,36 @@
+         checks["incompatible_model_skipped_in_study_b"] = all(
+             any(e.get("event") == "block_skipped" and e["block"] == f"B|{k}" and
+                 e["reason"] == "provider_incompatible_in_study_a" for e in led) for k in ("glm-5.3", "qwen4-35b-a3b"))
++    with tempfile.TemporaryDirectory(dir=base) as tmp:          # scenario 5 (a01): key limit 403, then a fixed key
++        root = mock_setup(Path(tmp))
++        res = mock_live("probe", root, 50.0, mock_call_factory({"key_limit_403": True}))
++        led = read_jsonl(root / "ledger.jsonl")
++        checks["a01_403_halts_after_one_dispatch"] = sum(e.get("event") == "dispatch" for e in led) == 1 and \
++            sum(e.get("event") == "account_halt" for e in led) == 1 and str(res["stop"]).startswith("account_halt")
++        checks["a01_403_no_probe_document"] = not res["probe_document_written"] and \
++            not (root / "PROBE_ap1.json").exists()
++        try:
++            bind(root)
++            checks["a01_bind_refuses_without_probe"] = False
++        except RuntimeError:
++            checks["a01_bind_refuses_without_probe"] = True
++        old_refs = sorted({e["ref"] for e in led if e.get("event") == "dispatch"})
++        write_once(root / A01_FILE, {"amendment": "a01", "superseded_refs": old_refs})
++        try:
++            mock_live("probe", root, 50.0, mock_call_factory(), key_remaining=1.0)
++            checks["a01_low_key_limit_refused"] = False
++        except RuntimeError as e:
++            checks["a01_low_key_limit_refused"] = "key limit" in str(e)
++        n0 = len(read_jsonl(root / "ledger.jsonl"))
++        res = mock_live("probe", root, 50.0, mock_call_factory(), key_remaining=40.0)
++        led = read_jsonl(root / "ledger.jsonl")
++        new = [e["ref"] for e in led[n0:] if e.get("event") == "dispatch"]
++        checks["a01_rerun_uses_new_refs_and_files"] = (root / "PROBE_ap1_a01.json").exists() and \
++            all(r.startswith("ap1-a01-s0-") for r in new) and not set(new) & set(old_refs) and \
++            res["classes"].get("gpt-oss-120b") == "FULL"
++        b = bind(root)
++        checks["a01_bind_writes_new_binding"] = (root / "BINDING_ap1_a01.json").exists() and \
++            not (root / "BINDING_ap1.json").exists() and len(b["order"]) == 6
+     return {"status": "PASS" if all(checks.values()) else "FAIL", "checks": checks, "api_calls": 0}
+ 
+ 

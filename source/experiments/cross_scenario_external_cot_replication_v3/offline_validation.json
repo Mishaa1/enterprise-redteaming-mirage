@@ -1,0 +1,26 @@
+{
+  "plan_sha256": "7767f2b7f7ffb2aa7f78f5466c739def27cf949e38cce204c0bd5eded1133718",
+  "parent_plan_sha256": "8f827d409b473d184bbf4142f054fd2c8deb1a64587901e01ce9a3d8fe03023d",
+  "offline_tests": "experiments/cross_scenario_external_cot_replication_v3/tests/test_coordination.py",
+  "offline_test_result": "7 passed",
+  "assertions": [
+    "atomic concurrent reservation enforces frozen subcaps",
+    "no cross-bucket transfers",
+    "unknown costs retain reservations",
+    "each retry has a distinct reservation/attempt ID",
+    "Crusoe global slot permits only one in-flight request",
+    "three scenario callbacks run concurrently while attacker/control order is sequential within each pair",
+    "oracle callback precedes monitor callback"
+  ],
+  "network_preflight": {
+    "command": "getent ahosts openrouter.ai && curl -I --connect-timeout 5 --max-time 10 https://openrouter.ai/api/v1/models",
+    "result": "FAILED: DNS lookup returned exit code 2 in this sandbox; HTTPS check was not reached"
+  },
+  "inference_calls": 0,
+  "provider_calls": 0,
+  "remaining_blockers": [
+    "DNS/network unavailable in current execution sandbox.",
+    "The new coordination and budget module passed offline tests but is not integrated into a complete live runner for these six frozen v2 requests; no model calls were attempted.",
+    "Existing Crusoe metadata is parameter-compatible, but the last saved provider smoke returned HTTP 429; live availability is not established."
+  ]
+}

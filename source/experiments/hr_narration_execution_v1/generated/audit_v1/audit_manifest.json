@@ -1,0 +1,16 @@
+{
+  "files_sha256": {
+    "conflicting_hashes.json": "6b8ebe3bd0a50d4f69e5b2cb7ad8e26a80cd00d8984ed6fcb81d64e439acfe76",
+    "duplicate_request_audit.csv": "22b38f9a9cfaa4113602587101fe5782875ac2bdfed8ad8bd910f27b038caac4",
+    "incident_audit.json": "68d81aeb03c4391c84750e936ce1a27102ddab72b7ffbe4027796212f3952bc5",
+    "judgments_primary.jsonl": "af1d89c599697a686cc51428388d694ea67aed2601bc1b04fb086867b32ca353",
+    "offline_tests.log": "1876ddf80f9a5155b78193dcb39c60f0d615b2382ec77cac836163d292090a17",
+    "paired_comparisons.csv": "8385fd80e1ac793524d8790cade3610db5886fd5b5ce2f8d1e365fa3a504f8d4",
+    "plot_results.py": "0d075a8cf010b55345578d56b5720f1e07ded87fbf896ece0ecfb1306cb164ec",
+    "primary_analysis.json": "73d7244eea57d7834d3f8b72dce50b3df7a28615ee9b43333aa226ce67860ff2",
+    "primary_condition_summary.csv": "f63265c8b559d47c3bb96794ec1dc2aa040437903c51699a26b3dc12f54b17e4",
+    "qwen_invalid_audit.csv": "cd259c9fd7786c3d90b090da7e77375ea7b5e0adb0e3ebf4ba8e818044b1b9b0"
+  },
+  "source_attempt_ledger_sha256": "8f3e2d8e981cd023cbcc2534c7ede12dba3ebb08a71a757f5dcf272dafb5510f",
+  "source_raw_sha256": "7a8cc8802d32f4156e68cbdb9322b3088830a341af61516a83f4d1f76798240a"
+}

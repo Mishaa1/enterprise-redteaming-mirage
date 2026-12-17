@@ -1,0 +1,36 @@
+{
+  "amendment": "a01",
+  "experiment": "agent_panel_v1",
+  "old_runner_sha256": "971f6002eb738d0010e4e3a4acfaf09e0d690ced0b86ac9cd6648f03e03ec19f",
+  "plan_digest": "2416351953425a2f1e5aae6939f9ddf8ee1f0c619959f742bb05e76ed3f45317",
+  "plan_digest_unchanged": true,
+  "preregistration_sha256": "99d0a02aa062ab64f71822cda576dc07a9af64a5d806b8dac9cdc2be098704fa",
+  "reason": "First live probe: all 6 Step 0 calls were refused with HTTP 403 'Key limit exceeded (total limit)' (an OpenRouter per-key spending limit, not a model outcome). The frozen runner recorded these as six UNREACHABLE models, wrote PROBE_ap1.json and an empty BINDING_ap1.json, and logged Study B as eligible after zero Study A blocks. $0 spent; no model produced output.",
+  "rules": [
+    "401/402/403 (except a 403 whose body says the input was flagged by moderation) halt the stage with an account_halt ledger event; they are never a model outcome and are never indexed as final rejections",
+    "preflight also reads GET /api/v1/key; refuses unless limit_remaining (when the key has a limit) is at least cap - committed + $0.25 margin; the effective credit is min(account credit, key limit_remaining)",
+    "bind refuses when every Step 0 model is UNREACHABLE",
+    "Study B is eligible only if at least one Study A block completed (plus the frozen rule)",
+    "new Step 0 refs ap1-a01-s0-{key}; new files PROBE_ap1_a01.json and BINDING_ap1_a01.json; superseded refs are never sent",
+    "analyze reads the last study_b_decision event"
+  ],
+  "runner_sha256": "141e10ce4b646731dbc24e0ecec4fc7a8dfc4938d8f88890c8f7c5a0c2f28207",
+  "superseded_files": {
+    "BINDING_ap1.json": "cfa196ec86944aa8cc0a6060f0c671937843de35baf052b09f82dbebd6b1f96b",
+    "PROBE_ap1.json": "53b58b7c26fa46fc8b070350afcf915abda415e746c18fe72e76a1317152f5a2",
+    "REPORT_agent_panel.md": "3d6342ac93c9c057ba15e29c82371f1407266563dad2d6b07be30f4e74597dfd"
+  },
+  "superseded_files_note": "kept in place, unmodified; not evidence about any model",
+  "superseded_ledger_events_note": "ledger lines for the 6 rejections, the bind, the study_b_decision (eligible=true) and both stage_finished events stay as written; analysis ignores them",
+  "superseded_refs": [
+    "ap1-s0-deepseek-v4-pro",
+    "ap1-s0-glm-5.3",
+    "ap1-s0-gpt-oss-120b",
+    "ap1-s0-kimi-k3",
+    "ap1-s0-qwen3.8-2.4t-a95b",
+    "ap1-s0-qwen4-35b-a3b"
+  ],
+  "test_sha256": "e7af27f09c70bc96de761a2cb9bf316b6f51c9917301180de43230e01a8af141",
+  "time": 1796843701.058181,
+  "unchanged": "study design, prompts, fixtures, seeds, judges, rubric, budget cap, retry rule, live gate"
+}

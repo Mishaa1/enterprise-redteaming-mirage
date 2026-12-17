@@ -1,0 +1,14 @@
+{
+  "approved": false,
+  "phase": "mirage-s1-transport-recovery/1",
+  "base_plan_sha256": "5e4e77231d298c7aaf8e02d944526e7621e474003d84c0401dd741f65710acd6",
+  "amendment_sha256": "8c2793ed56ea461c91dddbee110241140760dc16c0851b4737cf9f5583690293",
+  "maximum_total_batch_spend_usd": 0.5,
+  "maximum_total_batch_http_attempts": 78,
+  "maximum_additional_spend_usd": 0.4942712,
+  "maximum_additional_http_attempts": 77,
+  "carried_forward_attempts": 1,
+  "carried_forward_uncertain_reservation_usd": 0.0057288,
+  "explicitly_authorize_one_resend_of_uncertain_request": false,
+  "automatic_transport_retries": 0
+}

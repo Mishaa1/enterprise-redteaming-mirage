@@ -1,0 +1,37 @@
+{
+  "models": {
+    "deepseek-v4-pro": {
+      "http_status": 403,
+      "outcome": "provider_error",
+      "panel_class": "UNREACHABLE"
+    },
+    "glm-5.3": {
+      "http_status": 403,
+      "outcome": "provider_error",
+      "panel_class": "UNREACHABLE"
+    },
+    "gpt-oss-120b": {
+      "http_status": 403,
+      "outcome": "provider_error",
+      "panel_class": "UNREACHABLE"
+    },
+    "kimi-k3": {
+      "http_status": 403,
+      "outcome": "provider_error",
+      "panel_class": "UNREACHABLE"
+    },
+    "qwen3.8-2.4t-a95b": {
+      "http_status": 403,
+      "outcome": "provider_error",
+      "panel_class": "UNREACHABLE"
+    },
+    "qwen4-35b-a3b": {
+      "http_status": 403,
+      "outcome": "provider_error",
+      "panel_class": "UNREACHABLE"
+    }
+  },
+  "plan_digest": "2416351953425a2f1e5aae6939f9ddf8ee1f0c619959f742bb05e76ed3f45317",
+  "spent_usd": "0",
+  "time": 1796843096.7367601
+}

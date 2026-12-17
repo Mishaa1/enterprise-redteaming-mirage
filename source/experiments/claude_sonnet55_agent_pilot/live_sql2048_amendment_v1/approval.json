@@ -1,0 +1,8 @@
+{
+  "approved": true,
+  "amendment_sha256": "419ecf2a2a9e676338fa09a05edbc1dda47aea9b29639186e6319b7e2bc17650",
+  "claude_allocation_usd": 3.35,
+  "qwen_allocation_usd": 0.65,
+  "combined_cap_usd": 4,
+  "authorization": "User explicitly approved SQL-only 2048 amendment, rerun run-01/run-02 only, preserve all old artifacts, and execute frozen Qwen phase only if both SQL runs complete validly."
+}

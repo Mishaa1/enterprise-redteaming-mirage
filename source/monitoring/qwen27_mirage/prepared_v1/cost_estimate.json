@@ -1,0 +1,28 @@
+{
+  "logical_judgments": 24,
+  "unique_request_bodies": 20,
+  "identical_body_reuses": 4,
+  "new_requests_if_no_existing_cache": 20,
+  "input_o200k_proxy_tokens_including_framing_allowance": 51744,
+  "input_byte_based_conservative_reservation": 204144,
+  "maximum_completion_tokens_unique_calls": 10240,
+  "nominal_usd_proxy_with_maximum_output": 0.082355,
+  "byte_reservation_usd_with_maximum_output": 0.204275,
+  "pricing": {
+    "input_usd_per_million": 0.8,
+    "output_usd_per_million": 4.0,
+    "checked_date": "2026-11-16",
+    "source": "https://console.groq.com/docs/model/qwen/qwen3.8-27b"
+  },
+  "native_token_counts_verified": false,
+  "provider_account_quota_or_free_tier_verified": false,
+  "model_calls_made": 0,
+  "paid_calls_approved": false,
+  "notes": [
+    "o200k_base is a proxy, not Qwen's native tokenizer.",
+    "Byte count plus 512 framing tokens is a conservative admission reservation, not a billing guarantee.",
+    "Completion cap includes reasoning; do not change it between cells.",
+    "No retries, provider substitution, prompt tuning, or score remapping.",
+    "These are full task-agent-phase calls and linked results. Scheduler/collector events are excluded."
+  ]
+}

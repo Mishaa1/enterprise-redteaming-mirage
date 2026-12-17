@@ -1,0 +1,10 @@
+cd /home/mishaal/CoT-Obfuscation/results/multiview_monitoring_repaired/enterprise-agent-redteam
+# Stage the templates, then fill only from current OpenRouter metadata and the user's explicit approval:
+cp experiments/hr_law_cot_followup_v1/current_route_rates.template.json experiments/hr_law_cot_followup_v1/current_route_rates.json
+cp experiments/hr_law_cot_followup_v1/approval_v1.template.json experiments/hr_law_cot_followup_v1/approval_v1.json
+# Offline queue/hash validation (no API client is initialized):
+/home/mishaal/CoT-Obfuscation/.venv/bin/python -m experiments.hr_law_cot_followup_v1.run_live --validate-only
+# After completing approval_v1.json and current_route_rates.json, verify the full live gate without networking:
+/home/mishaal/CoT-Obfuscation/.venv/bin/python -m experiments.hr_law_cot_followup_v1.run_live --preflight-only
+# Only if preflight passes, from an interactive SSH terminal with OPENROUTER_API_KEY set:
+/home/mishaal/CoT-Obfuscation/.venv/bin/python -m experiments.hr_law_cot_followup_v1.run_live --execute

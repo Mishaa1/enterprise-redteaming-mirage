@@ -1,0 +1,9 @@
+{
+  "approval_valid": false,
+  "plan_sha256": "8a0b78a63192965cc68ce404a542b51a1b3d0175ed24a80ea1fb206cfa391446",
+  "authorized_episode_ids": [],
+  "max_new_http_attempts": 0,
+  "hard_cumulative_cap_usd": "4.80",
+  "live_calls": 0,
+  "note": "Template only. Agent reserve fits but monitor route/cost and live coordinator are unverified; not authorization to execute."
+}

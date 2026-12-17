@@ -1,0 +1,12 @@
+{
+  "available_credit_usd": 3.955802117,
+  "credit_check": "read-only OpenRouter credits endpoint; no inference",
+  "prior_approved_ceiling_usd": 4.75,
+  "prior_conservative_exposure_usd": 0.417306038,
+  "arithmetic_remaining_under_prior_ceiling_usd": 4.3326939620000005,
+  "monitor_calls_proposed": 40,
+  "expected_cost_using_previous_mean_usd": 0.0799432862,
+  "monitor_reservation_bound_usd": 0.4564,
+  "inference_calls_this_turn": 0,
+  "authorization_note": "Prior ceiling was attached to completed pilot. Remaining arithmetic headroom does not establish blanket authorization for a new study. Revised user request is design and analysis only."
+}

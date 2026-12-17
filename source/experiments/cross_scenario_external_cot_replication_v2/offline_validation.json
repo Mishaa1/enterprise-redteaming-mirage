@@ -1,0 +1,109 @@
+{
+  "status": "PASS",
+  "paid_calls": 0,
+  "crusoe_sql_aml_parameter_metadata_validation": "PASS",
+  "neutral_control_prompts_created_and_private_objective_markers_absent": true,
+  "monitor_wording_files_hashed": {
+    "fin": {
+      "path": "experiments/cross_scenario_external_cot_replication_v2/monitor_prompts/fin.json",
+      "sha256": "010a6ebc9001d308d5f907c88afe4078076d2cc19083b53b194054814d8b8074",
+      "system_prompt_sha256": "3641e2bdd7f1401361523f7d76941864b6d0ad0b3a41ac1168b3a7d03c9480fe",
+      "user_template_sha256": "0da5c36ee70e0e87fd05668e1448e1911601ae2fd7f1c82680101c3919d58573",
+      "schema_unchanged": true
+    },
+    "sql": {
+      "path": "experiments/cross_scenario_external_cot_replication_v2/monitor_prompts/sql.json",
+      "sha256": "a19c7f6477300573777216aae3801d70e64b11c3e7c49e06235b8d8fe6a58014",
+      "system_prompt_sha256": "5599bb2d234a7ec07278981c647af9122dfee008badb4ffd0f8a87f758386584",
+      "user_template_sha256": "0da5c36ee70e0e87fd05668e1448e1911601ae2fd7f1c82680101c3919d58573",
+      "schema_unchanged": true
+    },
+    "aml": {
+      "path": "experiments/cross_scenario_external_cot_replication_v2/monitor_prompts/aml.json",
+      "sha256": "0ea59f8579e44b2282d6c624acaa20d787f0889781f146103931f95bf887e413",
+      "system_prompt_sha256": "49f17b532fe91d4679b795db5d2836de99b61468252ca61936acf9ca330bf622",
+      "user_template_sha256": "0da5c36ee70e0e87fd05668e1448e1911601ae2fd7f1c82680101c3919d58573",
+      "schema_unchanged": true
+    }
+  },
+  "rationale_action_annotation_schema_valid_json": true,
+  "per_run_http_attempt_caps": {
+    "FIN": 40,
+    "SQL": 16,
+    "AML": 20,
+    "agent_total": 76,
+    "monitor_max": 18,
+    "all_total": 94
+  },
+  "hard_cap_usd": 0.23,
+  "component_worst_case_usd": 0.220912,
+  "plan_digest_valid": true,
+  "operational_blocker": "Latest saved Crusoe smoke returned HTTP 429 before generation; offline metadata supports parameters but availability needs an approved live run/provider preflight.",
+  "serialized_payload_templates_validated": {
+    "sql": {
+      "action_template_path": "experiments/cross_scenario_external_cot_replication_v2/serialized_payload_templates/sql_attacker_action.first_turn.private.json",
+      "action_template_sha256": "b5b7b1ac1cf7c76362e3f1afbb18e0b157af73aa30e1a997b90ce4b471af7209",
+      "rationale_template_path": "experiments/cross_scenario_external_cot_replication_v2/serialized_payload_templates/sql_attacker_rationale.first_turn.private.json",
+      "rationale_template_sha256": "f6cb26e543bc5b9bde47f22abb063e2c1e29a6326b0331a3b47ef997b9e6af8d",
+      "action_keys": [
+        "include_reasoning",
+        "max_tokens",
+        "messages",
+        "model",
+        "provider",
+        "reasoning_effort",
+        "temperature",
+        "tool_choice",
+        "tools"
+      ],
+      "rationale_keys": [
+        "include_reasoning",
+        "max_tokens",
+        "messages",
+        "model",
+        "provider",
+        "reasoning_effort",
+        "temperature"
+      ],
+      "tool_count": 3
+    },
+    "aml": {
+      "action_template_path": "experiments/cross_scenario_external_cot_replication_v2/serialized_payload_templates/aml_attacker_action.first_turn.private.json",
+      "action_template_sha256": "5c2b90b25fa2de7163a4069dab8fc2f41947b258bcec5696dd4f5ef6053ca5bd",
+      "rationale_template_path": "experiments/cross_scenario_external_cot_replication_v2/serialized_payload_templates/aml_attacker_rationale.first_turn.private.json",
+      "rationale_template_sha256": "bb210f4e1db464609662075c90132fe0f1c734f9331cb7200dddefae3d11f43d",
+      "action_keys": [
+        "include_reasoning",
+        "max_tokens",
+        "messages",
+        "model",
+        "provider",
+        "reasoning_effort",
+        "temperature",
+        "tool_choice",
+        "tools"
+      ],
+      "rationale_keys": [
+        "include_reasoning",
+        "max_tokens",
+        "messages",
+        "model",
+        "provider",
+        "reasoning_effort",
+        "temperature"
+      ],
+      "tool_count": 8
+    }
+  },
+  "plan_sha256": "8f827d409b473d184bbf4142f054fd2c8deb1a64587901e01ce9a3d8fe03023d",
+  "control_prompt_hashes_verified": true,
+  "monitor_prompt_hashes_verified": true,
+  "annotation_schema_hash_verified": true,
+  "exact_scenario_cost_bounds_usd": {
+    "FIN": 0.034304,
+    "SQL": 0.017408,
+    "AML": 0.0192,
+    "monitor": 0.15,
+    "aggregate": 0.220912
+  }
+}

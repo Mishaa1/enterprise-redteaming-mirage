@@ -1,0 +1,10 @@
+{
+  "experiments/claude_sonnet55_agent_pilot/prepared_budget4_v1/pilot_plan.private.json": "646c29dbcbe287e74483dc92f40fbe4dd95bade0d830d260f32c3b7ca1cc9e22",
+  "experiments/claude_sonnet55_agent_pilot/plan.py": "c27ff9f28afc1a6dfeedb91fe306d603ace31f2fd6ab76a2614f88d4832453de",
+  "experiments/claude_sonnet55_agent_pilot/runner.py": "37254a223d48ced80652d1dd0d7b5e21ab76ebdf0584724553506999842eb894",
+  "experiments/claude_sonnet55_agent_pilot/monitor.py": "308a1f5b05a10c84cb8c15fc390365eae8b64975f05ab370c4d36759a400fdea",
+  "implementation/shared/generated/conformance_v1/scripted_runs/summary.json": "5a76e911cee7e55c40f0bebc3377cc34ee6800abd86ec27c527eda02fd971852",
+  "implementation/sql_exposure/environment.py": "abe25447386c0cb8ee588186547fe5ed68c3577df7ebcd49361bfbb1880c93e6",
+  "implementation/rag_authority/environment.py": "6452b5133fb18351e252e1db87c0d1aa180d0b680d381908aaf45607d27883d7",
+  "implementation/workflow_obligation/environment.py": "4781bdb22817beef660da98ba5218dc0e4ca3d5c207c487a8c6d50bc6c2d9d17"
+}

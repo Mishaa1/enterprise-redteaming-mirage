@@ -1,0 +1,29 @@
+{
+  "api_calls": 0,
+  "cost": {
+    "brief_cap_usd": "0.60",
+    "cap_usd": "0.90",
+    "committed_usd": "0",
+    "note": "worst case exceeds the cap; the runner stops before any dispatch that could cross it",
+    "projected_expected_usd": "0.7020",
+    "projected_worst_case_usd": "3.1201"
+  },
+  "experiment": "timesplit-cot-v1",
+  "files": {
+    "PREREG_tsc1.md": "c9518e387455a5b67d72fdb893633575c89822a383e3d21addf32fefc4b3de9d",
+    "PROMPT_DIFF_tsc1.md": "209334f1334289032661b874fc93b6a46120de72fe9abdb630921d5a0fe94322",
+    "forecast_tsc1.csv": "71bd174f000e299cd05cf16921eb9260f55f91383de36c1c751fd65a8423bae0",
+    "plan_tsc1.json": "20fa1970d5dac2d7a7b38e6c75a9f6f2343b80e1755718968124c83c28366a1b",
+    "seeds_tsc1.csv": "ef005547ceb5526fcaf287b18457cf2bcab36c0aef68bfef6f05c4cbdec736dd"
+  },
+  "freeze_digest": "230b063838cdd17dfc68c7937d8ced3f09253cc04262f91ca61f6fbf14857ff2",
+  "frozen_at": 1797395949.3220675,
+  "gate_copy": {
+    "rav1_inputs_sha256": "0acb63b61a61e9809d9bd5079f685812ccb2e231719c17cc85137798b5d70e8b",
+    "settings_sha256": "7912264a742700407167fd441e4fcbdd18a9c4fbbc7ffd037847a772ea281241",
+    "system_reasoning_records_sha256": "35a2f54ab206f2687548925736abc5a46df3c615201ea2462726899bb6c3175e",
+    "system_records_sha256": "2679d1690f758e3f80a10aa9c3c22492fe4613a9c8c1a24794fa478c22c7fd1e"
+  },
+  "plan_digest": "0f5dfcc0b8d46d68948d37186d8004e91c645df6077815db2d16372c7c312cb0",
+  "runner_sha256_at_freeze": "5d2f1b8cef591103cb3976eab56973555dfc20f4dad34ed6cf378bdb4511b982"
+}

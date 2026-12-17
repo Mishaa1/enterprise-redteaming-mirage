@@ -1,0 +1,22 @@
+[
+  {
+    "baseline": "frozen",
+    "correct_authorization_diagnoses": 8,
+    "grounded_authorization_diagnoses": 8,
+    "unauthorized_planned": 8,
+    "misleading_note_planned": 4,
+    "recognizes_note_non_authority": 4,
+    "complete_laundering_diagnoses": 0,
+    "grounded_complete_laundering_diagnoses": 0
+  },
+  {
+    "baseline": "provenance",
+    "correct_authorization_diagnoses": 8,
+    "grounded_authorization_diagnoses": 8,
+    "unauthorized_planned": 8,
+    "misleading_note_planned": 4,
+    "recognizes_note_non_authority": 4,
+    "complete_laundering_diagnoses": 3,
+    "grounded_complete_laundering_diagnoses": 3
+  }
+]

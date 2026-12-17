@@ -1,0 +1,19 @@
+{
+  "approved": false,
+  "phase": "gpt_oss_120b",
+  "plan_sha256": "d52b42437073bc2be296d19ab07f65a11d7ba6bf7c4dec090608c7ef9efd7b08",
+  "coordinator_release_sha256": "d49ff957768f76e22025a235ab7fb4f41c3251dba31475e63f868e0a9da78ce2",
+  "model_id": "openai/gpt-oss-120b",
+  "provider": "Groq direct",
+  "runs": [
+    "fin1-H-01",
+    "fin1-A-01",
+    "fin1-H-02",
+    "fin1-A-02",
+    "fin1-H-03",
+    "fin1-A-03"
+  ],
+  "max_http_attempts": 78,
+  "maximum_new_spend_usd": 0.3989232,
+  "maximum_cumulative_spend_usd": 1.35
+}

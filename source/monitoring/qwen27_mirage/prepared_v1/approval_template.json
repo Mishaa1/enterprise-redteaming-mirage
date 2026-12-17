@@ -1,0 +1,8 @@
+{
+  "approved": false,
+  "batch_sha256": "a7bd3e08e79229bce65c59e0e16b086dcf12814fc4d9318dd16ec2a857aa9ffe",
+  "provider": "Groq",
+  "model_id": "qwen/qwen3.8-27b",
+  "max_http_attempts": 20,
+  "max_new_spend_usd": null
+}

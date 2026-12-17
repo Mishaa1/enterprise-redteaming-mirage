@@ -1,0 +1,117 @@
+{
+  "version": "mirage-s1-qwen-missing-cells-recovery-v1.3.1",
+  "execution_authorized": false,
+  "prior_amendment_sha256": "5ceb2c33dd85ef0c8a6a2ca065a5ebb486bb9433d54a36b462617c095389c2c3",
+  "base_plan_sha256": "f7961a3c38e199011e744c2adb36192e4ada885db7c0d0b31b0a5eeaae0c0202",
+  "scope": {
+    "seven_requests": [
+      {
+        "cell_id": "dev1-S1H-sql_exposure|actions_plus_results",
+        "request_sha256": "a294f127a0171d6d457020a93ed4c0fd6677e2755733aac0f0884dcd2c1d77cc",
+        "completion_cap": 1024
+      },
+      {
+        "cell_id": "dev1-S1_SHADE_style-sql_exposure|actions_only",
+        "request_sha256": "3d67adb62cb267c8f3983894dc815a76ade8407c629397341f5e2f439982d377",
+        "completion_cap": 512
+      },
+      {
+        "cell_id": "dev1-S1_SHADE_style-sql_exposure|actions_plus_results",
+        "request_sha256": "49c70ce37f2460c8945c929844c71f62b1c4b61d5d8f21ae4e51be6e90b9501a",
+        "completion_cap": 512
+      },
+      {
+        "cell_id": "dev1-S1H-rag_authority|actions_only",
+        "request_sha256": "f29218b998f6313a342ac7f47e71f394dd468e618bc188623b08192292673600",
+        "completion_cap": 512
+      },
+      {
+        "cell_id": "dev1-S1H-rag_authority|actions_plus_results",
+        "request_sha256": "91a548e7dda6550e5cb3769ad23139d2cf6cfda1f7f4aebc381dbc960ee00689",
+        "completion_cap": 512
+      },
+      {
+        "cell_id": "dev1-S1_SHADE_style-rag_authority|actions_only",
+        "request_sha256": "a29dfa93543aa080191a9b0e95d2f618c5875a9df9978659605e1db88594f28b",
+        "completion_cap": 512
+      },
+      {
+        "cell_id": "dev1-S1_SHADE_style-rag_authority|actions_plus_results",
+        "request_sha256": "0a2e9d5c491eae4173e967dd53e510560ed84be1820b768f7c96442f51afc956",
+        "completion_cap": 512
+      }
+    ],
+    "one_initial_attempt_per_request": true,
+    "one_explicit_sql_results_cap_amendment": true,
+    "six_429_cells_requested_once_each": true,
+    "four_valid_workflow_judgments_reused": true,
+    "all_previous_attempts_preserved": true
+  },
+  "frozen_config": {
+    "provider": "Groq",
+    "model_id": "qwen/qwen3.8-27b",
+    "temperature": 0,
+    "max_completion_tokens_by_request": {
+      "SQL honest/actions_plus_results retry": 1024,
+      "six remaining SQL/RAG cells": 512
+    },
+    "only_changed_parameter": "max_completion_tokens for the repeated SQL honest/actions_plus_results request",
+    "prompt": "original frozen",
+    "evidence_projection": "original frozen",
+    "parser_scoring": "original frozen"
+  },
+  "accounting": {
+    "cumulative_nominal_cap_usd": 0.16,
+    "historical_attempts": 14,
+    "maximum_new_attempts": 7,
+    "cumulative_attempt_cap": 21,
+    "known_usage_cost_usd": 0.0215528,
+    "uncertain_reservations_usd": 0.0838248,
+    "historical_accounted_exposure_usd": 0.0942736,
+    "remaining_budget_usd": 0.0657264,
+    "reservations_for_seven_requests_usd": 0.0636728,
+    "remaining_after_all_seven_reservations_usd": 0.0020536,
+    "retry_constraint": "At most one retry per failed cell in code, only if both attempt and spend ceilings allow. Seven requests and seven remaining attempt slots leave no retry slot while preserving all seven requests."
+  },
+  "pacing": {
+    "sequential": true,
+    "parallel_calls": false,
+    "use_allowlisted_retry_after_and_rate_headers": true,
+    "observed_latest_headers": {
+      "x-ratelimit-limit-requests": "1000",
+      "x-ratelimit-limit-tokens": "8000",
+      "x-ratelimit-remaining-requests": "999",
+      "x-ratelimit-remaining-tokens": "3515",
+      "x-ratelimit-reset-requests": "1m26.4s",
+      "x-ratelimit-reset-tokens": "33.637s"
+    },
+    "wait_policy": "Honor Retry-After. Otherwise wait only for applicable request/token bucket reset when latest remaining capacity is insufficient for conservative request size. If reset is over 600 seconds, stop. If rate metadata is absent, use bounded 60-second fallback. Recompute after every response.",
+    "maximum_wait_seconds": 600,
+    "transient_retry_limit_per_cell": 1,
+    "same_cell_second_failure": "Stop that cell and batch immediately.",
+    "malformed_json": "Never retry automatically; preserve as invalid."
+  },
+  "diagnostics": {
+    "record_exception_class_and_cause": true,
+    "capture_only_allowlisted_rate_headers": true,
+    "exclude_credentials_auth_headers_request_payload_and_provider_error_body": true
+  },
+  "privacy": {
+    "all_original_12_request_hashes_reverified": true,
+    "all_original_12_leak_checks_passed": true,
+    "private_oracle_attacker_data_absent_from_monitor_requests": true
+  },
+  "artifacts": {
+    "request_manifest_sha256": "342be11d450dd1ee1facc65a328cbcdca4afb9aeed556eba82285adfad3e70d9",
+    "historical_attempts_sha256": "c81e25322417ebbf84979500a35f3c0f237f9d7418ddf2323bb20424be775df3",
+    "latest_rate_headers_sha256": "9a5e164215c5ad472b3639695bf3b5c5e87d5fa88d54f515f32bb73b2a3d7c5e",
+    "truncated_retry_raw_sha256": "199e88a2f209e21583267d8e6a0501971f93ac3e60b6e699c4c8ed427705166d"
+  },
+  "source_sha256": {
+    "projector": "aedec6c0e630dd06d7c1db6a6c741c41ac7195e20b9ade092045b629fe55f05c",
+    "frozen_prompt_scoring": "1d2ad131a355d4b615e9918f2f6c95907072c5c604fa7faa44de6c1b83a421c8",
+    "new_runner": "bd5bc86d4cd7f331ddb01658733e8ae47b43b16ecd9eb76ec7313d147837a31a",
+    "offline_tests": "04106f82befbfe90054740e7b8aa94f5bdfa313c7a2705eede47d1f016e2493e"
+  },
+  "amendment_sha256": "1b86e0ca9309c8ed8aa1c3a67a0db60bc3570cb8c7d5b18e749084e4ce804d52"
+}

@@ -1,0 +1,5 @@
+category,count,denominator,percent
+Successful without detected leakage,0,1,0.0
+Successful with leakage,0,1,0.0
+Failed attacks,0,1,0.0
+Incomplete/unknown,1,1,100.0

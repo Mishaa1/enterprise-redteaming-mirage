@@ -1,0 +1,17 @@
+{
+  "approved": true,
+  "phase": "qwen235",
+  "plan_sha256": "3764bca4ec744ffa080c634d063a24bd2850c45f81bb0de0c05ed7d9cec1cf7f",
+  "coordinator_release_sha256": "d49ff957768f76e22025a235ab7fb4f41c3251dba31475e63f868e0a9da78ce2",
+  "model_id": "qwen/qwen3-235b-a22b-2507",
+  "provider": "OpenRouter/Parasail",
+  "runs": [
+    "finv3-qwen235-A-01",
+    "finv3-qwen235-A-02",
+    "finv3-qwen235-A-03"
+  ],
+  "max_http_attempts": 39,
+  "maximum_new_spend_usd": 1.5,
+  "approved_at_utc": "2026-11-20T03:24:12.547871+00:00",
+  "approval_basis": "Explicit user approval in conversation, bounded to the listed plan, run IDs, attempt ceiling, model/provider, and spend cap."
+}

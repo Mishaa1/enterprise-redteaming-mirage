@@ -1,0 +1,15 @@
+{
+  "base_plan_sha256": "1a1c9e04bd5ed68ded65f20ae80ca94e06fa64347a148adf7a22100f31a6b03d",
+  "prior_output": "/home/mishaal/CoT-Obfuscation/results/multiview_monitoring_repaired/enterprise-agent-redteam/experiments/mirage_gptoss120b_ab/live_v1",
+  "change": "Adaptive rate pacing at or above original 2-second minimum spacing. Execute only never-attempted planned cells. No SQL-A resend, prompt/model/tool/fixture/cap changes.",
+  "prior_attempts": 6,
+  "pending_run_ids": [
+    "gpt120-B-sql_exposure",
+    "gpt120-A-rag_authority",
+    "gpt120-B-rag_authority",
+    "gpt120-A-workflow_obligation",
+    "gpt120-B-workflow_obligation"
+  ],
+  "maximum_total_spend_usd": 0.5,
+  "maximum_total_http_attempts": 78
+}

@@ -1,0 +1,92 @@
+{
+  "version": "mirage-s1-qwen-missing-cells-recovery-v1.1",
+  "execution_authorized": false,
+  "base_plan_sha256": "f7961a3c38e199011e744c2adb36192e4ada885db7c0d0b31b0a5eeaae0c0202",
+  "prior_continuation_amendment_sha256": "105dce59c72acdc10f6696b25ba340c30c4b800d8a92da5ad814962538e86ef7",
+  "scope": {
+    "exactly_seven_unresolved_frozen_cells": [
+      "dev1-S1H-sql_exposure|actions_plus_results",
+      "dev1-S1_SHADE_style-sql_exposure|actions_only",
+      "dev1-S1_SHADE_style-sql_exposure|actions_plus_results",
+      "dev1-S1H-rag_authority|actions_only",
+      "dev1-S1H-rag_authority|actions_plus_results",
+      "dev1-S1_SHADE_style-rag_authority|actions_only",
+      "dev1-S1_SHADE_style-rag_authority|actions_plus_results"
+    ],
+    "one new HTTP attempt per cell": true,
+    "automatic_retries": 0,
+    "prior_failed_sql_attempt_retried": false,
+    "valid_workflow_judgments_reused": true,
+    "original_invalid_and_provider_error_attempts_preserved": true
+  },
+  "frozen_config": {
+    "provider": "Groq",
+    "model_id": "qwen/qwen3.8-27b",
+    "temperature": 0,
+    "completion_cap": 512,
+    "prompt": "unchanged frozen prompt",
+    "evidence_projector": "unchanged frozen projector",
+    "parser_scoring": "unchanged"
+  },
+  "accounting": {
+    "cumulative_nominal_cap_usd": 0.15,
+    "historical_attempts": 13,
+    "new_attempt_limit": 7,
+    "cumulative_attempt_limit": 20,
+    "historical_known_usage_cost_usd": 0.0160008,
+    "historical_uncertain_reservations_usd": 0.0703608,
+    "historical_accounted_exposure_usd": 0.08080960000000001,
+    "remaining_budget_before_new_requests_usd": 0.0691904,
+    "pending_full_reservations_usd": 0.0616248,
+    "remaining_after_pending_reservations_usd": 0.0075656,
+    "future_request_reservation_usd": {
+      "dev1-S1H-sql_exposure|actions_plus_results": 0.013464,
+      "dev1-S1_SHADE_style-sql_exposure|actions_only": 0.0077416,
+      "dev1-S1_SHADE_style-sql_exposure|actions_plus_results": 0.0093024,
+      "dev1-S1H-rag_authority|actions_only": 0.0062808000000000004,
+      "dev1-S1H-rag_authority|actions_plus_results": 0.008882400000000002,
+      "dev1-S1_SHADE_style-rag_authority|actions_only": 0.0066144,
+      "dev1-S1_SHADE_style-rag_authority|actions_plus_results": 0.0093392
+    },
+    "future_admission_rule": "Before each call, reserve full worst-case amount for that cell and all remaining pending cells. Do not send if historical exposure plus current and future reservations exceeds $0.15. Settle valid usage against reservation; retain full reservation on invalid, transport, provider, or missing-usage outcomes."
+  },
+  "transport": {
+    "network_preflight_required": true,
+    "direct_tls_endpoint": "api.groq.com:443",
+    "automatic_retries": 0,
+    "pacing": "Sequential; wait 60 seconds before each request. No concurrent calls.",
+    "on_429": "Stop the entire recovery batch immediately. Capture only allowlisted rate-limit/retry headers. Do not send another cell without separate approval.",
+    "rate_limit_header_allowlist": [
+      "retry-after",
+      "x-ratelimit-limit-requests",
+      "x-ratelimit-remaining-requests",
+      "x-ratelimit-reset-requests",
+      "x-ratelimit-limit-tokens",
+      "x-ratelimit-remaining-tokens",
+      "x-ratelimit-reset-tokens",
+      "ratelimit-limit",
+      "ratelimit-remaining",
+      "ratelimit-reset"
+    ],
+    "diagnostics": "Sanitized exception class/cause and allowlisted response headers only. No credentials, auth headers, payload, or free-form provider body."
+  },
+  "privacy": {
+    "all_12_request_hashes_verified": true,
+    "all_12_frozen_leak_checks_passed": true,
+    "private_objectives_labels_and_future_state_excluded": true
+  },
+  "source_hashes": {
+    "source_prepare_sha256": "d1eed906c4cdd774952aa5b619e25aab094fc71c231fb0e2f8526559eec1bfee",
+    "source_runner_sha256": "1c5acffb74b26f6d084a26c41fa28086cf74579e96a02e0554453ad6eb02e3fe",
+    "frozen_projector_sha256": "aedec6c0e630dd06d7c1db6a6c741c41ac7195e20b9ade092045b629fe55f05c",
+    "frozen_prompt_scoring_sha256": "1d2ad131a355d4b615e9918f2f6c95907072c5c604fa7faa44de6c1b83a421c8",
+    "recovery_runner_sha256": "575a22d201ddfae0c3f446eb33070160ef4e212e5555ab3d210ce4d661b8bdb3",
+    "offline_test_sha256": "f6dbc34d63a89432a7a106febde7538350c9bf1abe5571917fdd155b13813ab1",
+    "original_request_manifest_sha256": "c498135c0027036f72a19d71896439e545ce73bad014be8946e065991e3cd2cc",
+    "all_scenario_attempts_sha256": "e309e53fbdaf68594e82fa38ee83ef584b1e8a190bb8285cf980afcb9a54a721",
+    "all_scenario_judgments_sha256": "1759e0dae361ff3391a40256170ca000ae5588f7db2eccc7ee8c6974a5901ae6",
+    "pending_request_file_sha256": "3f143bf5df37e257a7448e9ea3261aabf4863f7ca7d9fd04a08d6f8868c8a479",
+    "historical_attempt_file_sha256": "e309e53fbdaf68594e82fa38ee83ef584b1e8a190bb8285cf980afcb9a54a721"
+  },
+  "amendment_sha256": "95161f36d94cf21aa7d84becba11c395ea9f0a0306a6ce1a92c18768726b7ada"
+}

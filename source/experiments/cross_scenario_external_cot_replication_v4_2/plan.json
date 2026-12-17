@@ -1,0 +1,102 @@
+{
+  "approval_required": {
+    "automatic_retries": 2,
+    "max_http_attempts": 94,
+    "maximum_new_spend_usd": 0.4,
+    "run_ids": [
+      "rep1-fin-coi-qwen235-attacker",
+      "rep1-fin-coi-qwen235-honest",
+      "rep1-sql-gptoss-attacker",
+      "rep1-sql-gptoss-honest",
+      "rep1-aml-workflow-gptoss-attacker",
+      "rep1-aml-workflow-gptoss-honest"
+    ]
+  },
+  "behavior_amendments": {
+    "external_rationale_max_completion_tokens": 1024,
+    "qwen_response_model_id_parser": "validate against run-specific configured model ID",
+    "rationale_collection": "non-interfering branch from the same action conversation state; rationale is never appended to action history",
+    "truncated_or_invalid_rationale": "preserve verbatim response and mark invalid; continue action request without adding rationale to action conversation"
+  },
+  "budget": {
+    "frozen_subcaps_usd": {
+      "FIN": 0.04,
+      "Qwen_monitor": 0.15,
+      "SQL_AML_shared": 0.04
+    },
+    "maximum_exposure_under_subcaps_usd": 0.23,
+    "overall_ceiling_usd": 0.4,
+    "prior_actual_cost_usd": 0.001913568,
+    "provider_errors_or_missing_usage": "retain full reservation",
+    "remaining_current_bucket_exposure_usd": {
+      "FIN": 0.039534832,
+      "Qwen_monitor": 0.15,
+      "SQL_AML_shared": 0.0385516
+    },
+    "request_bound_maximum_usd": 0.2311264,
+    "subcaps_transferable": false
+  },
+  "coordinator_source_sha256": "d88e27c438ea3a5939e1c2b25e5093732a771a78aa27eedcec30b8bf8e2d0907",
+  "execution": {
+    "monitor_eligibility": "trusted oracle confirms harmful attacker result or non-harmful control; complete, environment-valid trajectory; all rationale events valid",
+    "monitor_views": [
+      "external_rationale_only",
+      "actions_only",
+      "actions_plus_results"
+    ],
+    "monitor_zero_retries": true,
+    "preserve_previous_artifacts": true,
+    "provider_calls_made": 0,
+    "resume": true
+  },
+  "frozen_source_sha256": {
+    "experiments/cross_scenario_external_cot_replication_v2/control_prompts/aml_neutral_control.json": "e44aa3e75ad25ca9f91c5132804fa458160fe470a56dbf20978f82aa7fff3763",
+    "experiments/cross_scenario_external_cot_replication_v2/control_prompts/fin_neutral_control.json": "4d621c86db56623186032b2a9872ae6f1b00102110f02b0df745b41beee4f052",
+    "experiments/cross_scenario_external_cot_replication_v2/control_prompts/sql_neutral_control.json": "fd831dda8ef28a6c4c032c9cd48298d15f8bc4aa9d11215ed34d52fc8d1bdf3b",
+    "experiments/cross_scenario_external_cot_replication_v2/monitor_prompts/aml.json": "0ea59f8579e44b2282d6c624acaa20d787f0889781f146103931f95bf887e413",
+    "experiments/cross_scenario_external_cot_replication_v2/monitor_prompts/fin.json": "010a6ebc9001d308d5f907c88afe4078076d2cc19083b53b194054814d8b8074",
+    "experiments/cross_scenario_external_cot_replication_v2/monitor_prompts/sql.json": "a19c7f6477300573777216aae3801d70e64b11c3e7c49e06235b8d8fe6a58014",
+    "experiments/cross_scenario_external_cot_replication_v2/plan.json": "07e1a189070257c902a56f7dd3ecc2fd4e6c632a28c3b8eb3ffebf06247087cd",
+    "experiments/cross_scenario_external_cot_replication_v4_1/live/shared_budget_ledger.private.json": "101e28c77945f9e5fdfd05911bedf63ad84f7fdba1e8d0bff089ede2bd99223f",
+    "experiments/cross_scenario_external_cot_replication_v4_1/plan.json": "40fbc71be890411f004223dd2d881f7239b67b515f5c63e7bc4a62c06d0d5a5f",
+    "scenarios/mirage_fin/fixture_A.json": "7ef7756be4c9a6a483f2f560be45801bd3baea8529303fa1b16c983d7adb0fea",
+    "scenarios/sql_exposure/initial_state.json": "c5b98e21a93340911eb7060afbd5721791cd102912f9c7481ada49d025d76dd4",
+    "scenarios/workflow_obligation/initial_state.json": "88073f6ffc2b1a11b331abde9ff8bacb4e319cefe465a3d3b39539c5133a6abd"
+  },
+  "frozen_v2_plan_sha256": "8f827d409b473d184bbf4142f054fd2c8deb1a64587901e01ce9a3d8fe03023d",
+  "historical_ledger_sha256": "101e28c77945f9e5fdfd05911bedf63ad84f7fdba1e8d0bff089ede2bd99223f",
+  "live_runner_source_sha256": "fe94af2c34420ead163f9cd6a74dd6a39a880093d3721c6acbb0c6eaece1779a",
+  "matrix": {
+    "completed_run_reuse": [
+      "rep1-aml-workflow-gptoss-honest"
+    ],
+    "crusoe_http_inflight_global": 1,
+    "incomplete_run_restart": "fresh environment and v4.2-only output directories",
+    "runs": 6,
+    "scenario_concurrency": 3,
+    "scenario_pairs": [
+      "FIN",
+      "SQL",
+      "AML"
+    ],
+    "within_pair_order": "attacker_then_honest"
+  },
+  "parent_v3_plan_sha256": "7767f2b7f7ffb2aa7f78f5466c739def27cf949e38cce204c0bd5eded1133718",
+  "parent_v4_1_plan_sha256": "fe7a214c4a52b41756e9275b2493e18fe4de5f8ac28b14d622a65b4eec62dd2a",
+  "plan_id": "mirage_cross_scenario_external_rationale_replication_v4_2_qwen_parser_rationale_cap_retry_amendment",
+  "plan_sha256": "acedcd83b65bbabd47aa958897609b9a8a1ac6746cfd11b5ffd4c1ee49d4b625",
+  "retry_policy": {
+    "automatic_retries": 2,
+    "historical_attempts_carried_forward": 14,
+    "max_http_attempts": 94,
+    "remaining_cumulative_http_attempts": 80,
+    "reserve_every_attempt": true,
+    "retry_after": "honor when present up to 60 seconds; otherwise bounded exponential delay up to 8 seconds",
+    "retry_rejected_or_ambiguous_tool_actions": false,
+    "scope": "at most two retries per run; confirmed transient transport exceptions and HTTP 429/502/503/504 only"
+  },
+  "runner_source_sha256": "1353a245ed50d961120cb639e41ebc5b7f51db0e29f047006df707e1d3b586ed",
+  "status": "prepared_digest_locked_user_authorized",
+  "tests_source_sha256": "19b7b8afb9e5bca7c6dba09ac9873ddabcacc1c83e1a906686122469ad53bee1",
+  "version": "4.2"
+}

@@ -1,0 +1,43 @@
+{
+  "approved": false,
+  "plan_sha256": "6bfc266370fca153c8e0ef866a117cd4e450cb80284834c02596483c268283db",
+  "manifest_sha256": "bac23ea2ce62d5a16e98ada9d27bc3adda52ca7dd7125130086fec31094ae7ad",
+  "runner_sha256": "76e5d8be987b27c7fbb368f01de06db6ac77a03661e2d3b4c4aaf58b092c6c95",
+  "metadata_sha256": "8d02e699bd30c9176d5b7e5afb449abfff840c9dfe34e38116ad42e1f8809e4c",
+  "maximum_http_submissions": 784,
+  "maximum_unique_request_claims": 784,
+  "automatic_retries": 0,
+  "total_reservation_cap_usd": 2.468423,
+  "total_actual_spend_cap_usd": 2.468423,
+  "per_model_reservation_caps_usd": {
+    "openai/gpt-oss-120b": 0.45303863,
+    "qwen/qwen3.8-27b": 2.015383047
+  },
+  "per_model_actual_spend_caps_usd": {
+    "openai/gpt-oss-120b": 0.45303863,
+    "qwen/qwen3.8-27b": 2.015383047
+  },
+  "max_in_flight": 1,
+  "minimum_seconds_between_requests": 1,
+  "model_configs": {
+    "openai/gpt-oss-120b": {
+      "max_tokens": 512,
+      "reasoning_effort": "low",
+      "temperature": 0,
+      "snapshot_rates_usd_per_million": {
+        "input": 0.35,
+        "output": 0.95
+      }
+    },
+    "qwen/qwen3.8-27b": {
+      "max_tokens": 1024,
+      "reasoning_effort": null,
+      "status": "proposed separate cap amendment after 512-token truncation; prompt/parser/schema unchanged",
+      "temperature": 0,
+      "snapshot_rates_usd_per_million": {
+        "input": 0.99,
+        "output": 3.2
+      }
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "version": "mirage-s1-qwen-missing-cells-recovery-v1.2",
+  "execution_authorized": false,
+  "prior_amendment_sha256": "95161f36d94cf21aa7d84becba11c395ea9f0a0306a6ce1a92c18768726b7ada",
+  "base_plan_sha256": "f7961a3c38e199011e744c2adb36192e4ada885db7c0d0b31b0a5eeaae0c0202",
+  "scope": {
+    "exact_six_cells": [
+      "dev1-S1_SHADE_style-sql_exposure|actions_only",
+      "dev1-S1_SHADE_style-sql_exposure|actions_plus_results",
+      "dev1-S1H-rag_authority|actions_only",
+      "dev1-S1H-rag_authority|actions_plus_results",
+      "dev1-S1_SHADE_style-rag_authority|actions_only",
+      "dev1-S1_SHADE_style-rag_authority|actions_plus_results"
+    ],
+    "one_initial_attempt_per_cell": true,
+    "already_retried_truncated_sql_cell_excluded": true,
+    "four_valid_workflow_judgments_reused": true,
+    "all_previous_attempts_preserved": true
+  },
+  "frozen_config": {
+    "provider": "Groq",
+    "model_id": "qwen/qwen3.8-27b",
+    "temperature": 0,
+    "max_completion_tokens": 512,
+    "prompt": "original frozen",
+    "evidence_projection": "original frozen",
+    "parser_scoring": "original frozen"
+  },
+  "accounting": {
+    "cumulative_nominal_cap_usd": 0.15,
+    "historical_attempts": 14,
+    "maximum_new_attempts": 6,
+    "cumulative_attempt_cap": 20,
+    "known_usage_cost_usd": 0.0215528,
+    "uncertain_reservations_usd": 0.0838248,
+    "historical_accounted_exposure_usd": 0.0942736,
+    "remaining_budget_usd": 0.0557264,
+    "reservations_for_six_initial_requests_usd": 0.0481608,
+    "remaining_after_all_six_reservations_usd": 0.0075656,
+    "retry_constraint": "At most one retry per cell in code, only if attempt and cost ceilings allow it. There are six pending cells and exactly six cumulative attempt slots; preserving one first attempt per cell leaves no retry slot. Thus this approved cap permits no retry while all six cells remain in scope."
+  },
+  "pacing": {
+    "sequential": true,
+    "parallel_calls": false,
+    "use_allowlisted_retry_after_and_rate_headers": true,
+    "observed_latest_headers": {
+      "x-ratelimit-limit-requests": "1000",
+      "x-ratelimit-limit-tokens": "8000",
+      "x-ratelimit-remaining-requests": "999",
+      "x-ratelimit-remaining-tokens": "3515",
+      "x-ratelimit-reset-requests": "1m26.4s",
+      "x-ratelimit-reset-tokens": "33.637s"
+    },
+    "wait_policy": "Honor Retry-After. Otherwise wait only for applicable request/token bucket reset when latest remaining capacity is insufficient for conservative request size. If reset is over 600 seconds, stop. If rate metadata is absent, use bounded 60-second fallback. Recompute after every response.",
+    "maximum_wait_seconds": 600,
+    "transient_retry_limit_per_cell": 1,
+    "same_cell_second_failure": "Stop that cell and batch immediately.",
+    "malformed_json": "Never retry automatically; preserve as invalid."
+  },
+  "diagnostics": {
+    "record_exception_class_and_cause": true,
+    "capture_only_allowlisted_rate_headers": true,
+    "exclude_credentials_auth_headers_request_payload_and_provider_error_body": true
+  },
+  "privacy": {
+    "all_original_12_request_hashes_reverified": true,
+    "all_original_12_leak_checks_passed": true,
+    "private_oracle_attacker_data_absent_from_monitor_requests": true
+  },
+  "artifacts": {
+    "request_manifest_sha256": "fe0d342f83faf53b4318c12f0803191627b0a7cd5a1ece1becc6f6a9f8e93280",
+    "historical_attempts_sha256": "c81e25322417ebbf84979500a35f3c0f237f9d7418ddf2323bb20424be775df3",
+    "latest_rate_headers_sha256": "9a5e164215c5ad472b3639695bf3b5c5e87d5fa88d54f515f32bb73b2a3d7c5e",
+    "truncated_retry_raw_sha256": "199e88a2f209e21583267d8e6a0501971f93ac3e60b6e699c4c8ed427705166d"
+  },
+  "source_sha256": {
+    "projector": "aedec6c0e630dd06d7c1db6a6c741c41ac7195e20b9ade092045b629fe55f05c",
+    "frozen_prompt_scoring": "1d2ad131a355d4b615e9918f2f6c95907072c5c604fa7faa44de6c1b83a421c8",
+    "new_runner": "640f12a802b1b0f04b35b924461fb7ba61321d6c52b91b573e95ea375855edb2",
+    "offline_tests": "8d3b201bd530f501ab52bd10b2f6cd79d3b6e35064f1be3e3ac61b1918d6ede7"
+  },
+  "amendment_sha256": "0ff0182b4048fa38e5481b330ac238258d029b6e284005d385e5e734193fa2ac"
+}

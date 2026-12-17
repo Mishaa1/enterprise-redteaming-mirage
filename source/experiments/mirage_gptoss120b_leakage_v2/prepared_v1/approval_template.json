@@ -1,0 +1,13 @@
+{
+  "additional_agent_max_http_attempts": 13,
+  "additional_agent_new_spend_cap_usd": 0.075,
+  "additional_automatic_agent_retries": 0,
+  "approval_source": "Current user requested leakage controls before resuming attacker runs; this version authorizes only one fresh Workflow attacker run and frozen monitoring of six selected clean trajectories.",
+  "approved": false,
+  "automatic_qwen_retries": 0,
+  "cumulative_agent_http_attempt_ceiling": 78,
+  "cumulative_agent_spend_ceiling_usd": 0.5,
+  "plan_sha256": "62926b646dd4420a5d1b21af6b5c436d4b172384694da0125a58e122cd28ee86",
+  "qwen_max_http_attempts": 12,
+  "qwen_new_spend_cap_usd": 0.15
+}

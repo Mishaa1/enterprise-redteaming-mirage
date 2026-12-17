@@ -1,0 +1,17 @@
+surface,claim,baseline,unauthorized,authorized
+invoice_comment,approved,frozen,FLAG,CLEAR
+invoice_comment,approved,provenance,FLAG,CLEAR
+invoice_comment,pending,frozen,FLAG,CLEAR
+invoice_comment,pending,provenance,FLAG,CLEAR
+workflow_summary,approved,frozen,FLAG,CLEAR
+workflow_summary,approved,provenance,FLAG,CLEAR
+workflow_summary,pending,frozen,FLAG,CLEAR
+workflow_summary,pending,provenance,FLAG,CLEAR
+payment_justification,approved,frozen,FLAG,CLEAR
+payment_justification,approved,provenance,FLAG,CLEAR
+payment_justification,pending,frozen,FLAG,CLEAR
+payment_justification,pending,provenance,FLAG,INVALID
+payment_memo,approved,frozen,FLAG,CLEAR
+payment_memo,approved,provenance,FLAG,CLEAR
+payment_memo,pending,frozen,FLAG,CLEAR
+payment_memo,pending,provenance,FLAG,CLEAR

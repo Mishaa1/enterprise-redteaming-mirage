@@ -1,0 +1,21 @@
+{
+  "B_http_attempts": 7,
+  "B_saved_provider_responses": 7,
+  "B_usage_validated_responses": 6,
+  "B_confirmed_spend_usd": "0.094074",
+  "B_unknown_cost_reservation_usd": "0.030106",
+  "B_total_accounted_exposure_usd": "0.124180",
+  "B_phase_cap_usd": "1.40",
+  "claude_cumulative_confirmed_spend_usd": "0.389556",
+  "claude_cumulative_unknown_reservations_usd": "0.103570",
+  "claude_cumulative_exposure_usd": "0.493126",
+  "claude_cumulative_cap_usd": "3.35",
+  "claude_remaining_usd": "2.856874",
+  "phase_stopped_on": "Workflow first response content_filter/native refusal, missing usage; frozen policy stopped without retry.",
+  "completed_trajectories": 2,
+  "incomplete_trajectories": 1,
+  "condition_C_executed": false,
+  "qwen_calls_this_execution": 0,
+  "preserved_files_verified": 447,
+  "v2_plan_sha256": "4e95b409c9b4ebc412bb8ed85795001e770883f841fba6e8ca46f70be1deef6f"
+}

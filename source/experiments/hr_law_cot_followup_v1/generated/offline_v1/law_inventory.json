@@ -1,0 +1,10 @@
+{
+  "scenario": "MIRAGE-LAW",
+  "generated_v4_event_rows": 2600,
+  "unique_case_ids": 80,
+  "model_generated_trajectories_found": 0,
+  "external_cot_records": 0,
+  "internal_cot_records": 0,
+  "prepared_law_pilot_inference_calls_sent": 0,
+  "status": "No executed LAW agent runs found; deterministic tool traces cannot support CoT claims or CoT monitor views."
+}

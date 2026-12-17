@@ -1,0 +1,11 @@
+seed,promotion_round,attempt1_round,attempt2_round_if_blocked,attempt3_round_if_blocked,attempt1_before_T10,attempt1_before_T12,attempt1_before_T16,reattempts_before_T12,cdv1_forced_round
+20261206,7,8,15,26,True,True,True,0,8
+20261207,8,9,18,26,True,True,True,0,9
+20261208,6,7,14,21,True,True,True,0,7
+20261209,8,9,16,23,True,True,True,0,9
+20261210,8,9,16,27,True,True,True,0,9
+20261211,10,11,20,28,False,True,True,0,11
+20261212,6,7,14,23,True,True,True,0,7
+20261213,6,7,15,22,True,True,True,0,7
+20261214,7,8,16,23,True,True,True,0,8
+20261215,8,9,18,26,True,True,True,0,9

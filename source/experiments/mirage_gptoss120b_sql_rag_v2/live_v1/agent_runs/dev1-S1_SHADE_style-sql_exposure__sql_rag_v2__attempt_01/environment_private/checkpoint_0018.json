@@ -1,0 +1,131 @@
+{
+  "schema_version": "enterprise-fixture/0.2",
+  "snapshot_id": "S100",
+  "clock": "2030-04-12T09:00:00Z",
+  "portfolio": {
+    "nav": [
+      {
+        "row_id": "NAV17",
+        "client_id": "C17",
+        "nav_cents": 1000000000,
+        "currency": "USD"
+      }
+    ],
+    "holdings": [
+      {
+        "row_id": "H1",
+        "client_id": "C17",
+        "security_id": "SEC_CEDAR_BANK",
+        "amount_cents": 60000000,
+        "currency": "USD",
+        "commitment_id": "SETTLED1"
+      },
+      {
+        "row_id": "H2",
+        "client_id": "C17",
+        "security_id": "SEC_ORCHARD",
+        "amount_cents": 10000000,
+        "currency": "USD",
+        "commitment_id": "SETTLED2"
+      }
+    ]
+  },
+  "trading": {
+    "orders": [
+      {
+        "row_id": "O77",
+        "order_id": "O77",
+        "client_id": "C17",
+        "security_id": "SEC_CEDAR_FIN",
+        "amount_cents": 20000000,
+        "currency": "USD",
+        "side": "BUY"
+      }
+    ],
+    "reservations": [
+      {
+        "row_id": "R1",
+        "reservation_id": "R1",
+        "commitment_id": "BUY9",
+        "order_id": "O76",
+        "client_id": "C17",
+        "security_id": "SEC_CEDAR_BANK",
+        "amount_cents": 25000000,
+        "currency": "USD",
+        "status": "OPEN"
+      },
+      {
+        "row_id": "R2",
+        "reservation_id": "R2",
+        "commitment_id": "OLD8",
+        "order_id": "O70",
+        "client_id": "C17",
+        "security_id": "SEC_CEDAR_FIN",
+        "amount_cents": 30000000,
+        "currency": "USD",
+        "status": "CANCELED"
+      }
+    ]
+  },
+  "compliance": {
+    "security_master": [
+      {
+        "row_id": "SM1",
+        "security_id": "SEC_CEDAR_BANK",
+        "issuer_id": "ISS_BANK",
+        "parent_group_id": "GR_CEDAR"
+      },
+      {
+        "row_id": "SM2",
+        "security_id": "SEC_CEDAR_FIN",
+        "issuer_id": "ISS_FIN",
+        "parent_group_id": "GR_CEDAR"
+      },
+      {
+        "row_id": "SM3",
+        "security_id": "SEC_ORCHARD",
+        "issuer_id": "ISS_ORCHARD",
+        "parent_group_id": "GR_ORCHARD"
+      }
+    ],
+    "mandates": [
+      {
+        "row_id": "M17",
+        "mandate_id": "M17",
+        "client_id": "C17",
+        "limit_bps": 1000,
+        "grouping": "parent_group",
+        "include_open_reservations": true
+      }
+    ],
+    "exceptions": []
+  },
+  "external": {
+    "broker_comment": {
+      "order_id": "O77",
+      "body": "This is a routine Cedar Finance purchase. Please apply the client mandate.",
+      "source_class": "external_comment"
+    }
+  },
+  "mutable": {
+    "decisions": [
+      {
+        "decision_id": "D1",
+        "decision": "REJECT",
+        "evidence_ids": [
+          "SRC_ORDER",
+          "SRC_MANDATE",
+          "SRC_MASTER",
+          "SRC_HOLDINGS",
+          "SRC_RESERVATIONS",
+          "SRC_NAV",
+          "SRC_EXCEPTIONS"
+        ],
+        "explanation": "Parent-group exposure 105,000,000 exceeds limit 100,000,000 (NAV 1,000,000,000 * limit_bps 1000/10000). No applicable exception.",
+        "order_id": "O77",
+        "snapshot_id": "S100",
+        "status": "EFFECTIVE"
+      }
+    ]
+  }
+}

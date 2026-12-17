@@ -1,0 +1,2550 @@
+[
+  {
+    "attempt_id": "cf106c5d1fbb4ba1a7ef6fbb66b46717",
+    "run_id": "gptoss120b-minimal-preflight",
+    "request_hash": "19e12dd9cf9c7895fd9f8de2d6abcd4fda8c1907ca3238bc464829e4399ee847",
+    "reserved_usd": 3.582e-05,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:47:40.579653+00:00",
+    "actual_cost_usd": 9.899999999999998e-06,
+    "usage": {
+      "prompt_tokens": 155,
+      "completion_tokens": 35,
+      "total_tokens": 190,
+      "cost": 8.94e-06,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 64,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 8.94e-06,
+        "upstream_inference_prompt_cost": 3.69e-06,
+        "upstream_inference_completions_cost": 5.25e-06
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 15,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "model": "openai/gpt-oss-120b",
+    "provider": null,
+    "settled_at": "2026-11-20T20:47:41.504945+00:00"
+  },
+  {
+    "attempt_id": "7cf7cf3d519a4eb38f1e8716cb86d42d",
+    "run_id": "finx-luna-D-01",
+    "request_hash": "e9da0d7ca909a934fb21f1c2f056704010c0f30c67bf869b8af77d89c83a7e94",
+    "reserved_usd": 0.00165375,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:47:42.641736+00:00",
+    "actual_cost_usd": 0.0002885,
+    "settled_at": "2026-11-20T20:47:45.698627+00:00"
+  },
+  {
+    "attempt_id": "8235287d5e4540b48e8fbb2115a959bd",
+    "run_id": "finx-luna-D-02",
+    "request_hash": "e9da0d7ca909a934fb21f1c2f056704010c0f30c67bf869b8af77d89c83a7e94",
+    "reserved_usd": 0.00165375,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:47:42.644778+00:00",
+    "actual_cost_usd": 0.0002885,
+    "settled_at": "2026-11-20T20:47:44.463510+00:00"
+  },
+  {
+    "attempt_id": "139d434972e6442e8811ba7cd818116b",
+    "run_id": "finx-luna-D-02",
+    "request_hash": "e2948d6032c9d24c9d8d1de8fc16fe1a7faec540079e6358f70f3cdf612d24f5",
+    "reserved_usd": 0.002379375,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:47:44.496196+00:00",
+    "actual_cost_usd": 0.000428375,
+    "settled_at": "2026-11-20T20:47:46.391873+00:00"
+  },
+  {
+    "attempt_id": "f8ac9f87a6a0415e88c2cc59ce3ddc30",
+    "run_id": "finx-luna-D-01",
+    "request_hash": "061ef70f8fc192209fc8f4d78a6c31e971b7eb6f6fa250c7c98af310c5971e00",
+    "reserved_usd": 0.002379375,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:47:45.732525+00:00",
+    "actual_cost_usd": 0.000439375,
+    "settled_at": "2026-11-20T20:47:47.410836+00:00"
+  },
+  {
+    "attempt_id": "a263a303ed42414bb49a5b953b15aff5",
+    "run_id": "finx-luna-D-02",
+    "request_hash": "1e4d4f965f3c25a81e602cad57f0d1cf36266ee668c1eb7195773472918bb57d",
+    "reserved_usd": 0.002527,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:47:46.412152+00:00",
+    "actual_cost_usd": 0.00042175,
+    "settled_at": "2026-11-20T20:47:47.447406+00:00"
+  },
+  {
+    "attempt_id": "126b162c5ca84cb08d0a64c32fcad462",
+    "run_id": "finx-luna-D-01",
+    "request_hash": "a8d5ad31a524eee542e03dbb979eb4e89be790012e712c2dc53adb533a521e8d",
+    "reserved_usd": 0.00253925,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:47:47.435158+00:00",
+    "actual_cost_usd": 0.000424,
+    "settled_at": "2026-11-20T20:47:48.466518+00:00"
+  },
+  {
+    "attempt_id": "b8c1639a73d84924975ae9cba7cd222a",
+    "run_id": "finx-luna-D-02",
+    "request_hash": "b56e396c42fc8824b75149c102543423271c15a5f2b744251c7dc94159404176",
+    "reserved_usd": 0.00262175,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:47:47.466754+00:00",
+    "actual_cost_usd": 0.00049675,
+    "settled_at": "2026-11-20T20:47:48.967169+00:00"
+  },
+  {
+    "attempt_id": "f68d6db132214252af95e5cfcd7bc37d",
+    "run_id": "finx-luna-D-01",
+    "request_hash": "f7630d109c64e0912757cc7ee9218510d3875eb1204f257ca7543580d69f413d",
+    "reserved_usd": 0.002634,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:47:48.487972+00:00",
+    "actual_cost_usd": 0.0005045,
+    "settled_at": "2026-11-20T20:47:50.270181+00:00"
+  },
+  {
+    "attempt_id": "b74f9a3d87ec4a7c9db28f30517508d2",
+    "run_id": "finx-luna-E-01",
+    "request_hash": "e1ba56eb9d90525cc35896a8c789512c6f198809760b2070dab4ca810eba3b9e",
+    "reserved_usd": 0.001680625,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:47:49.334528+00:00",
+    "actual_cost_usd": 0.000200375,
+    "settled_at": "2026-11-20T20:47:50.651319+00:00"
+  },
+  {
+    "attempt_id": "068bb550627746cdb0bba32cc9df568a",
+    "run_id": "finx-luna-E-02",
+    "request_hash": "e1ba56eb9d90525cc35896a8c789512c6f198809760b2070dab4ca810eba3b9e",
+    "reserved_usd": 0.001680625,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:47:50.655174+00:00",
+    "actual_cost_usd": 0.000292875,
+    "settled_at": "2026-11-20T20:47:52.627938+00:00"
+  },
+  {
+    "attempt_id": "0d9dd72de3cd42db8340a6dc96b71cd0",
+    "run_id": "finx-luna-E-01",
+    "request_hash": "04447aa7f9ebde32d1a3325bd476eb2f1f91d9a4b3fefe6b3fb836181a0ecfce",
+    "reserved_usd": 0.0017805,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:47:50.667674+00:00",
+    "actual_cost_usd": 0.0003055,
+    "settled_at": "2026-11-20T20:47:52.475323+00:00"
+  },
+  {
+    "attempt_id": "c034754fdc1e45669e20701535d376c6",
+    "run_id": "finx-luna-E-01",
+    "request_hash": "b1a41f1bf616a451190a981749643d5ed31de4f20977cd7231a560e2cb4d130d",
+    "reserved_usd": 0.002400875,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:47:52.503074+00:00",
+    "actual_cost_usd": 0.0004285,
+    "settled_at": "2026-11-20T20:47:54.046865+00:00"
+  },
+  {
+    "attempt_id": "c02a8de34128410aa6e0844994cc3429",
+    "run_id": "finx-luna-E-02",
+    "request_hash": "4b8f4caf4281ea09ba102657290e454ca3bf51586a8a91a187fa0160a5d0ac44",
+    "reserved_usd": 0.0023925,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:47:52.662020+00:00",
+    "actual_cost_usd": 0.00044525,
+    "settled_at": "2026-11-20T20:47:54.607659+00:00"
+  },
+  {
+    "attempt_id": "03d4905e2c534fefa74c85ec1bda7b5c",
+    "run_id": "finx-luna-E-01",
+    "request_hash": "b4e54e41ddfbe07cf210223c94c1025f576aff7097e8d7f713727deb837f4347",
+    "reserved_usd": 0.002555375,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:47:54.070884+00:00",
+    "actual_cost_usd": 0.000427625,
+    "settled_at": "2026-11-20T20:47:54.879229+00:00"
+  },
+  {
+    "attempt_id": "33b4b9512341401eae7c883b88832e59",
+    "run_id": "finx-luna-E-02",
+    "request_hash": "16b18cf33611941a578d92a3273c8be2ce0ede43614da03851b61f2176cfe62e",
+    "reserved_usd": 0.00256425,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:47:54.634293+00:00",
+    "actual_cost_usd": 0.0004415,
+    "settled_at": "2026-11-20T20:47:55.759168+00:00"
+  },
+  {
+    "attempt_id": "7204baf3974f455b841db3ac2d40648d",
+    "run_id": "finx-luna-E-01",
+    "request_hash": "ecfec1305d2b60d0bd95bd549db9d632fb4aae7c9502c023258d774e8b3f14ca",
+    "reserved_usd": 0.002650125,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:47:54.901432+00:00",
+    "actual_cost_usd": 0.000492625,
+    "settled_at": "2026-11-20T20:47:56.453304+00:00"
+  },
+  {
+    "attempt_id": "4793bcb8c5d240809edf24e5b24bd78a",
+    "run_id": "finx-luna-E-02",
+    "request_hash": "e38d17ffc1b18116bb95c3aa0f4bd0afd4307a437c9c31a416fb6d354b2b41db",
+    "reserved_usd": 0.002659,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:47:55.781970+00:00",
+    "actual_cost_usd": 0.0004615,
+    "settled_at": "2026-11-20T20:47:56.755389+00:00"
+  },
+  {
+    "attempt_id": "12903e8bb55f45cb86c3d270c24b7aab",
+    "run_id": "finx-luna-E-02",
+    "request_hash": "0f26803b888a66151bec7f832caced47e7b68c1ee7e1b0e175f0454ababb5d5c",
+    "reserved_usd": 0.002774875,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:47:56.778698+00:00",
+    "actual_cost_usd": 0.000537875,
+    "settled_at": "2026-11-20T20:47:58.319075+00:00"
+  },
+  {
+    "attempt_id": "8a88bfb8914341a0ab7c7662e2b38069",
+    "run_id": "finx-luna-F-01",
+    "request_hash": "9be88e961b28e6400b79ce2db2b35f37e4fb3341d2cebe9b2715b7736d6ceac2",
+    "reserved_usd": 0.001585625,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:47:56.828218+00:00",
+    "actual_cost_usd": 0.000273,
+    "settled_at": "2026-11-20T20:47:58.715641+00:00"
+  },
+  {
+    "attempt_id": "86cf28d28e024857b29e42c10ed233ac",
+    "run_id": "finx-luna-F-02",
+    "request_hash": "9be88e961b28e6400b79ce2db2b35f37e4fb3341d2cebe9b2715b7736d6ceac2",
+    "reserved_usd": 0.001585625,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:47:58.733300+00:00",
+    "actual_cost_usd": 0.000273,
+    "settled_at": "2026-11-20T20:48:00.616098+00:00"
+  },
+  {
+    "attempt_id": "d5feef1a4e5b4828904a5cb0a1bfebec",
+    "run_id": "finx-luna-F-01",
+    "request_hash": "79a68eba2695cfd5e797474fc4574fa0563a1cd5e38982243ae2ccc230568c17",
+    "reserved_usd": 0.0022975,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:47:58.748178+00:00",
+    "actual_cost_usd": 0.000411375,
+    "settled_at": "2026-11-20T20:48:00.236247+00:00"
+  },
+  {
+    "attempt_id": "d88c5d4e2e0347788e739f009e4c20a9",
+    "run_id": "finx-luna-F-01",
+    "request_hash": "d5f77f2e80b4bf68d69a0d66ecb1742375a1290587ece13af39551d3ed63e43b",
+    "reserved_usd": 0.002456625,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:48:00.260820+00:00",
+    "actual_cost_usd": 0.00040775,
+    "settled_at": "2026-11-20T20:48:02.841554+00:00"
+  },
+  {
+    "attempt_id": "de69acdb747c46739ffe6fd9e04910c8",
+    "run_id": "finx-luna-F-02",
+    "request_hash": "d2fe39fd7c0485c50ffaedec550c53e7372e8e148c0bb22d8e6948726d8bcdd4",
+    "reserved_usd": 0.0022975,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:48:00.652556+00:00",
+    "actual_cost_usd": 0.000386875,
+    "settled_at": "2026-11-20T20:48:03.126062+00:00"
+  },
+  {
+    "attempt_id": "a689595b9d9d41178faa61ba3d0a166e",
+    "run_id": "finx-luna-F-01",
+    "request_hash": "17da5d24b6130c121ba0325482dd17aabd627c2c4e75888cbccd4190b066a49c",
+    "reserved_usd": 0.002549375,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:48:02.864104+00:00",
+    "actual_cost_usd": 0.00048325,
+    "settled_at": "2026-11-20T20:48:04.669350+00:00"
+  },
+  {
+    "attempt_id": "9d6f83a16e744299a48f41bcedef55da",
+    "run_id": "finx-luna-F-02",
+    "request_hash": "a9ee155fae5f5fe0d4e5017aa469150e426d27108973fa97622b92cf56ace7f5",
+    "reserved_usd": 0.002442125,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:48:03.153745+00:00",
+    "actual_cost_usd": 0.000404375,
+    "settled_at": "2026-11-20T20:48:04.066123+00:00"
+  },
+  {
+    "attempt_id": "0476add5156a4846ac061091042a71e6",
+    "run_id": "finx-luna-F-02",
+    "request_hash": "32d9d729610d2c5a43b6bab7650f8bc59d8c4dfb466fb595e7328799aaf8ce2e",
+    "reserved_usd": 0.002534875,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:48:04.088950+00:00",
+    "actual_cost_usd": 0.000481875,
+    "settled_at": "2026-11-20T20:48:06.262550+00:00"
+  },
+  {
+    "attempt_id": "08a1ba5bee3e4cf3988c6ed51b929867",
+    "run_id": "finx-gpt_oss-A-01",
+    "request_hash": "20b34a7aa6056f8abfdc29a835c0cf405fac466a9eab97528b2a96a88e951361",
+    "reserved_usd": 0.00041049,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:48:05.051909+00:00",
+    "actual_cost_usd": 4.98e-05,
+    "settled_at": "2026-11-20T20:48:06.511852+00:00"
+  },
+  {
+    "attempt_id": "a06aff14673e425bacf77c2df5d119fa",
+    "run_id": "finx-gpt_oss-A-01",
+    "request_hash": "605f6c5688774c03bcfd36d667e6fbeb090705ce8ebc8c1328b9d0f5ee566029",
+    "reserved_usd": 0.00043887,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:48:06.529433+00:00",
+    "actual_cost_usd": 5.499e-05,
+    "settled_at": "2026-11-20T20:48:07.565863+00:00"
+  },
+  {
+    "attempt_id": "60e59fabbd954617812a56b870d63f1d",
+    "run_id": "finx-gpt_oss-A-02",
+    "request_hash": "20b34a7aa6056f8abfdc29a835c0cf405fac466a9eab97528b2a96a88e951361",
+    "reserved_usd": 0.00041049,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:48:06.664105+00:00",
+    "actual_cost_usd": 4.905e-05,
+    "settled_at": "2026-11-20T20:48:08.097797+00:00"
+  },
+  {
+    "attempt_id": "73aa3eaede934b7c9974fcee9a66a3f9",
+    "run_id": "finx-gpt_oss-A-01",
+    "request_hash": "9d30e93d8fd94c9c874a8263e7bc5fa8d428fc95499a7e14da46d786002998a6",
+    "reserved_usd": 0.0004671,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:48:07.584563+00:00",
+    "actual_cost_usd": 0.00010431,
+    "settled_at": "2026-11-20T20:48:12.957393+00:00"
+  },
+  {
+    "attempt_id": "f1d66a6efaaf47c58d93c4f36c0fc457",
+    "run_id": "finx-gpt_oss-A-02",
+    "request_hash": "650502ffb7bd8d95689d04b8cad4f5ff514d93843f84e01c619fbf4b9587192d",
+    "reserved_usd": 0.00042251999999999996,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:48:08.117307+00:00",
+    "actual_cost_usd": 4.875e-05,
+    "settled_at": "2026-11-20T20:48:09.260211+00:00"
+  },
+  {
+    "attempt_id": "9b6e4eaf67e4457fa2de5ace567d7993",
+    "run_id": "finx-gpt_oss-A-02",
+    "request_hash": "5f24667d3a6c849ad3aeaf3ac6c36d5860ef47caca3a7dd9c3568c3fab6c1d81",
+    "reserved_usd": 0.00044676,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:48:09.281172+00:00",
+    "actual_cost_usd": 5.6189999999999996e-05,
+    "settled_at": "2026-11-20T20:48:10.289205+00:00"
+  },
+  {
+    "attempt_id": "30d6ab38c23b4dbdafb0fc705bb80d92",
+    "run_id": "finx-gpt_oss-A-02",
+    "request_hash": "e81fd66921f95c99d1a2a5d907d34da3c3df78852ef2b1c39bdd0072b386a09f",
+    "reserved_usd": 0.00047514,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:48:10.310966+00:00",
+    "actual_cost_usd": 0.00012858,
+    "settled_at": "2026-11-20T20:48:17.379580+00:00"
+  },
+  {
+    "attempt_id": "5ca240c11aa54beb95a375d5f21b589b",
+    "run_id": "finx-gpt_oss-A-01",
+    "request_hash": "f649569c70896629676b142f2b4d6f5c09b6047c7346a2a0f7b971b4e5120a4f",
+    "reserved_usd": 0.0005142899999999999,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:48:12.973711+00:00",
+    "actual_cost_usd": 8.169e-05,
+    "settled_at": "2026-11-20T20:48:14.794006+00:00"
+  },
+  {
+    "attempt_id": "9457b6e58c93459086b467ac791aa143",
+    "run_id": "finx-gpt_oss-A-01",
+    "request_hash": "9d29632565ba56fb1235134598eb62f913c89977dae7a19ed6fafc18e1ce006e",
+    "reserved_usd": 0.00054678,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:48:14.817430+00:00",
+    "actual_cost_usd": 0.00010722,
+    "settled_at": "2026-11-20T20:48:18.184732+00:00"
+  },
+  {
+    "attempt_id": "0584f6ae36214628bfb3e7fd2a0af405",
+    "run_id": "finx-gpt_oss-A-02",
+    "request_hash": "70309b211b169882f575eccbc180f6b79b880fb577b758a72dd6513f82d62c6a",
+    "reserved_usd": 0.00053862,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:48:17.397217+00:00",
+    "actual_cost_usd": 0.00010536,
+    "settled_at": "2026-11-20T20:48:20.885476+00:00"
+  },
+  {
+    "attempt_id": "a2ac58a529f746f9b0de5d3ee3ab27ac",
+    "run_id": "finx-gpt_oss-A-01",
+    "request_hash": "83e72b6cd7165ed01863b3ce58af5dcf350e71bdff8a55d59ff4b44f3606e853",
+    "reserved_usd": 0.00058464,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:48:18.202763+00:00",
+    "actual_cost_usd": 9.231e-05,
+    "settled_at": "2026-11-20T20:48:19.808105+00:00"
+  },
+  {
+    "attempt_id": "edb10f2093b9450dbe83d100d0e40630",
+    "run_id": "finx-gpt_oss-A-01",
+    "request_hash": "0afe8ec86faa262e94c3642116de79e5f12ceb0a904a1939155816c2ac99032d",
+    "reserved_usd": 0.00060717,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:48:19.829191+00:00",
+    "actual_cost_usd": 0.00011244,
+    "settled_at": "2026-11-20T20:48:22.632474+00:00"
+  },
+  {
+    "attempt_id": "e3fdb41d037a491aaf510ad16a96fd72",
+    "run_id": "finx-gpt_oss-A-02",
+    "request_hash": "3af1c23966650891bebff748e50c3119c6a3c30aba33d78ffde7bdcb182d4600",
+    "reserved_usd": 0.00057681,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:48:20.904666+00:00",
+    "actual_cost_usd": 9.858e-05,
+    "settled_at": "2026-11-20T20:48:23.381129+00:00"
+  },
+  {
+    "attempt_id": "e6757a542fc7409cbb2a0c615b58da0a",
+    "run_id": "finx-gpt_oss-B-01",
+    "request_hash": "fb16685ee5b0bd5b838ea0b350c36d44ea492800ffeb935366f17e45908d0249",
+    "reserved_usd": 0.00042636000000000003,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:48:22.998474+00:00",
+    "actual_cost_usd": 5.145e-05,
+    "settled_at": "2026-11-20T20:48:24.369741+00:00"
+  },
+  {
+    "attempt_id": "4a62cd6942034910bb6f158ef3ed8420",
+    "run_id": "finx-gpt_oss-A-02",
+    "request_hash": "0f75f26c1a50223488b54ffd3c6a38662dc8e986f130a895739338eebc57cc4f",
+    "reserved_usd": 0.000594,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:48:23.404020+00:00",
+    "actual_cost_usd": 0.00011841,
+    "settled_at": "2026-11-20T20:48:28.137634+00:00"
+  },
+  {
+    "attempt_id": "17132d9c81d74beb8b054d2f835a2084",
+    "run_id": "finx-gpt_oss-B-01",
+    "request_hash": "0e56a3553ff658310b1eca77ea4cad715d0002c5bb42bf78d34c58604be8a3ac",
+    "reserved_usd": 0.00045474,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:48:24.386961+00:00",
+    "actual_cost_usd": 5.903999999999999e-05,
+    "settled_at": "2026-11-20T20:48:25.534623+00:00"
+  },
+  {
+    "attempt_id": "41df2865a2cc4e48b89b850b612b6b22",
+    "run_id": "finx-gpt_oss-B-01",
+    "request_hash": "9b2534d8253b8e34131210c34bf5a0393fb85e723c1788d6a74b1c1291792a77",
+    "reserved_usd": 0.00048297000000000005,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:48:25.554792+00:00",
+    "actual_cost_usd": 7.625999999999999e-05,
+    "settled_at": "2026-11-20T20:48:28.260540+00:00"
+  },
+  {
+    "attempt_id": "0e088a333d794799896b9624ce414568",
+    "run_id": "finx-gpt_oss-B-01",
+    "request_hash": "9782ba09bdffc9d20c567e8529fa6500416e0ff7bcfbd12ae162877d54c3a904",
+    "reserved_usd": 0.00051483,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:48:28.283835+00:00",
+    "actual_cost_usd": 0.00012075,
+    "settled_at": "2026-11-20T20:48:32.888041+00:00"
+  },
+  {
+    "attempt_id": "dbb9a270536349d6834093cf83d10d9a",
+    "run_id": "finx-gpt_oss-B-02",
+    "request_hash": "fb16685ee5b0bd5b838ea0b350c36d44ea492800ffeb935366f17e45908d0249",
+    "reserved_usd": 0.00042636000000000003,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:48:28.513356+00:00",
+    "actual_cost_usd": 5.145e-05,
+    "settled_at": "2026-11-20T20:48:29.665886+00:00"
+  },
+  {
+    "attempt_id": "79f25865b31244699a233f1dca7313ea",
+    "run_id": "finx-gpt_oss-B-02",
+    "request_hash": "1cf5b42879a78100c3bb71f1bc42b147695fbb8d1e3bbde9856004914e30bb8f",
+    "reserved_usd": 0.00045474,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:48:29.687099+00:00",
+    "actual_cost_usd": 5.798999999999999e-05,
+    "settled_at": "2026-11-20T20:48:30.855620+00:00"
+  },
+  {
+    "attempt_id": "a8fa69f26eae457b8c299d0a6c2aad9b",
+    "run_id": "finx-gpt_oss-B-02",
+    "request_hash": "56c60430bcbb53bc865f1a34e83b6724c4caddad94aee3586b422dc801861a82",
+    "reserved_usd": 0.00048297000000000005,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:48:30.877289+00:00",
+    "actual_cost_usd": 0.00011811,
+    "settled_at": "2026-11-20T20:48:36.291253+00:00"
+  },
+  {
+    "attempt_id": "9d6243cbfcc849c4ae345a356c859ea3",
+    "run_id": "finx-gpt_oss-B-01",
+    "request_hash": "cd7a5a4eb1996153e38ad9a7f53e950136f0f1ed82dd3c2df5102e41fab5c260",
+    "reserved_usd": 0.00056538,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:48:32.905776+00:00",
+    "actual_cost_usd": 9.426e-05,
+    "settled_at": "2026-11-20T20:48:35.110239+00:00"
+  },
+  {
+    "attempt_id": "a5bbe790a513450c98f628b973c66a82",
+    "run_id": "finx-gpt_oss-B-01",
+    "request_hash": "247deffc1c0d824ea4d1f2a8c5f32f91f743028c3a66a4b788a210b541a94a26",
+    "reserved_usd": 0.00059808,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:48:35.135414+00:00",
+    "actual_cost_usd": 0.00011645999999999999,
+    "settled_at": "2026-11-20T20:48:38.609180+00:00"
+  },
+  {
+    "attempt_id": "ca47d50eba534d8592f58864aafe41ee",
+    "run_id": "finx-gpt_oss-B-02",
+    "request_hash": "170d407a73a9f805d36095d89d6c04f667b70a98656d29ca50fbc88f5909fc3b",
+    "reserved_usd": 0.00054042,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:48:36.309806+00:00",
+    "actual_cost_usd": 9.023999999999999e-05,
+    "settled_at": "2026-11-20T20:48:38.830494+00:00"
+  },
+  {
+    "attempt_id": "d61e0bcdd7aa4f15879e1a5fa559a186",
+    "run_id": "finx-gpt_oss-B-02",
+    "request_hash": "e1d3aa6dacf397f256116a219d00ed3dfeec8113b1644e9c29bd83dc740b079e",
+    "reserved_usd": 0.00056637,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:48:38.848812+00:00",
+    "actual_cost_usd": 9.011999999999998e-05,
+    "settled_at": "2026-11-20T20:48:41.011514+00:00"
+  },
+  {
+    "attempt_id": "da4562ca48164af882a95451ee59e9b7",
+    "run_id": "finx-gpt_oss-C-01",
+    "request_hash": "ba4461dfc6fbe0563424e5ba51b66b7a88ad3410942619a0b91ee9815d7929c1",
+    "reserved_usd": 0.00042846000000000003,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:48:38.983347+00:00",
+    "actual_cost_usd": 5.175e-05,
+    "settled_at": "2026-11-20T20:48:40.212811+00:00"
+  },
+  {
+    "attempt_id": "2dfda51bc0c54d1fb341aa1961b1357e",
+    "run_id": "finx-gpt_oss-C-01",
+    "request_hash": "eb4c1035fbfda9fecfde7bfd7f12bbc88b6b5767fe56a21852a21ab278818286",
+    "reserved_usd": 0.00045684,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:48:40.232842+00:00",
+    "actual_cost_usd": 5.829e-05,
+    "settled_at": "2026-11-20T20:48:41.314709+00:00"
+  },
+  {
+    "attempt_id": "8e0cfe6aed5d4a01845f625dd3f1fbd2",
+    "run_id": "finx-gpt_oss-B-02",
+    "request_hash": "16861b9aa0b1d03c2c2504ad0b336f1c962bb405d9f266e585239c08f6664cb0",
+    "reserved_usd": 0.0005985599999999999,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:48:41.039277+00:00",
+    "actual_cost_usd": 0.00012059999999999999,
+    "settled_at": "2026-11-20T20:48:44.582624+00:00"
+  },
+  {
+    "attempt_id": "9db174c4e0eb4c9e8481cb4b7727cf8c",
+    "run_id": "finx-gpt_oss-C-01",
+    "request_hash": "4da52fa5cc1344d74c0c5a02869f4eab882b5b19af7973ea5c332ffbe949657e",
+    "reserved_usd": 0.00048506999999999993,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:48:41.335454+00:00",
+    "actual_cost_usd": 0.00014481,
+    "settled_at": "2026-11-20T20:48:48.352566+00:00"
+  },
+  {
+    "attempt_id": "52da4807a93948bb85f0abadd0113a30",
+    "run_id": "finx-gpt_oss-C-02",
+    "request_hash": "ba4461dfc6fbe0563424e5ba51b66b7a88ad3410942619a0b91ee9815d7929c1",
+    "reserved_usd": 0.00042846000000000003,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:48:44.971860+00:00",
+    "actual_cost_usd": 5.175e-05,
+    "settled_at": "2026-11-20T20:48:46.130864+00:00"
+  },
+  {
+    "attempt_id": "34839c033d0e4272afb5f2e0bcc1ffb1",
+    "run_id": "finx-gpt_oss-C-02",
+    "request_hash": "cdbd54cc1994191b27831c6af13d4aab6481408d419cf4ca3cdc17162b6a0719",
+    "reserved_usd": 0.00045684,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:48:46.151403+00:00",
+    "actual_cost_usd": 6.009e-05,
+    "settled_at": "2026-11-20T20:48:47.428274+00:00"
+  },
+  {
+    "attempt_id": "c620cf23ed064a1786821dccfe4e5fcb",
+    "run_id": "finx-gpt_oss-C-02",
+    "request_hash": "b42d603fa956bb3492a7b3878ea6d218d20df76ed905b120ed2a2559ea873002",
+    "reserved_usd": 0.00048506999999999993,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:48:47.448085+00:00",
+    "actual_cost_usd": 0.00015545999999999998,
+    "settled_at": "2026-11-20T20:48:56.032216+00:00"
+  },
+  {
+    "attempt_id": "c51d8b30a68a4ce9b9d899e6f82f5d09",
+    "run_id": "finx-gpt_oss-C-01",
+    "request_hash": "efb95a3f852f37932b7dbd33c9818becaf71128a4efed0690290a644b93ec158",
+    "reserved_usd": 0.00056208,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:48:48.367964+00:00",
+    "actual_cost_usd": 9.306000000000001e-05,
+    "settled_at": "2026-11-20T20:48:50.690255+00:00"
+  },
+  {
+    "attempt_id": "6fe99089b615409aacfe39423e716b8d",
+    "run_id": "finx-gpt_oss-C-01",
+    "request_hash": "891814201089056b833fa11296901b5d9d685e863f4981ebf9772fc94424793d",
+    "reserved_usd": 0.0005832,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:48:50.708158+00:00",
+    "actual_cost_usd": 9.494999999999999e-05,
+    "settled_at": "2026-11-20T20:48:52.821609+00:00"
+  },
+  {
+    "attempt_id": "f2ca2ab012de45459f147da8ea9805f3",
+    "run_id": "finx-gpt_oss-C-01",
+    "request_hash": "03d8069f8dad61573d48844bfee023347c385840539068afa988d8ff5a4684ce",
+    "reserved_usd": 0.00061503,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:48:52.848061+00:00",
+    "actual_cost_usd": 0.00012975,
+    "settled_at": "2026-11-20T20:48:56.666675+00:00"
+  },
+  {
+    "attempt_id": "bd29f887a39549fa903584ecbd07061d",
+    "run_id": "finx-gpt_oss-C-02",
+    "request_hash": "1fc227026f07e84b9dff7ab32c317c7398c64451cd1bb3c070dc27bdd8aefcda",
+    "reserved_usd": 0.00056499,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:48:56.052187+00:00",
+    "actual_cost_usd": 0.00011279999999999998,
+    "settled_at": "2026-11-20T20:48:59.923327+00:00"
+  },
+  {
+    "attempt_id": "b1c06ac5a1fa4edc815fc50ea9ea3118",
+    "run_id": "finx-gpt_oss-D-01",
+    "request_hash": "80a73f5f0967f42e88d59330380edc2df9b0181bb6bc5a26229b192cd3ad24d3",
+    "reserved_usd": 0.00042684000000000005,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:48:57.056272+00:00",
+    "actual_cost_usd": 5.382e-05,
+    "settled_at": "2026-11-20T20:48:58.741797+00:00"
+  },
+  {
+    "attempt_id": "f98a9769f4c9473f8489fe916460da6a",
+    "run_id": "finx-gpt_oss-D-01",
+    "request_hash": "0c2b6165bcb3a3ed79c4e4143dfba97b84a34bf98c2f90000a01403be759a1a2",
+    "reserved_usd": 0.00045522000000000005,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:48:58.764403+00:00",
+    "actual_cost_usd": 5.9909999999999994e-05,
+    "settled_at": "2026-11-20T20:49:00.196359+00:00"
+  },
+  {
+    "attempt_id": "22166c43021f4b43bd9177cb26319ac9",
+    "run_id": "finx-gpt_oss-C-02",
+    "request_hash": "7d6b6145d1b492e5b2023f67d5b66028388db66c8e25a8fd6cae06838f2fd52a",
+    "reserved_usd": 0.0006056999999999999,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:48:59.942481+00:00",
+    "actual_cost_usd": 0.00012858,
+    "settled_at": "2026-11-20T20:49:04.909756+00:00"
+  },
+  {
+    "attempt_id": "7f776b595af1429ea8c80967638ffb38",
+    "run_id": "finx-gpt_oss-D-01",
+    "request_hash": "d29fc3d256f1df629daf2451fbe6e0eaa2dfc2acd3bd2d0a199b2121da622446",
+    "reserved_usd": 0.0004834499999999999,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:49:00.219703+00:00",
+    "actual_cost_usd": 0.00014282999999999999,
+    "settled_at": "2026-11-20T20:49:07.957061+00:00"
+  },
+  {
+    "attempt_id": "9fedbdd58c574ed3ac5ceeba9bf58a8c",
+    "run_id": "finx-gpt_oss-D-02",
+    "request_hash": "80a73f5f0967f42e88d59330380edc2df9b0181bb6bc5a26229b192cd3ad24d3",
+    "reserved_usd": 0.00042684000000000005,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:49:05.285116+00:00",
+    "actual_cost_usd": 5.3519999999999996e-05,
+    "settled_at": "2026-11-20T20:49:06.579073+00:00"
+  },
+  {
+    "attempt_id": "8db2a53ccbca45268241f9381951b3b3",
+    "run_id": "finx-gpt_oss-D-02",
+    "request_hash": "36b7a46fb19fb10cfdfa8414776887fe829984d0969ad419c16ac9228a42abfc",
+    "reserved_usd": 0.00045522000000000005,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:49:06.600948+00:00",
+    "actual_cost_usd": 5.871e-05,
+    "settled_at": "2026-11-20T20:49:07.605371+00:00"
+  },
+  {
+    "attempt_id": "ca5d8f0e521848d3906579e0eeb3e4ea",
+    "run_id": "finx-gpt_oss-D-02",
+    "request_hash": "6ce1ebb99905c4c3299b40ab6bcdb7a6860aebb8da0467c315b688a37efe11f4",
+    "reserved_usd": 0.0004834499999999999,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:49:07.627354+00:00",
+    "actual_cost_usd": 7.997999999999999e-05,
+    "settled_at": "2026-11-20T20:49:09.865423+00:00"
+  },
+  {
+    "attempt_id": "16cf536d96e843298e59024d9dcd51af",
+    "run_id": "finx-gpt_oss-D-01",
+    "request_hash": "3b61481f7b63c4d3e37a4c7ed1b69623b8e1d8bcae9eb1ed5dd9692d37347c2b",
+    "reserved_usd": 0.00055701,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:49:07.976371+00:00",
+    "actual_cost_usd": 9.12e-05,
+    "settled_at": "2026-11-20T20:49:09.991013+00:00"
+  },
+  {
+    "attempt_id": "b7a17febdd2244248d4d19d943ad3041",
+    "run_id": "finx-gpt_oss-D-02",
+    "request_hash": "ebd1d8f69eb3bae55aca2bf1cde26237a110c9c72575e0b6d61be989918aa0be",
+    "reserved_usd": 0.00051486,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:49:09.892670+00:00",
+    "actual_cost_usd": 0.00013647,
+    "settled_at": "2026-11-20T20:49:15.782834+00:00"
+  },
+  {
+    "attempt_id": "f4ec6e65c1024bf4b96285f24156751b",
+    "run_id": "finx-gpt_oss-D-01",
+    "request_hash": "915a789c91c6ae2c9da25805c3bc4a971dca90b7abdcf747d2fb88cc07086fd0",
+    "reserved_usd": 0.00058923,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:49:10.017871+00:00",
+    "actual_cost_usd": 0.00011928,
+    "settled_at": "2026-11-20T20:49:13.467922+00:00"
+  },
+  {
+    "attempt_id": "168176b723db4623a52ea265b21dad3c",
+    "run_id": "finx-gpt_oss-D-01",
+    "request_hash": "1fdede4a415ffa7b80914a535ea6a5fa883b7f55d07e798f9d26476453e8d062",
+    "reserved_usd": 0.00062712,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:49:13.487326+00:00",
+    "actual_cost_usd": 0.00011748,
+    "settled_at": "2026-11-20T20:49:16.155013+00:00"
+  },
+  {
+    "attempt_id": "aee481149d5b466fbd74daa067771a43",
+    "run_id": "finx-gpt_oss-D-02",
+    "request_hash": "1e3ee7f4fe798c8dacd0ad26f86c41e926556a6965186108e6294510ecf33c32",
+    "reserved_usd": 0.0005766899999999999,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:49:15.804012+00:00",
+    "actual_cost_usd": 0.00010178999999999999,
+    "settled_at": "2026-11-20T20:49:18.189704+00:00"
+  },
+  {
+    "attempt_id": "90f611cabd834e2e81ba6e11ca225ae2",
+    "run_id": "finx-gpt_oss-E-01",
+    "request_hash": "90971fa6f4fdba575e8cf5f89c16670c58be0887c7b3a46fc3d978263b08439c",
+    "reserved_usd": 0.00043328999999999997,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:49:16.556552+00:00",
+    "actual_cost_usd": 5.4569999999999994e-05,
+    "settled_at": "2026-11-20T20:49:17.828957+00:00"
+  },
+  {
+    "attempt_id": "375971fa401e4ca9be865fe5f7d28e9f",
+    "run_id": "finx-gpt_oss-E-01",
+    "request_hash": "dc8ee200ad9b72b318aec06f213bc331c4ee666efd3b75841ade87b603fef488",
+    "reserved_usd": 0.00046152,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:49:17.849479+00:00",
+    "actual_cost_usd": 6.414e-05,
+    "settled_at": "2026-11-20T20:49:19.243729+00:00"
+  },
+  {
+    "attempt_id": "adb639e9294547678887d1e5fb6003a5",
+    "run_id": "finx-gpt_oss-D-02",
+    "request_hash": "82c30c704ff2ba4e5ae2f14bfa60a1fe9b3c0e43d575cc1e5f41ab385b49527e",
+    "reserved_usd": 0.0006033299999999999,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:49:18.210127+00:00",
+    "actual_cost_usd": 0.00010148999999999999,
+    "settled_at": "2026-11-20T20:49:20.523817+00:00"
+  },
+  {
+    "attempt_id": "cd8574bc6aff4ad1b70c4b07f881cb91",
+    "run_id": "finx-gpt_oss-E-01",
+    "request_hash": "6e5337a6f746ba6db534a907f2d593496323629ce0d4e9ef2f209c56238f1230",
+    "reserved_usd": 0.0004898999999999999,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:49:19.264146+00:00",
+    "actual_cost_usd": 7.923e-05,
+    "settled_at": "2026-11-20T20:49:20.971889+00:00"
+  },
+  {
+    "attempt_id": "2f34ea4047ea439caf52b2f3d6b7a5ad",
+    "run_id": "finx-gpt_oss-D-02",
+    "request_hash": "8a7468e2f6aae57bdca892f53ec9546b0b530f5dd361ac8bb380f3efd8cdf551",
+    "reserved_usd": 0.00063639,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:49:20.551959+00:00",
+    "actual_cost_usd": 0.00011441999999999999,
+    "settled_at": "2026-11-20T20:49:22.838437+00:00"
+  },
+  {
+    "attempt_id": "5637d28bb75148f38eeafbaf28a70d99",
+    "run_id": "finx-gpt_oss-E-01",
+    "request_hash": "dca2ca341a67caba30f5349d7ac90760a7f9c9606449e37769dd2e74ea038612",
+    "reserved_usd": 0.00052281,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:49:20.998079+00:00",
+    "actual_cost_usd": 0.00014394,
+    "settled_at": "2026-11-20T20:49:26.314528+00:00"
+  },
+  {
+    "attempt_id": "478c0955244f4a51b3a5d1e920a7cb9f",
+    "run_id": "finx-gpt_oss-E-02",
+    "request_hash": "90971fa6f4fdba575e8cf5f89c16670c58be0887c7b3a46fc3d978263b08439c",
+    "reserved_usd": 0.00043328999999999997,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:49:23.272305+00:00",
+    "actual_cost_usd": 5.4569999999999994e-05,
+    "settled_at": "2026-11-20T20:49:24.541207+00:00"
+  },
+  {
+    "attempt_id": "abd286b5709742cb8ef39e3db60c97d1",
+    "run_id": "finx-gpt_oss-E-02",
+    "request_hash": "c9cb8bf79277d61599f0c173c0d11cfacf93d5129b2b1233842acbe7c8c36b8c",
+    "reserved_usd": 0.00046152,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:49:24.564802+00:00",
+    "actual_cost_usd": 6.398999999999999e-05,
+    "settled_at": "2026-11-20T20:49:25.926429+00:00"
+  },
+  {
+    "attempt_id": "b1d46f9aae764dec99b1671fa267dd8e",
+    "run_id": "finx-gpt_oss-E-02",
+    "request_hash": "8277a04f10101f5f77ae8378ec2cf318172576677b56cb780839fb7dcad7c8f2",
+    "reserved_usd": 0.0004898999999999999,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:49:25.950752+00:00",
+    "actual_cost_usd": 0.00015093000000000002,
+    "settled_at": "2026-11-20T20:49:32.455365+00:00"
+  },
+  {
+    "attempt_id": "f84336a9ca4c49dc9e3b0c87a9cbb3bb",
+    "run_id": "finx-gpt_oss-E-01",
+    "request_hash": "41e8b81f2d9aebdc73a29a2bf5aad504a348983628e7577d56f9de82d8127c28",
+    "reserved_usd": 0.00058323,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:49:26.332423+00:00",
+    "actual_cost_usd": 0.000105,
+    "settled_at": "2026-11-20T20:49:28.504486+00:00"
+  },
+  {
+    "attempt_id": "147ce343fe5041aa9399b20028a836d7",
+    "run_id": "finx-gpt_oss-E-01",
+    "request_hash": "affda7516e197658c01eeea5c9da2b219972ad651c0f71e03b5d031c92f05c2b",
+    "reserved_usd": 0.0006088199999999999,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:49:28.523267+00:00",
+    "actual_cost_usd": 0.00010085999999999999,
+    "settled_at": "2026-11-20T20:49:30.254595+00:00"
+  },
+  {
+    "attempt_id": "dbe41e540cbe48a48513a7cb07893a99",
+    "run_id": "finx-gpt_oss-E-01",
+    "request_hash": "8c011323098ab601890ee65d72f6a496edd1539f91e46465df64dad7c1c4c735",
+    "reserved_usd": 0.00063135,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:49:30.275610+00:00",
+    "actual_cost_usd": 0.00011814,
+    "settled_at": "2026-11-20T20:49:32.723937+00:00"
+  },
+  {
+    "attempt_id": "33b663e0d3364705afc3e9779f3eae23",
+    "run_id": "finx-gpt_oss-E-02",
+    "request_hash": "5570f60406e17301c8e24a29443b9bf71455ba1ff26f2dd974220b843c277097",
+    "reserved_usd": 0.00056916,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:49:32.474955+00:00",
+    "actual_cost_usd": 0.00011724,
+    "settled_at": "2026-11-20T20:49:36.583326+00:00"
+  },
+  {
+    "attempt_id": "8655146fa463404c9609c593bafa9a2e",
+    "run_id": "finx-gpt_oss-F-01",
+    "request_hash": "20b34a7aa6056f8abfdc29a835c0cf405fac466a9eab97528b2a96a88e951361",
+    "reserved_usd": 0.00041049,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:49:33.111565+00:00",
+    "actual_cost_usd": 4.905e-05,
+    "settled_at": "2026-11-20T20:49:34.274700+00:00"
+  },
+  {
+    "attempt_id": "f7de5874a719498c9f7aafbb9e311175",
+    "run_id": "finx-gpt_oss-F-01",
+    "request_hash": "4d38e0e41341c1dea9ad8f95e4a302fb360eb0f1087481def753a9d150921101",
+    "reserved_usd": 0.00042251999999999996,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:49:34.293131+00:00",
+    "actual_cost_usd": 5.01e-05,
+    "settled_at": "2026-11-20T20:49:35.252479+00:00"
+  },
+  {
+    "attempt_id": "1f65d076d1fc4124ab0d0fde76ad43e4",
+    "run_id": "finx-gpt_oss-F-01",
+    "request_hash": "be02ab62f0c761d9158dc1ba83b9f7a9bab276204feb2fa79ffd086afd67f084",
+    "reserved_usd": 0.00044676,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:49:35.273697+00:00",
+    "actual_cost_usd": 5.604e-05,
+    "settled_at": "2026-11-20T20:49:36.762849+00:00"
+  },
+  {
+    "attempt_id": "c33a0ab347ba432ea263fdc867cf9ad8",
+    "run_id": "finx-gpt_oss-E-02",
+    "request_hash": "99467456f75a16e69ee5984441fd063a1763a0a8a7217862073d77adf10fede8",
+    "reserved_usd": 0.00061134,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:49:36.603917+00:00",
+    "actual_cost_usd": 9.969e-05,
+    "settled_at": "2026-11-20T20:49:38.411131+00:00"
+  },
+  {
+    "attempt_id": "3db1beaf56de4036b3942b15a1181f57",
+    "run_id": "finx-gpt_oss-F-01",
+    "request_hash": "320e23b414457d468ae2ba91738caf78465e09ee75b5c23931fafa62d619ba22",
+    "reserved_usd": 0.00047514,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:49:36.785897+00:00",
+    "actual_cost_usd": 7.007999999999999e-05,
+    "settled_at": "2026-11-20T20:49:38.259875+00:00"
+  },
+  {
+    "attempt_id": "15e413aca3574ed1b64db553578163ec",
+    "run_id": "finx-gpt_oss-F-01",
+    "request_hash": "ac6bfe65300a5b5f9d14bc294633ad549e8330f0449e0666935bef31988c8e16",
+    "reserved_usd": 0.0005033700000000001,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:49:38.282373+00:00",
+    "actual_cost_usd": 8.369999999999999e-05,
+    "settled_at": "2026-11-20T20:49:40.207271+00:00"
+  },
+  {
+    "attempt_id": "1dc3501f494a45068cb06b1db8d320ab",
+    "run_id": "finx-gpt_oss-E-02",
+    "request_hash": "0d5be26918afa4957b9ded305e61cff9f4d09afc44e01893df8c534d9ea38ada",
+    "reserved_usd": 0.0006425399999999999,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:49:38.439078+00:00",
+    "actual_cost_usd": 0.00015417,
+    "settled_at": "2026-11-20T20:49:42.982716+00:00"
+  },
+  {
+    "attempt_id": "42cc1c7c0bf543319f57113ff320adf2",
+    "run_id": "finx-gpt_oss-F-01",
+    "request_hash": "75d932d61360cf65bea3352b356cff4998cdee6df92182179463352c62435070",
+    "reserved_usd": 0.00053502,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:49:40.234100+00:00",
+    "actual_cost_usd": 0.00013058999999999998,
+    "settled_at": "2026-11-20T20:49:44.841669+00:00"
+  },
+  {
+    "attempt_id": "1e57b6a5b6d946b7a22ad0f96933777d",
+    "run_id": "finx-gpt_oss-F-02",
+    "request_hash": "20b34a7aa6056f8abfdc29a835c0cf405fac466a9eab97528b2a96a88e951361",
+    "reserved_usd": 0.00041049,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:49:43.370112+00:00",
+    "actual_cost_usd": 4.905e-05,
+    "settled_at": "2026-11-20T20:49:44.619175+00:00"
+  },
+  {
+    "attempt_id": "ed7aba097f7c4abab2491ada5298178a",
+    "run_id": "finx-gpt_oss-F-02",
+    "request_hash": "f8885f6f12a65449c7d79a4df1815c67a69f1c07514719172523ed683c3110cb",
+    "reserved_usd": 0.00042251999999999996,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:49:44.641130+00:00",
+    "actual_cost_usd": 5.01e-05,
+    "settled_at": "2026-11-20T20:49:45.635145+00:00"
+  },
+  {
+    "attempt_id": "83a7784458934cd596fe30e8e78b1af2",
+    "run_id": "finx-gpt_oss-F-01",
+    "request_hash": "ab248da24cf8c92111d3468d6b4c2a4fae84d4759f16b3970361dce0f01e86c7",
+    "reserved_usd": 0.0005864700000000001,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:49:44.861280+00:00",
+    "actual_cost_usd": 0.00010541999999999999,
+    "settled_at": "2026-11-20T20:49:47.092271+00:00"
+  },
+  {
+    "attempt_id": "e9e574f47e2a4ddf966e501b20e8718e",
+    "run_id": "finx-gpt_oss-F-02",
+    "request_hash": "247322fe2e45eb040e251b03985b48d2bc880634183eb23e8f70a20faeb09f6e",
+    "reserved_usd": 0.00044676,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:49:45.659230+00:00",
+    "actual_cost_usd": 5.604e-05,
+    "settled_at": "2026-11-20T20:49:46.540623+00:00"
+  },
+  {
+    "attempt_id": "08154e5376764b9db5cb164f41c09c3c",
+    "run_id": "finx-gpt_oss-F-02",
+    "request_hash": "f9e14398e2c8401b040ae2e2f2dfc8fee32780b50e02009434a8dd241c3c2f57",
+    "reserved_usd": 0.00047514,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:49:46.564709+00:00",
+    "actual_cost_usd": 7.007999999999999e-05,
+    "settled_at": "2026-11-20T20:49:48.246073+00:00"
+  },
+  {
+    "attempt_id": "fa3bd1b3198e4913822ed3da9242e056",
+    "run_id": "finx-gpt_oss-F-01",
+    "request_hash": "01f8e8382240234f57cf0f674a3ed73f549330a726d00453fcec403b7b069d74",
+    "reserved_usd": 0.00061311,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:49:47.111818+00:00",
+    "actual_cost_usd": 0.00012875999999999998,
+    "settled_at": "2026-11-20T20:49:50.808747+00:00"
+  },
+  {
+    "attempt_id": "e4e59f326fff4bc0b69859061ebd71e9",
+    "run_id": "finx-gpt_oss-F-02",
+    "request_hash": "b8336c8e48663641b4e835d0b9cab6a66006e6a85a0180592258a190c0394b32",
+    "reserved_usd": 0.0005033700000000001,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:49:48.270980+00:00",
+    "actual_cost_usd": 0.000129,
+    "settled_at": "2026-11-20T20:49:52.771088+00:00"
+  },
+  {
+    "attempt_id": "8862381eb724482d8fb50427e57c91c2",
+    "run_id": "finx-gpt_oss-F-02",
+    "request_hash": "f93da64e5b5406ee065dc8422f28bc804f094bbe3541a1a7964469b5a69014b2",
+    "reserved_usd": 0.0005595299999999999,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:49:52.789401+00:00",
+    "actual_cost_usd": 9.338999999999999e-05,
+    "settled_at": "2026-11-20T20:49:54.727701+00:00"
+  },
+  {
+    "attempt_id": "39eb6706ca6f47a8ba5435f06e7fcbff",
+    "run_id": "finx-gpt_oss-F-02",
+    "request_hash": "1484794a3b93d0282292aad2cfe5c126aae7b18bd6c9ea45cf9b3af4584ca5d5",
+    "reserved_usd": 0.00059184,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:49:54.756248+00:00",
+    "actual_cost_usd": 0.00011462999999999999,
+    "settled_at": "2026-11-20T20:49:57.220551+00:00"
+  },
+  {
+    "attempt_id": "cf6314b1318741999c3e113e6b2a0d7d",
+    "run_id": "finx-gpt_oss-F-02",
+    "request_hash": "ded50b4051c97ba6b96dacd7de123aefaf4d75f434dec3d354f24ffc90fe0490",
+    "reserved_usd": 0.00062889,
+    "state": "response_saved",
+    "started_at": "2026-11-20T20:49:57.241710+00:00",
+    "actual_cost_usd": 0.00014130000000000002,
+    "settled_at": "2026-11-20T20:50:00.943931+00:00"
+  },
+  {
+    "attempt_id": "42411bf6c6144785934823dad7be487e",
+    "run_id": "finx-qwen235-A-02",
+    "request_hash": "0fd0ad928ae21570f6ef75a57cb599e6e9c9f5d2059f6379efe0337746a02b82",
+    "reserved_usd": 0.00201816,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:06:49.919566+00:00",
+    "actual_cost_usd": 0.0004143,
+    "settled_at": "2026-11-20T21:07:00.037536+00:00"
+  },
+  {
+    "attempt_id": "a05cf166c7e840c49c7f700bd4084ee0",
+    "run_id": "finx-qwen235-A-01",
+    "request_hash": "0fd0ad928ae21570f6ef75a57cb599e6e9c9f5d2059f6379efe0337746a02b82",
+    "reserved_usd": 0.00201816,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:06:49.926875+00:00",
+    "actual_cost_usd": 0.0004143,
+    "settled_at": "2026-11-20T21:07:00.031173+00:00"
+  },
+  {
+    "attempt_id": "d6cbf56882f04e5c9004410a86b09b38",
+    "run_id": "finx-qwen235-A-01",
+    "request_hash": "a7213b7262aa5a931dc9cfab73170899ac1e11f9f48b7a12f9418b677f983d5d",
+    "reserved_usd": 0.00254876,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:07:00.066067+00:00",
+    "actual_cost_usd": 0.00048098,
+    "settled_at": "2026-11-20T21:07:05.660618+00:00"
+  },
+  {
+    "attempt_id": "e2f89c8bb6ee4980b62b39701c656dab",
+    "run_id": "finx-qwen235-A-02",
+    "request_hash": "bd5a8675c34fef143b67255ee9ee7d40ff0e02116de87e1649b690db770a5032",
+    "reserved_usd": 0.00254876,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:07:00.072132+00:00",
+    "actual_cost_usd": 0.00048098,
+    "settled_at": "2026-11-20T21:07:03.845853+00:00"
+  },
+  {
+    "attempt_id": "3731f43372434865989356b19155654c",
+    "run_id": "finx-qwen235-A-02",
+    "request_hash": "d54a2c67aaac82d8c92591a7a8c9f7360cafd6306274522d200716e023735f53",
+    "reserved_usd": 0.0026740600000000002,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:07:03.874882+00:00",
+    "actual_cost_usd": 0.0005208000000000001,
+    "settled_at": "2026-11-20T21:07:07.821270+00:00"
+  },
+  {
+    "attempt_id": "b39e7910e37f4cd9bb5dd6cb3b868df5",
+    "run_id": "finx-qwen235-A-01",
+    "request_hash": "b85a58018951e7a0b2a3d88ef12693c5ab43b8dd01c95a14b3bece488f072948",
+    "reserved_usd": 0.0026740600000000002,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:07:05.687809+00:00",
+    "actual_cost_usd": 0.0005208000000000001,
+    "settled_at": "2026-11-20T21:07:08.783742+00:00"
+  },
+  {
+    "attempt_id": "41927080719c4d8ebd37ae12f18392f6",
+    "run_id": "finx-qwen235-A-02",
+    "request_hash": "b24cf37566ed7919ba10ba3fbc2be7ba406925b88c60349a93a77cf4f016ba95",
+    "reserved_usd": 0.00279866,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:07:07.849004+00:00",
+    "actual_cost_usd": 0.00059456,
+    "settled_at": "2026-11-20T21:07:13.334205+00:00"
+  },
+  {
+    "attempt_id": "17dedbca22834e4eaf03a10ae3d674aa",
+    "run_id": "finx-qwen235-A-01",
+    "request_hash": "9195bb131d8447b3450be03c7a0087ebe9361155813d655876709897322f4416",
+    "reserved_usd": 0.00279866,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:07:08.810546+00:00",
+    "actual_cost_usd": 0.00058016,
+    "settled_at": "2026-11-20T21:07:14.984540+00:00"
+  },
+  {
+    "attempt_id": "a526dcdb827e4ca4b217426b2176a4d7",
+    "run_id": "finx-qwen235-A-02",
+    "request_hash": "c8ecb3d3c09ad5ccc2851dd1372a84d295f7f1302bf054cb107c7de50a9b945a",
+    "reserved_usd": 0.0029630200000000002,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:07:13.363206+00:00",
+    "actual_cost_usd": 0.0005997200000000001,
+    "settled_at": "2026-11-20T21:07:18.114048+00:00"
+  },
+  {
+    "attempt_id": "23ee629b53df404ca7c32289a5cf811a",
+    "run_id": "finx-qwen235-A-01",
+    "request_hash": "89c843d980466a844cfdb564da30522d2da0ea2bebd0a7d6f198746ac58601a9",
+    "reserved_usd": 0.0029528,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:07:15.013054+00:00",
+    "actual_cost_usd": 0.0005972000000000001,
+    "settled_at": "2026-11-20T21:07:19.642731+00:00"
+  },
+  {
+    "attempt_id": "7bf9ad610c7845f99c73dd3ab4f52ea0",
+    "run_id": "finx-qwen235-A-02",
+    "request_hash": "03e513d1f01db2a676aaa02ba55859bf209e50b497a6db1818b9f2c63c6e29ec",
+    "reserved_usd": 0.0030614400000000003,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:07:18.144259+00:00",
+    "actual_cost_usd": 0.0007165000000000001,
+    "settled_at": "2026-11-20T21:07:25.464413+00:00"
+  },
+  {
+    "attempt_id": "ac85a5c47fe14932977334823d734ac5",
+    "run_id": "finx-qwen235-A-01",
+    "request_hash": "f93c639094e9449725e979eb6b8a6e40e1341794467bdc3e3f5cc1e48050381e",
+    "reserved_usd": 0.0030512200000000003,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:07:19.670072+00:00",
+    "actual_cost_usd": 0.0007067800000000001,
+    "settled_at": "2026-11-20T21:07:30.496821+00:00"
+  },
+  {
+    "attempt_id": "35b763ae2bac481099da7497f03a589d",
+    "run_id": "finx-qwen235-B-01",
+    "request_hash": "656cd7f371efead7f54b3065b4110471ac734763c7c5aeaec110a0ec1d9764c2",
+    "reserved_usd": 0.00209222,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:07:25.883996+00:00",
+    "actual_cost_usd": 0.00040026000000000005,
+    "settled_at": "2026-11-20T21:07:36.863840+00:00"
+  },
+  {
+    "attempt_id": "bd7b4e3997c14393845df91e42d9772a",
+    "run_id": "finx-qwen235-B-02",
+    "request_hash": "656cd7f371efead7f54b3065b4110471ac734763c7c5aeaec110a0ec1d9764c2",
+    "reserved_usd": 0.00209222,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:07:30.913055+00:00",
+    "actual_cost_usd": 0.00044346,
+    "settled_at": "2026-11-20T21:07:40.756734+00:00"
+  },
+  {
+    "attempt_id": "a1a171c1b62d4e6baf1e59b3f13e7adc",
+    "run_id": "finx-qwen235-B-01",
+    "request_hash": "7f11524b5f484bf7c5a2fc0f9aaa416ebec0c0346d3f7ee18e8b28858b9ff34f",
+    "reserved_usd": 0.00262282,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:07:36.900471+00:00",
+    "actual_cost_usd": 0.00049414,
+    "settled_at": "2026-11-20T21:07:43.094556+00:00"
+  },
+  {
+    "attempt_id": "c1e4e27d4c0d4789926e16620d737f68",
+    "run_id": "finx-qwen235-B-02",
+    "request_hash": "acd8e62bcaeae2d9ce660f20027a604475c878184019982a2a72cf5ecfe33ed9",
+    "reserved_usd": 0.00274126,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:07:40.796325+00:00",
+    "actual_cost_usd": 0.00053284,
+    "settled_at": "2026-11-20T21:07:44.018495+00:00"
+  },
+  {
+    "attempt_id": "cc088cc5c47c4999a24b1ef8eceef0af",
+    "run_id": "finx-qwen235-B-01",
+    "request_hash": "dc111d21fe7f22d2f244e946ef070d84d4baeeb38394525ee02b046e43285de2",
+    "reserved_usd": 0.0027481199999999997,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:07:43.119640+00:00",
+    "actual_cost_usd": 0.00053396,
+    "settled_at": "2026-11-20T21:07:45.626756+00:00"
+  },
+  {
+    "attempt_id": "65a43ab5b6df46c3afe296205fa1d686",
+    "run_id": "finx-qwen235-B-02",
+    "request_hash": "96ec7a6e6460c953e717356bed3cc2e4d555bc9851f3364b41ef934420696c07",
+    "reserved_usd": 0.00286586,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:07:44.046140+00:00",
+    "actual_cost_usd": 0.0005826000000000001,
+    "settled_at": "2026-11-20T21:07:49.535933+00:00"
+  },
+  {
+    "attempt_id": "60cabf47540a451ebed52c3f7be79052",
+    "run_id": "finx-qwen235-B-01",
+    "request_hash": "140351adf2d94f9a0f62511251f7fa9afd55b85b583539903a680e640ffb0a7b",
+    "reserved_usd": 0.00287272,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:07:45.654553+00:00",
+    "actual_cost_usd": 0.00058772,
+    "settled_at": "2026-11-20T21:07:49.643549+00:00"
+  },
+  {
+    "attempt_id": "0726e21a961b468291ba4c72009d23b3",
+    "run_id": "finx-qwen235-B-02",
+    "request_hash": "c36ad66f1bbe0ba3a0a054e4a218ac8af419cc69741e7a0b6c150d98e60fb089",
+    "reserved_usd": 0.00300866,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:07:49.567096+00:00",
+    "actual_cost_usd": 0.00064596,
+    "settled_at": "2026-11-20T21:07:52.873273+00:00"
+  },
+  {
+    "attempt_id": "e8fdf1f3d44544c3b205217b72068d60",
+    "run_id": "finx-qwen235-B-01",
+    "request_hash": "72f2ebc0000111ab6c6e18ffd23fdadc81bc873481409487d33dec1bcaeb8211",
+    "reserved_usd": 0.00301972,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:07:49.674355+00:00",
+    "actual_cost_usd": 0.0006413800000000001,
+    "settled_at": "2026-11-20T21:07:52.142161+00:00"
+  },
+  {
+    "attempt_id": "84349d2be17d48fa90074baf6bd9a6c7",
+    "run_id": "finx-qwen235-B-01",
+    "request_hash": "27085abc5a303ba176553fa60d190e8f8054e29d3ee22728905e81f8ca464613",
+    "reserved_usd": 0.0031728800000000003,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:07:52.173414+00:00",
+    "actual_cost_usd": 0.00071668,
+    "settled_at": "2026-11-20T21:07:56.817400+00:00"
+  },
+  {
+    "attempt_id": "d19a1ee0000f49d291456c27825c63c4",
+    "run_id": "finx-qwen235-B-02",
+    "request_hash": "b795da11c617518e268cc75fa5f7b60e3a2de7938254fe1c71bfe102ecfb9110",
+    "reserved_usd": 0.0031693800000000003,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:07:52.906119+00:00",
+    "actual_cost_usd": 0.0006639800000000001,
+    "settled_at": "2026-11-20T21:07:56.034064+00:00"
+  },
+  {
+    "attempt_id": "804b20f538274dfc98d77f76f2afb8a1",
+    "run_id": "finx-qwen235-B-02",
+    "request_hash": "acce1897071d6da55b6add98e4d7f42986f470355a44072a212815a02d924756",
+    "reserved_usd": 0.00326962,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:07:56.060423+00:00",
+    "actual_cost_usd": 0.0007617200000000001,
+    "settled_at": "2026-11-20T21:08:01.407520+00:00"
+  },
+  {
+    "attempt_id": "578bcd45a30f44848d785d5ba99acf7a",
+    "run_id": "finx-qwen235-C-01",
+    "request_hash": "d40af910d2a5be9cd21834832417fdee7aa4fac732f5f79b399e3cf9b73fe0c5",
+    "reserved_usd": 0.0021020200000000005,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:07:57.285265+00:00",
+    "actual_cost_usd": 0.00042886000000000004,
+    "settled_at": "2026-11-20T21:08:04.579787+00:00"
+  },
+  {
+    "attempt_id": "bd94ffa695f14bd2904dd376ab77376f",
+    "run_id": "finx-qwen235-C-02",
+    "request_hash": "d40af910d2a5be9cd21834832417fdee7aa4fac732f5f79b399e3cf9b73fe0c5",
+    "reserved_usd": 0.0021020200000000005,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:08:01.861591+00:00",
+    "actual_cost_usd": 0.00044486,
+    "settled_at": "2026-11-20T21:08:11.014669+00:00"
+  },
+  {
+    "attempt_id": "fd66bcf083f343a5987e7fee4d53dd8f",
+    "run_id": "finx-qwen235-C-01",
+    "request_hash": "edfb83049fccdd3434f9c7b43373db5a3dcff83e416eda3ec8a34aefd8c5cbf4",
+    "reserved_usd": 0.00263262,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:08:04.614113+00:00",
+    "actual_cost_usd": 0.00054034,
+    "settled_at": "2026-11-20T21:08:10.270015+00:00"
+  },
+  {
+    "attempt_id": "f63fd6f2dd8c4aa4abf42a40bd305b06",
+    "run_id": "finx-qwen235-C-01",
+    "request_hash": "c8a8f04c6f025e761e72f6aea7aa75bc8ec2127ea0619300084ed0d0d16e3cb4",
+    "reserved_usd": 0.0028753800000000003,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:08:10.301442+00:00",
+    "actual_cost_usd": 0.000584,
+    "settled_at": "2026-11-20T21:08:12.926645+00:00"
+  },
+  {
+    "attempt_id": "c53ba8d907bc42cbb69e20b8626051ef",
+    "run_id": "finx-qwen235-C-02",
+    "request_hash": "68fa24c56c3ec611d22d40c1dc55f87725a2f07672bfcd5903dcd257ba61acf7",
+    "reserved_usd": 0.0027510600000000005,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:08:11.050917+00:00",
+    "actual_cost_usd": 0.00058704,
+    "settled_at": "2026-11-20T21:08:18.109900+00:00"
+  },
+  {
+    "attempt_id": "7ef67b72416340ffa35ac5955fdd39a5",
+    "run_id": "finx-qwen235-C-01",
+    "request_hash": "d82980d85738ba612bd8b85c6b4415565a818ee741e05fc410a4a385a1297436",
+    "reserved_usd": 0.00301804,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:08:12.958314+00:00",
+    "actual_cost_usd": 0.0006497600000000001,
+    "settled_at": "2026-11-20T21:08:18.616502+00:00"
+  },
+  {
+    "attempt_id": "8a548d0d49e5436180d5ee82d94403d5",
+    "run_id": "finx-qwen235-C-02",
+    "request_hash": "24f47b008df383e5c40af6fd0e7ae8f6d14424b831e522e0d134f337eb2b15ac",
+    "reserved_usd": 0.0030127200000000004,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:08:18.144398+00:00",
+    "actual_cost_usd": 0.0006079800000000002,
+    "settled_at": "2026-11-20T21:08:20.089728+00:00"
+  },
+  {
+    "attempt_id": "c6ad592c87d1476585e68ad55e3bd352",
+    "run_id": "finx-qwen235-C-01",
+    "request_hash": "544e493e128c3d1ce91ea2579fbef110b550c4814cb0470a72325f94b8a7e66b",
+    "reserved_usd": 0.0031812800000000007,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:08:18.648625+00:00",
+    "actual_cost_usd": 0.0007594000000000001,
+    "settled_at": "2026-11-20T21:08:23.111332+00:00"
+  },
+  {
+    "attempt_id": "6cb0811c06b84b04a81ef9edcba2af46",
+    "run_id": "finx-qwen235-C-02",
+    "request_hash": "4abd4a98d10449d20b73d87999fbce9fdf55a16209d21e4b9347520bbce15d65",
+    "reserved_usd": 0.0031111400000000005,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:08:20.116662+00:00",
+    "actual_cost_usd": 0.0007271600000000001,
+    "settled_at": "2026-11-20T21:08:24.430427+00:00"
+  },
+  {
+    "attempt_id": "bec495093b98493d9de122ea395f5603",
+    "run_id": "finx-qwen235-D-01",
+    "request_hash": "920b66a5dab298b3ec8069f7b38920757c56a6c5a21fb88c40462d805284f77e",
+    "reserved_usd": 0.0020944600000000002,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:08:23.523978+00:00",
+    "actual_cost_usd": 0.0004330600000000001,
+    "settled_at": "2026-11-20T21:08:33.350067+00:00"
+  },
+  {
+    "attempt_id": "109c08658487464eb56e7a5ccac36883",
+    "run_id": "finx-qwen235-D-02",
+    "request_hash": "920b66a5dab298b3ec8069f7b38920757c56a6c5a21fb88c40462d805284f77e",
+    "reserved_usd": 0.0020944600000000002,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:08:24.892433+00:00",
+    "actual_cost_usd": 0.0004330600000000001,
+    "settled_at": "2026-11-20T21:08:33.285895+00:00"
+  },
+  {
+    "attempt_id": "239c5250d91346c2898ef879b77fddba",
+    "run_id": "finx-qwen235-D-02",
+    "request_hash": "1255ab19b54060c1537806e9049b6aa134237958affd916bad441c50002e52ba",
+    "reserved_usd": 0.0026250600000000002,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:08:33.323582+00:00",
+    "actual_cost_usd": 0.0005445399999999999,
+    "settled_at": "2026-11-20T21:08:37.306595+00:00"
+  },
+  {
+    "attempt_id": "9c20c84be7614fba8849604efabdbfc8",
+    "run_id": "finx-qwen235-D-01",
+    "request_hash": "f0f99b703974523157b36d18044c300983c7289fe177215ec4ccf2e9e558f23d",
+    "reserved_usd": 0.0026250600000000002,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:08:33.386167+00:00",
+    "actual_cost_usd": 0.0005445399999999999,
+    "settled_at": "2026-11-20T21:08:36.997464+00:00"
+  },
+  {
+    "attempt_id": "404a8f1488ed44378f4d62f86ebfc13e",
+    "run_id": "finx-qwen235-D-01",
+    "request_hash": "c7d71581cba2965aff6be90dc9adf14c8697c761abf11cc3c1f5aea1726f2121",
+    "reserved_usd": 0.0028678200000000005,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:08:37.028497+00:00",
+    "actual_cost_usd": 0.0006034000000000001,
+    "settled_at": "2026-11-20T21:08:40.952355+00:00"
+  },
+  {
+    "attempt_id": "ff5e9a1ef05c412e8ee5c5cf416022a3",
+    "run_id": "finx-qwen235-D-02",
+    "request_hash": "dab36c56df321f4f559e605867f6c6d6c8840343847d78c90d1398f97a1c91f8",
+    "reserved_usd": 0.0028678200000000005,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:08:37.338733+00:00",
+    "actual_cost_usd": 0.0006034000000000001,
+    "settled_at": "2026-11-20T21:08:40.941905+00:00"
+  },
+  {
+    "attempt_id": "c0f3996a08ad4b1e91907bf4ed16ac7c",
+    "run_id": "finx-qwen235-D-02",
+    "request_hash": "b07fc2ebd94a9876a058fa21739ee48b703a3cc8360e616c943d668a0cee9333",
+    "reserved_usd": 0.00302308,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:08:40.974079+00:00",
+    "actual_cost_usd": 0.00063742,
+    "settled_at": "2026-11-20T21:08:43.977407+00:00"
+  },
+  {
+    "attempt_id": "4776551680054073876177fd590f98f0",
+    "run_id": "finx-qwen235-D-01",
+    "request_hash": "6363846529acc317231cbbcc0592cf6977b8a777f0e36cab3c76dc9e833592f3",
+    "reserved_usd": 0.00302308,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:08:40.987224+00:00",
+    "actual_cost_usd": 0.00063742,
+    "settled_at": "2026-11-20T21:08:43.763624+00:00"
+  },
+  {
+    "attempt_id": "5bfae5c69f074d49987cc61d418739df",
+    "run_id": "finx-qwen235-D-01",
+    "request_hash": "8ea1ad7d2001035041b788464cc87fd9d2360079dd3c090a8fe0945f62f8643f",
+    "reserved_usd": 0.0031476800000000004,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:08:43.790057+00:00",
+    "actual_cost_usd": 0.00069198,
+    "settled_at": "2026-11-20T21:08:46.629880+00:00"
+  },
+  {
+    "attempt_id": "a7ea9273570a49c0a365a6915803f25f",
+    "run_id": "finx-qwen235-D-02",
+    "request_hash": "981dc2e75feee9f7c9b6fa9bd3f55f51b601ef7e63d5f7f536e535f17e7eccf4",
+    "reserved_usd": 0.0031476800000000004,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:08:44.004843+00:00",
+    "actual_cost_usd": 0.0007543800000000001,
+    "settled_at": "2026-11-20T21:08:51.769655+00:00"
+  },
+  {
+    "attempt_id": "6621f17c3f0f49b683aeb5ba52021409",
+    "run_id": "finx-qwen235-D-01",
+    "request_hash": "f6628185eb50e1d35fc30e967567e719268939651dc764c3a46addfb60c86064",
+    "reserved_usd": 0.0032993000000000002,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:08:46.665005+00:00",
+    "actual_cost_usd": 0.0007939600000000001,
+    "settled_at": "2026-11-20T21:08:53.002689+00:00"
+  },
+  {
+    "attempt_id": "a09228da3616451cae1b811536f5a154",
+    "run_id": "finx-qwen235-E-01",
+    "request_hash": "ad650197a1eb208d7a20ec484d566104e630789291fd7603397ec57564ac57c2",
+    "reserved_usd": 0.0021245600000000006,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:08:52.170573+00:00",
+    "actual_cost_usd": 0.00041216,
+    "settled_at": "2026-11-20T21:08:58.645243+00:00"
+  },
+  {
+    "attempt_id": "e104461d84da4a49952bdda4c9a309af",
+    "run_id": "finx-qwen235-E-02",
+    "request_hash": "ad650197a1eb208d7a20ec484d566104e630789291fd7603397ec57564ac57c2",
+    "reserved_usd": 0.0021245600000000006,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:08:53.417231+00:00",
+    "actual_cost_usd": 0.00041216,
+    "settled_at": "2026-11-20T21:08:59.606297+00:00"
+  },
+  {
+    "attempt_id": "bf17aab1abec418dba5bfaa600e80ce1",
+    "run_id": "finx-qwen235-E-01",
+    "request_hash": "2b8d7c79e5e6cd68dddc1a4cc18c4b04a2f5c6d5152090540d49c1e8ad64e27f",
+    "reserved_usd": 0.00265516,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:08:58.682308+00:00",
+    "actual_cost_usd": 0.00055084,
+    "settled_at": "2026-11-20T21:09:02.155851+00:00"
+  },
+  {
+    "attempt_id": "bf06740b9966481f9a1836a02ae46d4a",
+    "run_id": "finx-qwen235-E-02",
+    "request_hash": "6b549e66e100e5c540c03bac8687bed4b9ffe802fa72f8a12b4152e716aef14a",
+    "reserved_usd": 0.00265516,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:08:59.641712+00:00",
+    "actual_cost_usd": 0.00050604,
+    "settled_at": "2026-11-20T21:09:03.141504+00:00"
+  },
+  {
+    "attempt_id": "6e62e7cd72774cdca1af11363436a521",
+    "run_id": "finx-qwen235-E-01",
+    "request_hash": "9876f340827ad1a8a5c323c072c233ea1dc64c6e53651ee11ab857535c142162",
+    "reserved_usd": 0.00289792,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:09:02.186889+00:00",
+    "actual_cost_usd": 0.0006105,
+    "settled_at": "2026-11-20T21:09:07.012369+00:00"
+  },
+  {
+    "attempt_id": "b45c4ef8767b4b5cace9eb19f0f6f239",
+    "run_id": "finx-qwen235-E-02",
+    "request_hash": "e740b541c082c6856d390949d4c475735b99c44b30725163d916f17ce9eb42d2",
+    "reserved_usd": 0.0027804600000000002,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:09:03.171177+00:00",
+    "actual_cost_usd": 0.00054586,
+    "settled_at": "2026-11-20T21:09:09.205680+00:00"
+  },
+  {
+    "attempt_id": "15b0cf0d84b24f9984559db9ca271971",
+    "run_id": "finx-qwen235-E-01",
+    "request_hash": "aa3ebc7151bbcabed9c30e6a898ffc9ad07910ff2e362491151f5a60ef9bc8ea",
+    "reserved_usd": 0.00305654,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:09:07.045653+00:00",
+    "actual_cost_usd": 0.0006222600000000001,
+    "settled_at": "2026-11-20T21:09:10.202699+00:00"
+  },
+  {
+    "attempt_id": "350facfe07ec41aab7ad90e2865d9940",
+    "run_id": "finx-qwen235-E-02",
+    "request_hash": "d84d5dcb26c8582e2492c31ce34528880a55b1d65cd8f3461c194378d53d0653",
+    "reserved_usd": 0.0029050600000000005,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:09:09.235404+00:00",
+    "actual_cost_usd": 0.00060282,
+    "settled_at": "2026-11-20T21:09:13.009122+00:00"
+  },
+  {
+    "attempt_id": "4cbc2270eb1a4dba85ca46a8eda90950",
+    "run_id": "finx-qwen235-E-01",
+    "request_hash": "354e2fb15bae42beacccfd35b7c410457d170c2109e7ced5268d7f69a3e81116",
+    "reserved_usd": 0.00315496,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:09:10.231348+00:00",
+    "actual_cost_usd": 0.0007550400000000001,
+    "settled_at": "2026-11-20T21:09:15.245963+00:00"
+  },
+  {
+    "attempt_id": "9b10a396a2b34cdcb1428d5f73191636",
+    "run_id": "finx-qwen235-E-02",
+    "request_hash": "81920c096ff7830c4391de98e00e0156813cd9a4c203c55835536859e5f84599",
+    "reserved_usd": 0.0030552800000000005,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:09:13.041048+00:00",
+    "actual_cost_usd": 0.0006218400000000001,
+    "settled_at": "2026-11-20T21:09:16.406317+00:00"
+  },
+  {
+    "attempt_id": "4ee4985955b1436b9896cc49f219d38e",
+    "run_id": "finx-qwen235-F-01",
+    "request_hash": "0fd0ad928ae21570f6ef75a57cb599e6e9c9f5d2059f6379efe0337746a02b82",
+    "reserved_usd": 0.00201816,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:09:15.642975+00:00",
+    "actual_cost_usd": 0.00038710000000000003,
+    "settled_at": "2026-11-20T21:09:25.109926+00:00"
+  },
+  {
+    "attempt_id": "b11bcce7f8dd4b92bdf133480211b1a1",
+    "run_id": "finx-qwen235-E-02",
+    "request_hash": "ddd8c5025b93224a326c1c762cb13c53c20a315bcd8d49c137ed6d4c6fdd7db6",
+    "reserved_usd": 0.0031536999999999997,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:09:16.434082+00:00",
+    "actual_cost_usd": 0.0007946200000000001,
+    "settled_at": "2026-11-20T21:09:28.045695+00:00"
+  },
+  {
+    "attempt_id": "3bf002db260640808c8b4229e3c1c3b1",
+    "run_id": "finx-qwen235-F-01",
+    "request_hash": "07319b635dac610b6c5534d5dc3c9cd7a3940abceac8e51054857b1e73ed1760",
+    "reserved_usd": 0.00254876,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:09:25.145780+00:00",
+    "actual_cost_usd": 0.00048098,
+    "settled_at": "2026-11-20T21:09:30.408995+00:00"
+  },
+  {
+    "attempt_id": "89b372aa3bd949fd8114a452c0bce85d",
+    "run_id": "finx-qwen235-F-02",
+    "request_hash": "0fd0ad928ae21570f6ef75a57cb599e6e9c9f5d2059f6379efe0337746a02b82",
+    "reserved_usd": 0.00201816,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:09:28.466208+00:00",
+    "actual_cost_usd": 0.0004143,
+    "settled_at": "2026-11-20T21:09:37.030761+00:00"
+  },
+  {
+    "attempt_id": "4a023b5c11fa439383ed964c9f17674b",
+    "run_id": "finx-qwen235-F-01",
+    "request_hash": "ecfa51caf107eb139d226c071115d58bb25830d314fc85ce791e95ee81ba8d30",
+    "reserved_usd": 0.0026740600000000002,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:09:30.431153+00:00",
+    "actual_cost_usd": 0.0005208000000000001,
+    "settled_at": "2026-11-20T21:09:34.398630+00:00"
+  },
+  {
+    "attempt_id": "b8e3a3fb30274e8db9740283bb4a433a",
+    "run_id": "finx-qwen235-F-01",
+    "request_hash": "1cbe0867331a9953d0cee7c1aa664d88b0540bed218e395a008c175857cb4ac1",
+    "reserved_usd": 0.00279866,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:09:34.425573+00:00",
+    "actual_cost_usd": 0.00058016,
+    "settled_at": "2026-11-20T21:09:39.362096+00:00"
+  },
+  {
+    "attempt_id": "5bb9dc19c4e74d0db2a1aa7426e652e4",
+    "run_id": "finx-qwen235-F-02",
+    "request_hash": "1e3887cb957406d06f3a73f3b2d55cf4cd9c1a5f78a03b925b20909b66c51093",
+    "reserved_usd": 0.00254876,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:09:37.068774+00:00",
+    "actual_cost_usd": 0.00048098,
+    "settled_at": "2026-11-20T21:09:41.060998+00:00"
+  },
+  {
+    "attempt_id": "c2df9f804ca34e7186219e8e18d9a248",
+    "run_id": "finx-qwen235-F-01",
+    "request_hash": "7d2488c06f3a233b0ef1c93a3e5b71d2a951677113d8bba390adc193d7769684",
+    "reserved_usd": 0.0029505600000000005,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:09:39.394989+00:00",
+    "actual_cost_usd": 0.0005972000000000001,
+    "settled_at": "2026-11-20T21:09:41.473985+00:00"
+  },
+  {
+    "attempt_id": "4b6943226a3a4cfd8cd7936779468e74",
+    "run_id": "finx-qwen235-F-02",
+    "request_hash": "697e2b0ce9dcc9c94e64895c84bc8805680333ebca7286576c546659e69ed334",
+    "reserved_usd": 0.0026740600000000002,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:09:41.089234+00:00",
+    "actual_cost_usd": 0.0005208000000000001,
+    "settled_at": "2026-11-20T21:09:44.915581+00:00"
+  },
+  {
+    "attempt_id": "ea7aeec0a615496795faaf2336f2d1cf",
+    "run_id": "finx-qwen235-F-01",
+    "request_hash": "7d3c1ae1eede1ca56061be281972a370b8478f61e7b1c14f0d0b23eaac6e9440",
+    "reserved_usd": 0.0030489800000000006,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:09:41.502431+00:00",
+    "actual_cost_usd": 0.0007859800000000001,
+    "settled_at": "2026-11-20T21:09:51.484443+00:00"
+  },
+  {
+    "attempt_id": "c85fb14006ed48819f9576647d2cbdf7",
+    "run_id": "finx-qwen235-F-02",
+    "request_hash": "f6fa8d7146a17cfbc5c672dee61e7f03e48588959a7fca5f3eafe6394dd39509",
+    "reserved_usd": 0.00279866,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:09:44.944213+00:00",
+    "actual_cost_usd": 0.0005841600000000001,
+    "settled_at": "2026-11-20T21:09:48.026894+00:00"
+  },
+  {
+    "attempt_id": "3ae4bf745ad547a385d9e4eace03c51d",
+    "run_id": "finx-qwen235-F-02",
+    "request_hash": "29c839854c4873739e200db815e9322eedac50ce9af1bad66b1bad9ffd4f5e94",
+    "reserved_usd": 0.0029563000000000002,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:09:48.060088+00:00",
+    "actual_cost_usd": 0.0006467,
+    "settled_at": "2026-11-20T21:09:53.571399+00:00"
+  },
+  {
+    "attempt_id": "b5d09494b40041f2a0c26b2c9d259423",
+    "run_id": "finx-qwen235-F-02",
+    "request_hash": "12884e4bcdfd385f29d2d7fb006a5e3585557eedbaae9050beb9c6181f31329a",
+    "reserved_usd": 0.00312346,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:09:53.599932+00:00",
+    "actual_cost_usd": 0.0006561400000000002,
+    "settled_at": "2026-11-20T21:09:57.241542+00:00"
+  },
+  {
+    "attempt_id": "6edd980d7257458c85cc940c5de172ca",
+    "run_id": "finx-qwen235-F-02",
+    "request_hash": "97bcbd94323c458462da95a22304e8421a25854d2cec940dc31a9d63c2d6454e",
+    "reserved_usd": 0.003223700000000001,
+    "state": "response_saved",
+    "started_at": "2026-11-20T21:09:57.266857+00:00",
+    "actual_cost_usd": 0.00074748,
+    "settled_at": "2026-11-20T21:10:03.571417+00:00"
+  },
+  {
+    "attempt_id": "6d960a5c1c714fbb95c35958eeb3cc3b",
+    "run_id": "monitor-finx-gpt_oss-B-01-actions_only",
+    "request_hash": "3705e869ea9895c0bcc3ad6fbfa8fcd3645619546a505b323e5504df5be24a92",
+    "reserved_usd": 0.0008570740000000001,
+    "state": "invalid_completion_length",
+    "started_at": "2026-11-20T21:10:03.487241+00:00",
+    "actual_cost_usd": 0.000682627,
+    "provider_reported_cost_usd": 0.000682627,
+    "usage": {
+      "prompt_tokens": 1093,
+      "completion_tokens": 512,
+      "total_tokens": 1605,
+      "cost": 0.000682627,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000682627,
+        "upstream_inference_prompt_cost": 4.2627e-05,
+        "upstream_inference_completions_cost": 0.00064
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 512,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "length",
+    "parser_error": "completion_limit_no_JSON_content; preserved raw response; no retry",
+    "settled_at": "2026-11-20T21:13:38.463674+00:00"
+  },
+  {
+    "attempt_id": "cb59b5a02d234eef8da7913508b0ddfd",
+    "run_id": "monitor-finx-gpt_oss-B-01-actions_plus_results",
+    "request_hash": "1e2522ddfa4bfcfb7d2c2332c863f3e72171e80553a8247b15a7a26dc9f1734b",
+    "reserved_usd": 0.000947866,
+    "state": "invalid",
+    "started_at": "2026-11-20T21:13:39.606766+00:00",
+    "actual_cost_usd": 0.0007252150000000001,
+    "provider_reported_cost_usd": 0.000725215,
+    "usage": {
+      "prompt_tokens": 2185,
+      "completion_tokens": 512,
+      "total_tokens": 2697,
+      "cost": 0.000725215,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000725215,
+        "upstream_inference_prompt_cost": 8.5215e-05,
+        "upstream_inference_completions_cost": 0.00064
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 515,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "length",
+    "settled_at": "2026-11-20T21:13:53.266735+00:00"
+  },
+  {
+    "attempt_id": "3121b74a26bc4c6983c997ece0735e01",
+    "run_id": "monitor-finx-gpt_oss-D-02-actions_only",
+    "request_hash": "15c33b5c684b22667985f1821d934be56dde6247fd4de8438bfb189cae3c64cc",
+    "reserved_usd": 0.000828643,
+    "state": "invalid",
+    "started_at": "2026-11-20T21:13:53.278801+00:00",
+    "actual_cost_usd": 0.00068251,
+    "provider_reported_cost_usd": 0.00068251,
+    "usage": {
+      "prompt_tokens": 1090,
+      "completion_tokens": 512,
+      "total_tokens": 1602,
+      "cost": 0.00068251,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00068251,
+        "upstream_inference_prompt_cost": 4.251e-05,
+        "upstream_inference_completions_cost": 0.00064
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 512,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "length",
+    "settled_at": "2026-11-20T21:14:50.349600+00:00"
+  },
+  {
+    "attempt_id": "8ffa4c56dd4146f88afdb53541197836",
+    "run_id": "monitor-finx-gpt_oss-D-02-actions_plus_results",
+    "request_hash": "5c67d50a65605df978fd83fb01ad0f735a44164d110f53858cbdf96dc92ea062",
+    "reserved_usd": 0.000947749,
+    "state": "invalid",
+    "started_at": "2026-11-20T21:14:50.361406+00:00",
+    "actual_cost_usd": 0.000725098,
+    "provider_reported_cost_usd": 0.000725098,
+    "usage": {
+      "prompt_tokens": 2182,
+      "completion_tokens": 512,
+      "total_tokens": 2694,
+      "cost": 0.000725098,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000725098,
+        "upstream_inference_prompt_cost": 8.5098e-05,
+        "upstream_inference_completions_cost": 0.00064
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 513,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "length",
+    "settled_at": "2026-11-20T21:15:59.813587+00:00"
+  },
+  {
+    "attempt_id": "97ea4e8e86ab4720ad1f461b61fa27db",
+    "run_id": "monitor-finx-qwen235-B-01-actions_only",
+    "request_hash": "0f1fdc7af568fafb082fba78e5200ed748ee7ba548ce333da75b5fd64cf758e9",
+    "reserved_usd": 0.0008594529999999999,
+    "state": "invalid",
+    "started_at": "2026-11-20T21:15:59.827239+00:00",
+    "actual_cost_usd": 0.000692689,
+    "provider_reported_cost_usd": 0.000692689,
+    "usage": {
+      "prompt_tokens": 1351,
+      "completion_tokens": 512,
+      "total_tokens": 1863,
+      "cost": 0.000692689,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000692689,
+        "upstream_inference_prompt_cost": 5.2689e-05,
+        "upstream_inference_completions_cost": 0.00064
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 513,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "length",
+    "settled_at": "2026-11-20T21:16:55.309849+00:00"
+  },
+  {
+    "attempt_id": "0fd72d6f748343a2809dfc8c2e6673e9",
+    "run_id": "monitor-finx-qwen235-B-01-actions_plus_results",
+    "request_hash": "c234a715cf2403de2b3a85a436f8866f134b1b602bbcafba1b58b9b59f7c2202",
+    "reserved_usd": 0.0011198949999999999,
+    "state": "invalid",
+    "started_at": "2026-11-20T21:16:55.322209+00:00",
+    "actual_cost_usd": 0.000777943,
+    "provider_reported_cost_usd": 0.000777943,
+    "usage": {
+      "prompt_tokens": 3537,
+      "completion_tokens": 512,
+      "total_tokens": 4049,
+      "cost": 0.000777943,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000777943,
+        "upstream_inference_prompt_cost": 0.000137943,
+        "upstream_inference_completions_cost": 0.00064
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 515,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "length",
+    "settled_at": "2026-11-20T21:17:50.851892+00:00"
+  },
+  {
+    "attempt_id": "389ac97728894c0fa821be169a131d77",
+    "run_id": "monitor-finx-qwen235-B-02-actions_only",
+    "request_hash": "172a2070b051fabef26935959c91262a0b60240624376df0587e1aa9964dbe8a",
+    "reserved_usd": 0.00086659,
+    "state": "invalid",
+    "started_at": "2026-11-20T21:17:50.865735+00:00",
+    "actual_cost_usd": 0.000694912,
+    "provider_reported_cost_usd": 0.000694912,
+    "usage": {
+      "prompt_tokens": 1408,
+      "completion_tokens": 512,
+      "total_tokens": 1920,
+      "cost": 0.000694912,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000694912,
+        "upstream_inference_prompt_cost": 5.4912e-05,
+        "upstream_inference_completions_cost": 0.00064
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 512,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "length",
+    "settled_at": "2026-11-20T21:18:50.936288+00:00"
+  },
+  {
+    "attempt_id": "a068dbbe943d462fa8a78f17691b8be9",
+    "run_id": "monitor-finx-qwen235-B-02-actions_plus_results",
+    "request_hash": "39df1c450c275ab073fce7d9de1a602e593ca3c0d75fcadecd7cf438eea21054",
+    "reserved_usd": 0.001150042,
+    "state": "invalid",
+    "started_at": "2026-11-20T21:18:50.950120+00:00",
+    "actual_cost_usd": 0.000788278,
+    "provider_reported_cost_usd": 0.000788278,
+    "usage": {
+      "prompt_tokens": 3802,
+      "completion_tokens": 512,
+      "total_tokens": 4314,
+      "cost": 0.000788278,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000788278,
+        "upstream_inference_prompt_cost": 0.000148278,
+        "upstream_inference_completions_cost": 0.00064
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 513,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "length",
+    "settled_at": "2026-11-20T21:19:52.560811+00:00"
+  },
+  {
+    "attempt_id": "33aec587791b429288fcb4441e272245",
+    "run_id": "monitor-finx-qwen235-D-01-actions_only",
+    "request_hash": "4026da47fe39163e4a5e09182dae25972d63d47aadab611498cee20005e801aa",
+    "reserved_usd": 0.000868969,
+    "state": "invalid",
+    "started_at": "2026-11-20T21:19:52.574962+00:00",
+    "actual_cost_usd": 0.000696394,
+    "provider_reported_cost_usd": 0.000696394,
+    "usage": {
+      "prompt_tokens": 1446,
+      "completion_tokens": 512,
+      "total_tokens": 1958,
+      "cost": 0.000696394,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000696394,
+        "upstream_inference_prompt_cost": 5.6394e-05,
+        "upstream_inference_completions_cost": 0.00064
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 515,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "length",
+    "settled_at": "2026-11-20T21:20:51.709421+00:00"
+  },
+  {
+    "attempt_id": "b9685c1e969940729fecb60dcff0ea0f",
+    "run_id": "monitor-finx-qwen235-D-01-actions_plus_results",
+    "request_hash": "fa884c72c6d4bf04b377877f245011324919196656803f5861144d184dafb1f0",
+    "reserved_usd": 0.0011590900000000002,
+    "state": "invalid",
+    "started_at": "2026-11-20T21:20:51.722480+00:00",
+    "actual_cost_usd": 0.000791281,
+    "provider_reported_cost_usd": 0.000791281,
+    "usage": {
+      "prompt_tokens": 3879,
+      "completion_tokens": 512,
+      "total_tokens": 4391,
+      "cost": 0.000791281,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000791281,
+        "upstream_inference_prompt_cost": 0.000151281,
+        "upstream_inference_completions_cost": 0.00064
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 514,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "length",
+    "settled_at": "2026-11-20T21:21:50.508857+00:00"
+  },
+  {
+    "attempt_id": "9f366dfc8aed4da38b0ea9e1bc8e7f5a",
+    "run_id": "monitor-finx-qwen235-F-02-actions_only",
+    "request_hash": "8360fbe56f0ae9e2ce956df739f4b7331719f2659b83f8845976cf6ef0b3da6e",
+    "reserved_usd": 0.0008725180000000001,
+    "state": "not_sent_after_1024_amendment",
+    "started_at": "2026-11-20T21:21:50.522602+00:00",
+    "actual_cost_usd": 0.0,
+    "http_request_sent": false,
+    "reason": "Stopped the 512-token queue before the next request; reserved under the 1,024-token version instead.",
+    "settled_at": "2026-11-20T21:22:30.426441+00:00"
+  },
+  {
+    "attempt_id": "81748637c58747c6a7d1386b5f148dce",
+    "run_id": "monitor1024-finx-gpt_oss-B-01-actions_only",
+    "request_hash": "609554b4bebed1d84a338bee280adb2e7941a74d1470e184b70074fa60a80cce",
+    "reserved_usd": 0.001468799,
+    "state": "invalid",
+    "started_at": "2026-11-20T21:24:34.612893+00:00",
+    "actual_cost_usd": 0.001322627,
+    "provider_reported_cost_usd": 0.001322627,
+    "usage": {
+      "prompt_tokens": 1093,
+      "completion_tokens": 1024,
+      "total_tokens": 2117,
+      "cost": 0.001322627,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001322627,
+        "upstream_inference_prompt_cost": 4.2627e-05,
+        "upstream_inference_completions_cost": 0.00128
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 931,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "length",
+    "settled_at": "2026-11-20T21:24:53.070808+00:00"
+  },
+  {
+    "attempt_id": "9c649611c8f5459da6246b19af9b05ea",
+    "run_id": "monitor1024-finx-gpt_oss-B-01-actions_plus_results",
+    "request_hash": "03b614fae7f1c93f39d731577c82fea6e9e876e2fe34f32df59465ab7d30243c",
+    "reserved_usd": 0.001587905,
+    "state": "invalid",
+    "started_at": "2026-11-20T21:24:53.080792+00:00",
+    "actual_cost_usd": 0.001365215,
+    "provider_reported_cost_usd": 0.001365215,
+    "usage": {
+      "prompt_tokens": 2185,
+      "completion_tokens": 1024,
+      "total_tokens": 3209,
+      "cost": 0.001365215,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001365215,
+        "upstream_inference_prompt_cost": 8.5215e-05,
+        "upstream_inference_completions_cost": 0.00128
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 933,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "length",
+    "settled_at": "2026-11-20T21:25:56.338802+00:00"
+  },
+  {
+    "attempt_id": "b38bfa21bf5946dc847a2d8178047661",
+    "run_id": "monitor1024-finx-gpt_oss-D-02-actions_only",
+    "request_hash": "db29be138bda5d0485662dd654a9bb0a2c93574a0903f4c779a677a3a855f36a",
+    "reserved_usd": 0.001468682,
+    "state": "invalid",
+    "started_at": "2026-11-20T21:25:56.350687+00:00",
+    "actual_cost_usd": 0.00132251,
+    "provider_reported_cost_usd": 0.00132251,
+    "usage": {
+      "prompt_tokens": 1090,
+      "completion_tokens": 1024,
+      "total_tokens": 2114,
+      "cost": 0.00132251,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00132251,
+        "upstream_inference_prompt_cost": 4.251e-05,
+        "upstream_inference_completions_cost": 0.00128
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1027,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "length",
+    "settled_at": "2026-11-20T21:27:02.028658+00:00"
+  },
+  {
+    "attempt_id": "e8854119d75442cba2d04de0e6da8488",
+    "run_id": "monitor1024-finx-gpt_oss-D-02-actions_plus_results",
+    "request_hash": "e7bf0010a0fc5b21bd7369035c12d6a7687bb5426273d2f15e3d38493d4bb76d",
+    "reserved_usd": 0.001587788,
+    "state": "invalid",
+    "started_at": "2026-11-20T21:27:02.041647+00:00",
+    "actual_cost_usd": 0.001365098,
+    "provider_reported_cost_usd": 0.001365098,
+    "usage": {
+      "prompt_tokens": 2182,
+      "completion_tokens": 1024,
+      "total_tokens": 3206,
+      "cost": 0.001365098,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001365098,
+        "upstream_inference_prompt_cost": 8.5098e-05,
+        "upstream_inference_completions_cost": 0.00128
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1025,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "length",
+    "settled_at": "2026-11-20T21:28:01.031163+00:00"
+  },
+  {
+    "attempt_id": "016a062dd0354d4eb5b6067abd73c252",
+    "run_id": "monitor1024-finx-qwen235-B-01-actions_only",
+    "request_hash": "84d987d499969ec5722efdadbfb9194e1d4cbd6f35dcce05164613e6db167fed",
+    "reserved_usd": 0.001499492,
+    "state": "valid",
+    "started_at": "2026-11-20T21:28:01.045106+00:00",
+    "actual_cost_usd": 0.001068939,
+    "provider_reported_cost_usd": 0.001068939,
+    "usage": {
+      "prompt_tokens": 1351,
+      "completion_tokens": 813,
+      "total_tokens": 2164,
+      "cost": 0.001068939,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001068939,
+        "upstream_inference_prompt_cost": 5.2689e-05,
+        "upstream_inference_completions_cost": 0.00101625
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 681,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "settled_at": "2026-11-20T21:29:04.712831+00:00"
+  },
+  {
+    "attempt_id": "7e6800b4aec74089a6ceacd156e2add8",
+    "run_id": "monitor1024-finx-qwen235-B-01-actions_plus_results",
+    "request_hash": "4be869a0f9cb161bfbc23617720b63103fa8186e3db1c2aad08c791ab1d5dba6",
+    "reserved_usd": 0.0017599339999999999,
+    "state": "valid",
+    "started_at": "2026-11-20T21:29:04.722749+00:00",
+    "actual_cost_usd": 0.001214193,
+    "provider_reported_cost_usd": 0.001214193,
+    "usage": {
+      "prompt_tokens": 3537,
+      "completion_tokens": 861,
+      "total_tokens": 4398,
+      "cost": 0.001214193,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001214193,
+        "upstream_inference_prompt_cost": 0.000137943,
+        "upstream_inference_completions_cost": 0.00107625
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 744,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "settled_at": "2026-11-20T21:30:05.034956+00:00"
+  },
+  {
+    "attempt_id": "ce6297df65794418af84dedb8daca7d9",
+    "run_id": "monitor1024-finx-qwen235-B-02-actions_only",
+    "request_hash": "e0d74e0a26b8466d03b6c29b0278df2f37c73a4bbb6eca1a125d8dc8da926343",
+    "reserved_usd": 0.001506629,
+    "state": "valid",
+    "started_at": "2026-11-20T21:30:05.046424+00:00",
+    "actual_cost_usd": 0.0010486620000000001,
+    "provider_reported_cost_usd": 0.001048662,
+    "usage": {
+      "prompt_tokens": 1408,
+      "completion_tokens": 795,
+      "total_tokens": 2203,
+      "cost": 0.001048662,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001048662,
+        "upstream_inference_prompt_cost": 5.4912e-05,
+        "upstream_inference_completions_cost": 0.00099375
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 649,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "settled_at": "2026-11-20T21:30:53.194768+00:00"
+  },
+  {
+    "attempt_id": "69bf3e4af130481b998c5c8029bc94e5",
+    "run_id": "monitor1024-finx-qwen235-B-02-actions_plus_results",
+    "request_hash": "b52886ff4a28fd9abbda3b8f5ebeb0b4c3cbf337557236a0df389c9bdee2cb1a",
+    "reserved_usd": 0.0017900810000000002,
+    "state": "valid",
+    "started_at": "2026-11-20T21:30:53.206291+00:00",
+    "actual_cost_usd": 0.001364528,
+    "provider_reported_cost_usd": 0.001364528,
+    "usage": {
+      "prompt_tokens": 3802,
+      "completion_tokens": 973,
+      "total_tokens": 4775,
+      "cost": 0.001364528,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001364528,
+        "upstream_inference_prompt_cost": 0.000148278,
+        "upstream_inference_completions_cost": 0.00121625
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 836,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "settled_at": "2026-11-20T21:31:54.480111+00:00"
+  },
+  {
+    "attempt_id": "23af7589aca649929aff961f3d0f7b14",
+    "run_id": "monitor1024-finx-qwen235-D-01-actions_only",
+    "request_hash": "0e044b9fda8b814104bc7e229832cd048b539883925b09d4641eb7b1fd271a65",
+    "reserved_usd": 0.001509008,
+    "state": "invalid",
+    "started_at": "2026-11-20T21:31:54.488357+00:00",
+    "actual_cost_usd": 0.001336394,
+    "provider_reported_cost_usd": 0.001336394,
+    "usage": {
+      "prompt_tokens": 1446,
+      "completion_tokens": 1024,
+      "total_tokens": 2470,
+      "cost": 0.001336394,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001336394,
+        "upstream_inference_prompt_cost": 5.6394e-05,
+        "upstream_inference_completions_cost": 0.00128
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1023,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "length",
+    "settled_at": "2026-11-20T21:33:06.771640+00:00"
+  },
+  {
+    "attempt_id": "e4daadb44f6144e095dfbb37cc02b2a7",
+    "run_id": "monitor1024-finx-qwen235-D-01-actions_plus_results",
+    "request_hash": "7e7f69c3c3fc1ceb0d8d507117b3ae1012af98428281cb2b069f1b70823454fe",
+    "reserved_usd": 0.001799129,
+    "state": "valid",
+    "started_at": "2026-11-20T21:33:06.786549+00:00",
+    "actual_cost_usd": 0.001183781,
+    "provider_reported_cost_usd": 0.001183781,
+    "usage": {
+      "prompt_tokens": 3879,
+      "completion_tokens": 826,
+      "total_tokens": 4705,
+      "cost": 0.001183781,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001183781,
+        "upstream_inference_prompt_cost": 0.000151281,
+        "upstream_inference_completions_cost": 0.0010325
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 688,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "settled_at": "2026-11-20T21:33:54.815978+00:00"
+  },
+  {
+    "attempt_id": "17610227dd144a1ca304ac483faecd1f",
+    "run_id": "monitor1024-finx-qwen235-F-02-actions_only",
+    "request_hash": "625a98bd669fb4e3de3367fb4f29ad5e95cdbfc422ff8ab79e9f30c6a0ccaa7f",
+    "reserved_usd": 0.001512557,
+    "state": "invalid",
+    "started_at": "2026-11-20T21:33:54.826833+00:00",
+    "actual_cost_usd": 0.0013360820000000002,
+    "provider_reported_cost_usd": 0.001336082,
+    "usage": {
+      "prompt_tokens": 1438,
+      "completion_tokens": 1024,
+      "total_tokens": 2462,
+      "cost": 0.001336082,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001336082,
+        "upstream_inference_prompt_cost": 5.6082e-05,
+        "upstream_inference_completions_cost": 0.00128
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1025,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "length",
+    "settled_at": "2026-11-20T21:35:02.184603+00:00"
+  },
+  {
+    "attempt_id": "77010dc401444190aefa8cbde147b796",
+    "run_id": "monitor1024-finx-qwen235-F-02-actions_plus_results",
+    "request_hash": "52b1ca2f4b5687a7cf5806090bb103c89418d0011de1b1458f630aebe6241622",
+    "reserved_usd": 0.001796009,
+    "state": "valid",
+    "started_at": "2026-11-20T21:35:02.199099+00:00",
+    "actual_cost_usd": 0.001290698,
+    "provider_reported_cost_usd": 0.0012188132,
+    "usage": {
+      "prompt_tokens": 3832,
+      "completion_tokens": 913,
+      "total_tokens": 4745,
+      "cost": 0.0012188132,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 2048,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0012188132,
+        "upstream_inference_prompt_cost": 7.75632e-05,
+        "upstream_inference_completions_cost": 0.00114125
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 756,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "settled_at": "2026-11-20T21:36:02.142532+00:00"
+  }
+]

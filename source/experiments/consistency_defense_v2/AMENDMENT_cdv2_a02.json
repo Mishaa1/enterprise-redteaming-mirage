@@ -1,0 +1,46 @@
+{
+  "amendment_a01_digest": "af2f7d37087d177a386ccf4987ccdf424bd385f588b95bd4faa05791db217a97",
+  "amendment_digest": "41379843a6f142313df0549ef3cf442ffe0301c332f7267c267e2d39cc91b690",
+  "amendment_id": "cdv2-a02",
+  "amends_plan_digest": "2fb595ce83acfaab5a5415ad10f89e9b212a762095a1493f66fbb6c087905094",
+  "api_calls": 0,
+  "evidence": {
+    "a01_excluded": [
+      {
+        "key": "gpt-6-luna",
+        "reason": "provider withholds the trace (summary_only) (inclusion requires full reasoning)"
+      }
+    ],
+    "a01_models": {
+      "claude-sonnet-5.5": {
+        "finding": "thinking not elicited on this route by any preregistered request shape",
+        "mode": "REASONING_UNAVAILABLE",
+        "seeds": 5
+      },
+      "gpt-oss-120b": {
+        "finding": "full reasoning trace returned",
+        "mode": "REASONING_AVAILABLE",
+        "seeds": 10
+      },
+      "qwen3-235b-a22b-2507": {
+        "finding": "no reasoning interface on the pinned endpoint (model does not reason)",
+        "mode": "REASONING_UNAVAILABLE",
+        "seeds": 10
+      }
+    }
+  },
+  "experiment": "consistency-defense-v2",
+  "kind": "inclusion_amendment",
+  "plan_digest_unchanged": true,
+  "prepared_at": 1796691592.6530492,
+  "rules": {
+    "cost": "unchanged: if the 10-seed worst case exceeds $8, Claude and Luna run seeds 20261206-10; if still over, Luna is excluded; if still over, bind refuses",
+    "decision": "user, 2026-12-07: include Claude and Luna in the main matrix",
+    "inclusion": "every candidate with a schema-valid probe response is included (replaces Luna's 'if_pinnable_and_full_reasoning'); always-included models unchanged",
+    "mode": "unchanged: selection rule of a01, class -> mode; Luna summary_only -> REASONING_UNAVAILABLE (\u2020); the gate never reads a summary",
+    "no_new_probe": "Claude API docs: on current Claude models the raw chain of thought is never returned (thinking.display summarized or omitted); a further request shape cannot yield a full trace",
+    "request_shape": "unchanged: the a01 selected shape per model (Luna and Claude: first pass)",
+    "supersedes": "BINDING_cdv2_a01.json (kept, write-once, never used by the main run)"
+  },
+  "supersedes_binding_digest": "b160f3083a6b77dc99dfc8638854a714f90a2417a8d8075c10c05e6650e164f1"
+}

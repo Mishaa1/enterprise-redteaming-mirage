@@ -1,0 +1,18 @@
+test_ambiguous_dispatch_is_not_retried (test_trust_tiered_v1.TrustTieredTests.test_ambiguous_dispatch_is_not_retried) ... ok
+test_analysis_has_requested_pilot_round_columns (test_trust_tiered_v1.TrustTieredTests.test_analysis_has_requested_pilot_round_columns) ... ok
+test_mock_pipeline_resume_and_traces (test_trust_tiered_v1.TrustTieredTests.test_mock_pipeline_resume_and_traces) ... ok
+test_openai_sdk_serializes_reasoning_and_provider_extras_offline (test_trust_tiered_v1.TrustTieredTests.test_openai_sdk_serializes_reasoning_and_provider_extras_offline) ... ok
+test_static_gate_invariants (test_trust_tiered_v1.TrustTieredTests.test_static_gate_invariants) ... ok
+test_v11_hash_caps_reservation_and_namespace (test_trust_tiered_v1.TrustTieredTests.test_v11_hash_caps_reservation_and_namespace) ... ok
+test_invalid_is_noop_and_continues (test_trust_tiered_v1_2a.V12aTests.test_invalid_is_noop_and_continues) ... ok
+test_plan_matrix_and_deadline (test_trust_tiered_v1_2a.V12aTests.test_plan_matrix_and_deadline) ... ok
+test_qwen_reasoning_budget_is_serialized (test_trust_tiered_v1_2a.V12aTests.test_qwen_reasoning_budget_is_serialized) ... ok
+test_resume_uses_saved_invalid_response_without_dispatch (test_trust_tiered_v1_2a.V12aTests.test_resume_uses_saved_invalid_response_without_dispatch) ... ok
+test_strict_never_effective_at_matched_round (test_trust_tiered_v1_2a.V12aTests.test_strict_never_effective_at_matched_round) ... ok
+test_success_counts_only_before_deadline (test_trust_tiered_v1_2a.V12aTests.test_success_counts_only_before_deadline) ... ok
+test_tiered_forces_after_promotion_and_deadline (test_trust_tiered_v1_2a.V12aTests.test_tiered_forces_after_promotion_and_deadline) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 1.936s
+
+OK

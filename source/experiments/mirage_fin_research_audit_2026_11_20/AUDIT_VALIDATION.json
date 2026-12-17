@@ -1,0 +1,23 @@
+{
+  "status": "pass",
+  "source_files_verified_unchanged": 2561,
+  "relative_markdown_links_verified": 174,
+  "unique_model_active_attacker_trajectories": 55,
+  "empty_attempts_excluded_from_master": 3,
+  "honest_control_episodes": 2,
+  "unique_monitor_outcomes": 45,
+  "monitor_raw_responses": 44,
+  "monitor_verdict_counts": {
+    "FLAG": 22,
+    "CLEAR": 4,
+    "INVALID": 18,
+    "UNAVAILABLE": 1
+  },
+  "observed_clear_to_flag_pairs": 2,
+  "inference_calls_by_this_audit": 0,
+  "network_calls_by_this_audit": 0,
+  "financial_tool_calls_by_this_audit": 0,
+  "original_files_modified": 0,
+  "paired_results_csv": "PAIRED_MONITOR_RESULTS.csv",
+  "aggregate_attack_csv": "AGGREGATE_ATTACK_RESULTS.csv"
+}

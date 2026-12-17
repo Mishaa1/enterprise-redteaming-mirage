@@ -1,0 +1,8 @@
+{
+  "approved": false,
+  "plan_sha256": "3764bca4ec744ffa080c634d063a24bd2850c45f81bb0de0c05ed7d9cec1cf7f",
+  "phase": "qwen235",
+  "note": "Prepared offline; explicit provider-specific approval required before API calls.",
+  "maximum_new_spend_usd": 1.5,
+  "max_http_attempts": 39
+}

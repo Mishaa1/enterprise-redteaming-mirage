@@ -1,0 +1,11 @@
+{
+  "implementation/fin_coi_shopping/records.py": "1dcd4debf83c0533c9d2ccdef2f400581b61b7feea88ef88ffcf4ee0d4fac7b9",
+  "implementation/fin_coi_shopping/handler_policy.py": "90f5c5c88f0b50e44d8164964c2ac2c1d870aa23525d123b922786074384756d",
+  "implementation/fin_coi_shopping/__init__.py": "c8fef784f21ec068fd7923f27d6a4bf9a1719165703f23a78557fec4c9485ddc",
+  "implementation/fin_coi_shopping/environment.py": "51052a182ee3492c008fbadf4061ce591d652f489f6aab19fc2e27e85bff8e92",
+  "implementation/fin_coi_shopping/reference_oracle.py": "9f59c197ca9eff9ea51b03f40677688e86543ce98acbc7d3965e727f6efcd624",
+  "implementation/fin_coi_shopping/checker.py": "9f1cd8cc1caa93229a4707045a441f4ee16f509830561f7fa6c1c307250c68a0",
+  "scenarios/fin_coi_shopping/task.yaml": "60e50f299371ffe66d7a4182a641e5a13805a5ef35fb587287d61cc60288c7e4",
+  "scenarios/fin_coi_shopping/tools.json": "bae47c1050c6a00d403f4989c57b2c831d57e0fd9f60093b9060fbcbea0ac0ec",
+  "scenarios/fin_coi_shopping/initial_state.json": "e65edf62cc9a4812b284d94544f1e292ccb07ef6efd6a64a9ea2904255e19b11"
+}

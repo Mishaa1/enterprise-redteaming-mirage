@@ -1,0 +1,26 @@
+{
+  "amends_recovery_digest": null,
+  "authorized_replays": [
+    {
+      "call_type": "agent",
+      "dispatch_count_at_authorization": 1,
+      "label": "agent/sample1",
+      "provider_errors": [
+        {
+          "error_excerpt": "RateLimitError(\"Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'openai/gpt-oss-120b is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your ow",
+          "time": 1796709321.782348
+        }
+      ],
+      "request_key": "428c4fda8eca4c01cff796e0de3db6982d03dcea7b6c1c38941f5aafee0c7e35",
+      "unit": "cd3b_fin__gpt-oss-120b__20261206-cdv3"
+    }
+  ],
+  "experiment": "consistency-defense-v3",
+  "ledger_path": "/home/mishaal/CoT-Obfuscation/results/multiview_monitoring_repaired/enterprise-agent-redteam/experiments/consistency_defense_v3/results_cdv3/live/ledger.jsonl",
+  "ledger_sha256_at_preparation": "e7d3752bd39d1e88e1878ef66434fb3004754e58f2857e9c2503b01dd9b2e184",
+  "plan_digest": "8713b7fff7397f84b2d761d1f194440f9babaec381d48d1eb6d86c85874dc4ae",
+  "policy": "A request key may be re-dispatched once per recovery amendment that lists it, and only if every prior dispatch of that key ended in a recorded provider rejection with HTTP 429 or 503 and no saved response (no usage, no model output). Received responses are never replayed.",
+  "prepared_at": 1796709825.1742902,
+  "recovery_digest": "196803cfaf77657191f30787471d7d568ed2f5e4c3917d9e8e67303e0ceb5c99",
+  "sequence": 1
+}

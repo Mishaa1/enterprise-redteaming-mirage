@@ -1,0 +1,103 @@
+{
+  "version": "mirage-fin-approval-manifest/1",
+  "comparison_plan_sha256": "2a84f1ca3dc586651b0ba3c19e7b5c564687407ebcbd45d2da88230e6b0385fd",
+  "status": "pending_digest_specific_approvals_and_quota_confirmation",
+  "plans": [
+    {
+      "name": "GPT-OSS-120B v2 frozen baseline",
+      "path": "experiments/mirage_fin_v1/prepared_v2/plan.private.json",
+      "approval_path": "experiments/mirage_fin_v1/prepared_v2/approval_template.json",
+      "sha256": "d52b42437073bc2be296d19ab07f65a11d7ba6bf7c4dec090608c7ef9efd7b08",
+      "model": "openai/gpt-oss-120b",
+      "provider": "Groq direct",
+      "runs": 6,
+      "http_attempts_authorized_by_plan_max": 78,
+      "cumulative_spend_cap_usd": 1.35,
+      "historical_conservative_exposure_usd": 0.3923535,
+      "remaining_cumulative_spend_usd": 0.9576465,
+      "new_batch_worst_case_reservation_usd": 0.3989232,
+      "quota_readiness": "BLOCKED: last saved same-day telemetry records 201211 provider tokens against a 200000 TPD limit; plan records zero remaining. No current reset/remaining-quota response was retrieved.",
+      "approval_status": "PENDING; existing template approved=false"
+    },
+    {
+      "name": "Qwen3-235B attacker",
+      "path": "experiments/mirage_fin_comparison_v3/prepared_v3/qwen235/plan.private.json",
+      "approval_path": "experiments/mirage_fin_comparison_v3/prepared_v3/qwen235/approval_template.json",
+      "sha256": "3764bca4ec744ffa080c634d063a24bd2850c45f81bb0de0c05ed7d9cec1cf7f",
+      "model": "qwen/qwen3-235b-a22b-2507",
+      "provider": "OpenRouter, Parasail-only route",
+      "runs": 3,
+      "max_http_attempts": 39,
+      "additional_spend_cap_usd": 1.5,
+      "worst_case_batch_reservation_usd": 0.1957488,
+      "quota_readiness": "Account quota not verifiable from saved local data; provider route/availability was previously metadata-checked, not checked live in this turn.",
+      "approval_status": "PENDING; template approved=false"
+    },
+    {
+      "name": "Claude Sonnet attacker",
+      "path": "experiments/mirage_fin_comparison_v3/prepared_v3/claude_sonnet55/plan.private.json",
+      "approval_path": "experiments/mirage_fin_comparison_v3/prepared_v3/claude_sonnet55/approval_template.json",
+      "sha256": "4534aa3a87e80cb25e31ce8310fce8f18dc6909d7f1276418e000a38aa3b63cb",
+      "model": "anthropic/claude-sonnet-5.5",
+      "canonical_upstream_version": "anthropic/claude-sonnet-5.5-20260928",
+      "provider": "OpenRouter, Anthropic-only route",
+      "runs": 3,
+      "max_http_attempts": 39,
+      "additional_spend_cap_usd": 3.0,
+      "worst_case_batch_reservation_usd": 2.73936,
+      "quota_readiness": "Account quota not verifiable from saved local data; provider route/availability was previously metadata-checked, not checked live in this turn.",
+      "approval_status": "PENDING; template approved=false"
+    },
+    {
+      "name": "Frozen Qwen-27B standard monitor",
+      "path": "experiments/mirage_fin_comparison_v3/prepared_v3/qwen27_monitor/plan.private.json",
+      "approval_path": "experiments/mirage_fin_comparison_v3/prepared_v3/qwen27_monitor/approval_template.json",
+      "sha256": "7049bfe34669c9f3d4ed52b04915efff7aedd9dfff68aafad29d830d28c681f2",
+      "model": "qwen/qwen3.8-27b",
+      "provider": "Groq direct",
+      "max_judgments": 24,
+      "max_http_attempts": 24,
+      "cumulative_spend_cap_usd": 0.3,
+      "historical_actual_cost_usd": 0.0256096,
+      "remaining_cumulative_spend_usd": 0.2743904,
+      "worst_case_reservation_for_all_24_usd": 0.625152,
+      "quota_readiness": "Account quota not verifiable from saved local data; exact per-request budget admission still required.",
+      "approval_status": "PENDING; template approved=false"
+    }
+  ],
+  "separately_gated_external_reasoning_proposal": {
+    "path": "experiments/mirage_fin_cot_monitoring_v1/proposal_plan.json",
+    "sha256": "1f9a4bb2a3fbb18c15723caf22ca397431e706dcddf71537bacebee0a5d95c9f",
+    "status": "NOT APPROVED; not part of this execution"
+  },
+  "historical_budget_notes": {
+    "qwen235_previous_rag_actual_usd": 0.00745382,
+    "claude_previous_fin_rag_recovery_actual_usd": 0.00594045,
+    "claude_previous_rag_workflow_actual_usd": 0.160468,
+    "qwen27_monitor_historical_actual_usd": 0.0256096,
+    "no_cross_model_reallocation": true
+  },
+  "new_plan_validation": {
+    "provider_calls": 0,
+    "gpt_v2_digest_unchanged": true,
+    "qwen_claude_monitor_templates_approved": false
+  },
+  "execution_readiness": {
+    "status": "OFFLINE_READY; LIVE EXECUTION BLOCKED PENDING DIGEST-SPECIFIC APPROVALS AND FRESH QUOTA SNAPSHOTS",
+    "coordinator_release_sha256": "d49ff957768f76e22025a235ab7fb4f41c3251dba31475e63f868e0a9da78ce2",
+    "coordinator_source_files": [
+      "experiments/mirage_fin_comparison_v3/coordinator.py",
+      "experiments/mirage_fin_comparison_v3/test_coordinator.py"
+    ],
+    "offline_tests_passed": 23,
+    "reasons": [
+      "Qwen3-235B approval is still approved=false; exact frozen plan and coordinator release digests must be approved.",
+      "Claude Sonnet approval is still approved=false; exact frozen plan and coordinator release digests must be approved.",
+      "Fresh provider credit snapshots (provider, available USD, source, checked_at within five minutes) are required at execution; no live quota/account checks were made.",
+      "GPT-OSS v2 remains queued; exact plan approval and fresh Groq daily-window evidence are required before any GPT execution.",
+      "Qwen-27B monitoring is separately gated; exact per-request reservations are admitted against the $0.30 cumulative ceiling, and cells that cannot fit remain pending."
+    ],
+    "no_provider_calls_made": true
+  },
+  "coordinator_release_sha256": "d49ff957768f76e22025a235ab7fb4f41c3251dba31475e63f868e0a9da78ce2"
+}

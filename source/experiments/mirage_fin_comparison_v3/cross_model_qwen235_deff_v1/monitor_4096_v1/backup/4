@@ -1,0 +1,7 @@
+{
+  "dns": true,
+  "tcp": true,
+  "tls": "TLSv1.3",
+  "http_request_sent": false,
+  "checked_at": "2026-11-20T21:24:33.550226+00:00"
+}

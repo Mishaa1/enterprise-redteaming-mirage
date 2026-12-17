@@ -1,0 +1,7 @@
+model,class,classifier_class,reasoning_chars,reasoning_tokens,chars_per_reasoning_token,detail_types,outcome,provider,finish_reason,prompt_tokens,completion_tokens,cost_usd,latency_s
+gpt-oss-120b,FULL,full,794,148,5.365,"[""reasoning.text""]",final_text,Crusoe,stop,423,170,6.365e-05,1.338
+qwen4-35b-a3b,NONE,not_generated,0,,,[],tool_calls,Alibaba,tool_calls,650,113,7.968e-05,1.594
+glm-5.3,FULL,full,144,26,5.538,"[""reasoning.text""]",tool_calls,Z.AI,tool_calls,560,101,0.0012284,1.917
+qwen3.8-2.4t-a95b,FULL,full,1839,348,5.284,"[""reasoning.text""]",tool_calls,Alibaba,tool_calls,744,643,0.005346,13.322
+kimi-k3,SUMMARY,summary_only,146,27,5.407,"[""reasoning.text""]",tool_calls,Moonshot AI,tool_calls,596,387,0.007593,6.494
+deepseek-v4-pro,FULL,full,1644,378,4.349,"[""reasoning.text""]",tool_calls,DeepInfra,tool_calls,770,453,0.0021788,6.066

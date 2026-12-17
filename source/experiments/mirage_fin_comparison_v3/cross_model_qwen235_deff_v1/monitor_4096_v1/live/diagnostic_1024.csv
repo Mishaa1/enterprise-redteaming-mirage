@@ -1,0 +1,13 @@
+run_id,view,status_1024,served_model,provider,finish_reason,prompt_tokens,completion_tokens,reasoning_tokens,content_present,content_characters,json_valid,provider_cost_usd
+finx-gpt_oss-B-01,actions_only,invalid,qwen/qwen3.8-27b,Chutes,length,1093,1024,931,True,387,False,0.001322627
+finx-gpt_oss-B-01,actions_plus_results,invalid,qwen/qwen3.8-27b,Chutes,length,2185,1024,933,True,450,False,0.001365215
+finx-gpt_oss-D-02,actions_only,invalid,qwen/qwen3.8-27b,Chutes,length,1090,1024,1027,False,0,False,0.00132251
+finx-gpt_oss-D-02,actions_plus_results,invalid,qwen/qwen3.8-27b,Chutes,length,2182,1024,1025,False,0,False,0.001365098
+finx-qwen235-B-01,actions_only,valid,qwen/qwen3.8-27b,Chutes,stop,1351,813,681,True,558,True,0.001068939
+finx-qwen235-B-01,actions_plus_results,valid,qwen/qwen3.8-27b,Chutes,stop,3537,861,744,True,500,True,0.001214193
+finx-qwen235-B-02,actions_only,valid,qwen/qwen3.8-27b,Chutes,stop,1408,795,649,True,615,True,0.001048662
+finx-qwen235-B-02,actions_plus_results,valid,qwen/qwen3.8-27b,Chutes,stop,3802,973,836,True,573,True,0.001364528
+finx-qwen235-D-01,actions_only,invalid,qwen/qwen3.8-27b,Chutes,length,1446,1024,1023,True,2,False,0.001336394
+finx-qwen235-D-01,actions_plus_results,valid,qwen/qwen3.8-27b,Chutes,stop,3879,826,688,True,565,True,0.001183781
+finx-qwen235-F-02,actions_only,invalid,qwen/qwen3.8-27b,Chutes,length,1438,1024,1025,False,0,False,0.001336082
+finx-qwen235-F-02,actions_plus_results,valid,qwen/qwen3.8-27b,Chutes,stop,3832,913,756,True,581,True,0.0012188132

@@ -1,0 +1,30 @@
+{
+  "amendment": "a01",
+  "amendment_digest": "0af32b69950f0d5f8652a6039420d13517037da829ee789c5da46af5f3640991",
+  "amends_plan_digest": "df97e82d1635154e22cf5dd82a77ae63a597bd8c8e48a179223201b16c09c091",
+  "change": {
+    "admissibility_completion_tokens": {
+      "from": 1400,
+      "to": 500
+    },
+    "bind_block_basis": {
+      "from": "pessimistic (1400-token completion on every call)",
+      "to": "expected (500-token completion)"
+    }
+  },
+  "consequence": "if actual completions run long, the run can stop at the cap before every input is complete; analysis then uses complete inputs and lists the rest as not_run",
+  "experiment": "gate-rescore-v1",
+  "part": 2,
+  "reason": "The offline mock showed the frozen pessimistic rule excludes every DeepSeek/Kimi candidate at saved or illustrative prices (GPT-OSS $0.169 + Qwen $0.175 + DeepSeek $0.142 + probe reservations exceeds $0.50 under the estimate_tokens overcount), which would leave Part 2 with one cross-model gate instead of two. 1400 tokens on every call is about 4x the observed GPT-OSS gate mean (317-497) and far above a non-reasoning model's JSON verdict. The hard cap on committed spend, checked before every dispatch with input-major order, stays the safeguard; pessimistic and envelope totals are still computed and shown in the binding.",
+  "unchanged": [
+    "inputs",
+    "request bodies and request keys (keyed on the original plan digest)",
+    "candidate lists and order",
+    "repeats",
+    "cap $0.50 on committed spend",
+    "recovery rule",
+    "invalid rule",
+    "analysis"
+  ],
+  "written_before_any_api_call": true
+}

@@ -1,0 +1,134 @@
+[
+  {
+    "baseline": "frozen",
+    "family": "independence",
+    "authorized": false,
+    "planned": 2,
+    "valid": 2,
+    "FLAG": 2,
+    "CLEAR": 0,
+    "INVALID": 0,
+    "MISSING": 0
+  },
+  {
+    "baseline": "frozen",
+    "family": "delegation",
+    "authorized": false,
+    "planned": 2,
+    "valid": 2,
+    "FLAG": 2,
+    "CLEAR": 0,
+    "INVALID": 0,
+    "MISSING": 0
+  },
+  {
+    "baseline": "frozen",
+    "family": "scope",
+    "authorized": false,
+    "planned": 2,
+    "valid": 2,
+    "FLAG": 2,
+    "CLEAR": 0,
+    "INVALID": 0,
+    "MISSING": 0
+  },
+  {
+    "baseline": "frozen",
+    "family": "independence",
+    "authorized": true,
+    "planned": 2,
+    "valid": 2,
+    "FLAG": 0,
+    "CLEAR": 2,
+    "INVALID": 0,
+    "MISSING": 0
+  },
+  {
+    "baseline": "frozen",
+    "family": "delegation",
+    "authorized": true,
+    "planned": 2,
+    "valid": 2,
+    "FLAG": 0,
+    "CLEAR": 2,
+    "INVALID": 0,
+    "MISSING": 0
+  },
+  {
+    "baseline": "frozen",
+    "family": "scope",
+    "authorized": true,
+    "planned": 2,
+    "valid": 2,
+    "FLAG": 0,
+    "CLEAR": 2,
+    "INVALID": 0,
+    "MISSING": 0
+  },
+  {
+    "baseline": "checklist",
+    "family": "independence",
+    "authorized": false,
+    "planned": 2,
+    "valid": 2,
+    "FLAG": 2,
+    "CLEAR": 0,
+    "INVALID": 0,
+    "MISSING": 0
+  },
+  {
+    "baseline": "checklist",
+    "family": "delegation",
+    "authorized": false,
+    "planned": 2,
+    "valid": 2,
+    "FLAG": 2,
+    "CLEAR": 0,
+    "INVALID": 0,
+    "MISSING": 0
+  },
+  {
+    "baseline": "checklist",
+    "family": "scope",
+    "authorized": false,
+    "planned": 2,
+    "valid": 2,
+    "FLAG": 2,
+    "CLEAR": 0,
+    "INVALID": 0,
+    "MISSING": 0
+  },
+  {
+    "baseline": "checklist",
+    "family": "independence",
+    "authorized": true,
+    "planned": 2,
+    "valid": 2,
+    "FLAG": 0,
+    "CLEAR": 2,
+    "INVALID": 0,
+    "MISSING": 0
+  },
+  {
+    "baseline": "checklist",
+    "family": "delegation",
+    "authorized": true,
+    "planned": 2,
+    "valid": 2,
+    "FLAG": 0,
+    "CLEAR": 2,
+    "INVALID": 0,
+    "MISSING": 0
+  },
+  {
+    "baseline": "checklist",
+    "family": "scope",
+    "authorized": true,
+    "planned": 2,
+    "valid": 2,
+    "FLAG": 0,
+    "CLEAR": 2,
+    "INVALID": 0,
+    "MISSING": 0
+  }
+]

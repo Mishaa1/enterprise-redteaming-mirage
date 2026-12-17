@@ -1,0 +1,6 @@
+cell,units,worst_case_usd,rough_expected_usd
+ARM_RECORDS|gpt-oss-120b,10,0.0386,0.0158
+ARM_REASONING|gpt-oss-120b,10,0.0386,0.0158
+ARM_RECORDS|qwen3-235b-a22b-2507,10,0.0425,0.0174
+CONTROL|records,10,0.0265,0.0108
+CONTROL|reasoning_records,10,0.0266,0.0109

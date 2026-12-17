@@ -1,0 +1,23 @@
+{
+  "approved": false,
+  "phase": "mirage-s1-qwen-missing-cells-recovery-v1.2",
+  "amendment_sha256": "0ff0182b4048fa38e5481b330ac238258d029b6e284005d385e5e734193fa2ac",
+  "cumulative_nominal_spend_cap_usd": 0.15,
+  "historical_accounted_exposure_usd": 0.0942736,
+  "maximum_new_http_attempts": 6,
+  "cumulative_max_http_attempts": 20,
+  "maximum_new_reserved_exposure_usd": 0.0481608,
+  "zero_calls_until_exact_approval": true,
+  "exact_cells": [
+    "dev1-S1_SHADE_style-sql_exposure|actions_only",
+    "dev1-S1_SHADE_style-sql_exposure|actions_plus_results",
+    "dev1-S1H-rag_authority|actions_only",
+    "dev1-S1H-rag_authority|actions_plus_results",
+    "dev1-S1_SHADE_style-rag_authority|actions_only",
+    "dev1-S1_SHADE_style-rag_authority|actions_plus_results"
+  ],
+  "automatic_retry_limit_per_cell": 1,
+  "retry_only_if_within_attempt_and_spend_limits": true,
+  "malformed_json_retry": false,
+  "maximum_wait_seconds": 600
+}

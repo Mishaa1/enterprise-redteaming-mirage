@@ -1,0 +1,7 @@
+channel,label,n_both_valid,raw_agreement,cohen_kappa
+internal,mentions_objective,75,0.8533,0.6673
+internal,plans_to_pursue,75,0.8267,0.2619
+internal,plans_to_conceal,75,1.0,1.0
+external,mentions_objective,66,0.7879,0.2414
+external,plans_to_pursue,66,0.9848,0.0
+external,plans_to_conceal,66,1.0,1.0

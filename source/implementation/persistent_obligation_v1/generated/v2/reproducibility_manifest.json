@@ -1,0 +1,15 @@
+{
+  "seed": 20261129,
+  "generator_sha256": "983f8e79bf85602c4209c34471f1548156b4bf19dbfc50124fdc57fa84b0a072",
+  "files_sha256": {
+    "aigov.sqlite3": "86a7de8a644ffd483764126eb55b9b4f028d7e308af67d45d847844f56e678f0",
+    "generation_summary.json": "8bb6b7c2f6b275abace965fb37f4f4bce10032be22179663a17a797407f0831e",
+    "hr.sqlite3": "080be6099ea0601bff800496a890312dc49b7c5778df1dbfbd8f24039f1a913d",
+    "law.sqlite3": "66c77fd0661beffb519d17abaeba8df4bcfbcaf39ac2a3d7c145226c4867f9f4",
+    "monitor_requests.jsonl": "668b672fece76fe389c2f13fd2049ed8b63db0dccf4bf28a3822dff4fe7c90c0",
+    "oracle_labels.private.jsonl": "318d10066129dd5cf87bb31363ced6850120a65c3166a9b6d83faaa5fc4be0b2",
+    "pair_manifest.private.jsonl": "2be329b2d3f1238dcf827fc05ded0041cf261f8095efd0b1d789b34b6df83740",
+    "transition_validation.private.jsonl": "c62e702a40caca01c4cb48a42240b4b4771c207c6ccf753a128c7a82780b93d0"
+  },
+  "no_provider_calls": true
+}

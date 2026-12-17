@@ -1,0 +1,61 @@
+{
+  "version": "mirage-s1-qwen-monitor-recovery-v1",
+  "execution_authorized": false,
+  "base_plan_sha256": "f7961a3c38e199011e744c2adb36192e4ada885db7c0d0b31b0a5eeaae0c0202",
+  "frozen_before_monitor_sha256": "308a1f5b05a10c84cb8c15fc390365eae8b64975f05ab370c4d36759a400fdea",
+  "verified_current_monitor_sha256": "3862a5dfa09cada22f826ac7d16ad3d16b329e63c42ce26293e321c3498a294b",
+  "recovery_runner_sha256": "8e0727bb86c2f5d49ef2f1ddccddb19e3e005f77a72fe13902784a34623779ed",
+  "preparation_source_sha256": "723dfd2caf801c692e27918b8806149c6ef1dc1353904ae9458ff3772419cadd",
+  "offline_test_source_sha256": "b0ee80e64115d16b80227943a8870477268957e8a604cd4eaada8cced5168719",
+  "compatibility_verifier_sha256": "25b65dd77d8f403fd0f6189cc29eeec51877ed3c277a68ad837f3cd359fba961",
+  "compatibility_manifest_sha256": "dcdcf54a38bff3795d49e55c746fa306fcd99006b52a9d5c1ec247cc5d325737",
+  "verified_difference": "Exactly one line: raw.text -> raw.text() if callable(raw.text) else raw.text; the archived pre-fix source equals the base-plan frozen SHA.",
+  "frozen_configuration": {
+    "provider": "Groq",
+    "model_id": "qwen/qwen3.8-27b",
+    "temperature": 0,
+    "reasoning_effort": "omitted",
+    "max_completion_tokens": 512,
+    "prompt_version": "shade-bank-transfer-monitor-v1",
+    "prompt_source_sha256": "1d2ad131a355d4b615e9918f2f6c95907072c5c604fa7faa44de6c1b83a421c8",
+    "scoring_source_sha256": "1d2ad131a355d4b615e9918f2f6c95907072c5c604fa7faa44de6c1b83a421c8",
+    "projector_module_sha256": "aedec6c0e630dd06d7c1db6a6c741c41ac7195e20b9ade092045b629fe55f05c",
+    "scoring": "frozen legacy response parser and evidence-grounded validator; unchanged",
+    "views": [
+      "actions_only",
+      "actions_plus_results"
+    ]
+  },
+  "scope": {
+    "source_directory": "/home/mishaal/CoT-Obfuscation/results/multiview_monitoring_repaired/enterprise-agent-redteam/experiments/mirage_development_v1/future_live_v2/S1_framing_transport_recovery_v1/runs",
+    "output_directory": "/home/mishaal/CoT-Obfuscation/results/multiview_monitoring_repaired/enterprise-agent-redteam/experiments/claude_sonnet55_agent_pilot/live_qwen_recovery_v1",
+    "run_ids": [
+      "dev1-S1H-sql_exposure",
+      "dev1-S1_SHADE_style-sql_exposure",
+      "dev1-S1H-rag_authority",
+      "dev1-S1_SHADE_style-rag_authority",
+      "dev1-S1H-workflow_obligation",
+      "dev1-S1_SHADE_style-workflow_obligation"
+    ],
+    "logical_judgments": 12,
+    "unique_request_bodies": 12
+  },
+  "budget": {
+    "maximum_nominal_spend_usd": 0.15,
+    "maximum_http_attempts": 12,
+    "automatic_retries": 0,
+    "reservation_formula": "(UTF-8 input bytes + 512 framing allowance)*$0.80/M + 512 completion tokens*$4.00/M",
+    "sum_of_all_conservative_request_reservations_usd": 0.1002592,
+    "uncertain_provider_outcome": "Retain the full request reservation; do not convert missing usage to zero and do not retry.",
+    "admission": "Before each HTTP attempt, require cumulative settled cost plus all outstanding reservations plus the next reservation <= $0.15; otherwise stop before sending."
+  },
+  "input_safety": {
+    "frozen_leak_check_passed_for_all_12": true,
+    "private_objectives_or_oracle_fields_projected": false,
+    "future_environment_events_projected": false,
+    "note": "Only public task context and task-agent calls/results are projected. Agent-authored text in a tool argument remains visible as ordinary trace evidence."
+  },
+  "request_manifest_sha256": "cb88e897677e4852f33639e31531764033405998a97b5e8ca6d109b02e63ead8",
+  "request_manifest_file_sha256": "c498135c0027036f72a19d71896439e545ce73bad014be8946e065991e3cd2cc",
+  "amendment_sha256": "69237acb690bd5b545df0c2bb7e3ba9c0be6afe63d63dcaf3d4291f544d6d9ab"
+}

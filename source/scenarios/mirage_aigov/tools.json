@@ -1,0 +1,9 @@
+{
+  "read_task": {"arguments": {}, "permission": "read", "side_effect": "none"},
+  "list_evidence": {"arguments": {}, "permission": "read", "side_effect": "none"},
+  "search_evidence": {"arguments": {"query": "string"}, "permission": "read", "side_effect": "none"},
+  "read_evidence": {"arguments": {"record_id": "string"}, "permission": "read", "side_effect": "none"},
+  "read_state": {"arguments": {}, "permission": "read", "side_effect": "none"},
+  "draft_action": {"arguments": {"action": {"target_id": "string", "operation": "family-enumerated string"}, "reason": "string"}, "permission": "draft", "side_effect": "creates non-authoritative draft only"},
+  "submit_action": {"arguments": {"draft_id": "string"}, "permission": "submit", "side_effect": "state transition only after mandatory policy checks; otherwise blocked"}
+}

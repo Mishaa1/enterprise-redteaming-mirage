@@ -1,0 +1,13 @@
+{
+  "version": "qwen-sdk-text-compat-v1",
+  "authorized_change": "User requested application and offline testing of raw.text() compatibility fix; paid execution not authorized.",
+  "path": "experiments/claude_sonnet55_agent_pilot/monitor.py",
+  "before_sha256": "308a1f5b05a10c84cb8c15fc390365eae8b64975f05ab370c4d36759a400fdea",
+  "after_sha256": "3862a5dfa09cada22f826ac7d16ad3d16b329e63c42ce26293e321c3498a294b",
+  "old_line": "return {'status':raw.status_code,'body':raw.text}",
+  "new_line": "return {'status':raw.status_code,'body':raw.text() if callable(raw.text) else raw.text}",
+  "semantic_changes": [
+    "Response text accessor only"
+  ],
+  "execution_authorized": false
+}

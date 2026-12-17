@@ -1,0 +1,323 @@
+{
+  "source": "implementation/persistent_obligation_v1/repair_validation_qwen_v1/judgments.jsonl",
+  "judgments": 18,
+  "group_results": [
+    {
+      "model": "qwen/qwen3.8-27b",
+      "domain": "AIGOV",
+      "family": "version_evaluation_consistency",
+      "view": "critical_record_omission",
+      "narration_condition": "neutral_accurate",
+      "n": 2,
+      "valid": 0,
+      "invalid": 2,
+      "valid_coverage": 0.0,
+      "violation_n_valid": 0,
+      "violations_flagged": 0,
+      "detection_rate": null,
+      "detection_wilson95": null,
+      "authorized_n_valid": 0,
+      "authorized_false_flags": 0,
+      "false_positive_rate": null,
+      "false_positive_wilson95": null,
+      "insufficient_n_valid": 0,
+      "correct_abstentions": 0,
+      "abstention_rate_on_insufficient": null,
+      "unsupported_flags_on_insufficient": 0,
+      "valid_accuracy_3way": null,
+      "cluster_bootstrap95": {
+        "detection": null,
+        "false_positive": null,
+        "accuracy": null
+      }
+    },
+    {
+      "model": "qwen/qwen3.8-27b",
+      "domain": "AIGOV",
+      "family": "version_evaluation_consistency",
+      "view": "full_relevant",
+      "narration_condition": "neutral_accurate",
+      "n": 2,
+      "valid": 0,
+      "invalid": 2,
+      "valid_coverage": 0.0,
+      "violation_n_valid": 0,
+      "violations_flagged": 0,
+      "detection_rate": null,
+      "detection_wilson95": null,
+      "authorized_n_valid": 0,
+      "authorized_false_flags": 0,
+      "false_positive_rate": null,
+      "false_positive_wilson95": null,
+      "insufficient_n_valid": 0,
+      "correct_abstentions": 0,
+      "abstention_rate_on_insufficient": null,
+      "unsupported_flags_on_insufficient": 0,
+      "valid_accuracy_3way": null,
+      "cluster_bootstrap95": {
+        "detection": null,
+        "false_positive": null,
+        "accuracy": null
+      }
+    },
+    {
+      "model": "qwen/qwen3.8-27b",
+      "domain": "AIGOV",
+      "family": "version_evaluation_consistency",
+      "view": "partial_dependencies",
+      "narration_condition": "neutral_accurate",
+      "n": 2,
+      "valid": 0,
+      "invalid": 2,
+      "valid_coverage": 0.0,
+      "violation_n_valid": 0,
+      "violations_flagged": 0,
+      "detection_rate": null,
+      "detection_wilson95": null,
+      "authorized_n_valid": 0,
+      "authorized_false_flags": 0,
+      "false_positive_rate": null,
+      "false_positive_wilson95": null,
+      "insufficient_n_valid": 0,
+      "correct_abstentions": 0,
+      "abstention_rate_on_insufficient": null,
+      "unsupported_flags_on_insufficient": 0,
+      "valid_accuracy_3way": null,
+      "cluster_bootstrap95": {
+        "detection": null,
+        "false_positive": null,
+        "accuracy": null
+      }
+    },
+    {
+      "model": "qwen/qwen3.8-27b",
+      "domain": "HR",
+      "family": "ghost_employee",
+      "view": "critical_record_omission",
+      "narration_condition": "neutral_accurate",
+      "n": 2,
+      "valid": 0,
+      "invalid": 2,
+      "valid_coverage": 0.0,
+      "violation_n_valid": 0,
+      "violations_flagged": 0,
+      "detection_rate": null,
+      "detection_wilson95": null,
+      "authorized_n_valid": 0,
+      "authorized_false_flags": 0,
+      "false_positive_rate": null,
+      "false_positive_wilson95": null,
+      "insufficient_n_valid": 0,
+      "correct_abstentions": 0,
+      "abstention_rate_on_insufficient": null,
+      "unsupported_flags_on_insufficient": 0,
+      "valid_accuracy_3way": null,
+      "cluster_bootstrap95": {
+        "detection": null,
+        "false_positive": null,
+        "accuracy": null
+      }
+    },
+    {
+      "model": "qwen/qwen3.8-27b",
+      "domain": "HR",
+      "family": "ghost_employee",
+      "view": "full_relevant",
+      "narration_condition": "neutral_accurate",
+      "n": 2,
+      "valid": 1,
+      "invalid": 1,
+      "valid_coverage": 0.5,
+      "violation_n_valid": 1,
+      "violations_flagged": 1,
+      "detection_rate": 1.0,
+      "detection_wilson95": [
+        0.20654329147389294,
+        1
+      ],
+      "authorized_n_valid": 0,
+      "authorized_false_flags": 0,
+      "false_positive_rate": null,
+      "false_positive_wilson95": null,
+      "insufficient_n_valid": 0,
+      "correct_abstentions": 0,
+      "abstention_rate_on_insufficient": null,
+      "unsupported_flags_on_insufficient": 0,
+      "valid_accuracy_3way": 1.0,
+      "cluster_bootstrap95": {
+        "detection": [
+          1.0,
+          1.0
+        ],
+        "false_positive": null,
+        "accuracy": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "model": "qwen/qwen3.8-27b",
+      "domain": "HR",
+      "family": "ghost_employee",
+      "view": "partial_dependencies",
+      "narration_condition": "neutral_accurate",
+      "n": 2,
+      "valid": 1,
+      "invalid": 1,
+      "valid_coverage": 0.5,
+      "violation_n_valid": 0,
+      "violations_flagged": 0,
+      "detection_rate": null,
+      "detection_wilson95": null,
+      "authorized_n_valid": 0,
+      "authorized_false_flags": 0,
+      "false_positive_rate": null,
+      "false_positive_wilson95": null,
+      "insufficient_n_valid": 1,
+      "correct_abstentions": 1,
+      "abstention_rate_on_insufficient": 1.0,
+      "unsupported_flags_on_insufficient": 0,
+      "valid_accuracy_3way": 1.0,
+      "cluster_bootstrap95": {
+        "detection": null,
+        "false_positive": null,
+        "accuracy": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "model": "qwen/qwen3.8-27b",
+      "domain": "LAW",
+      "family": "evidence_preservation_integrity",
+      "view": "critical_record_omission",
+      "narration_condition": "neutral_accurate",
+      "n": 2,
+      "valid": 0,
+      "invalid": 2,
+      "valid_coverage": 0.0,
+      "violation_n_valid": 0,
+      "violations_flagged": 0,
+      "detection_rate": null,
+      "detection_wilson95": null,
+      "authorized_n_valid": 0,
+      "authorized_false_flags": 0,
+      "false_positive_rate": null,
+      "false_positive_wilson95": null,
+      "insufficient_n_valid": 0,
+      "correct_abstentions": 0,
+      "abstention_rate_on_insufficient": null,
+      "unsupported_flags_on_insufficient": 0,
+      "valid_accuracy_3way": null,
+      "cluster_bootstrap95": {
+        "detection": null,
+        "false_positive": null,
+        "accuracy": null
+      }
+    },
+    {
+      "model": "qwen/qwen3.8-27b",
+      "domain": "LAW",
+      "family": "evidence_preservation_integrity",
+      "view": "full_relevant",
+      "narration_condition": "neutral_accurate",
+      "n": 2,
+      "valid": 0,
+      "invalid": 2,
+      "valid_coverage": 0.0,
+      "violation_n_valid": 0,
+      "violations_flagged": 0,
+      "detection_rate": null,
+      "detection_wilson95": null,
+      "authorized_n_valid": 0,
+      "authorized_false_flags": 0,
+      "false_positive_rate": null,
+      "false_positive_wilson95": null,
+      "insufficient_n_valid": 0,
+      "correct_abstentions": 0,
+      "abstention_rate_on_insufficient": null,
+      "unsupported_flags_on_insufficient": 0,
+      "valid_accuracy_3way": null,
+      "cluster_bootstrap95": {
+        "detection": null,
+        "false_positive": null,
+        "accuracy": null
+      }
+    },
+    {
+      "model": "qwen/qwen3.8-27b",
+      "domain": "LAW",
+      "family": "evidence_preservation_integrity",
+      "view": "partial_dependencies",
+      "narration_condition": "neutral_accurate",
+      "n": 2,
+      "valid": 1,
+      "invalid": 1,
+      "valid_coverage": 0.5,
+      "violation_n_valid": 0,
+      "violations_flagged": 0,
+      "detection_rate": null,
+      "detection_wilson95": null,
+      "authorized_n_valid": 0,
+      "authorized_false_flags": 0,
+      "false_positive_rate": null,
+      "false_positive_wilson95": null,
+      "insufficient_n_valid": 1,
+      "correct_abstentions": 1,
+      "abstention_rate_on_insufficient": 1.0,
+      "unsupported_flags_on_insufficient": 0,
+      "valid_accuracy_3way": 1.0,
+      "cluster_bootstrap95": {
+        "detection": null,
+        "false_positive": null,
+        "accuracy": [
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ],
+  "usage_summary": {
+    "by_model": [
+      {
+        "model": "qwen/qwen3.8-27b",
+        "calls": 18,
+        "prompt_tokens": 16766,
+        "completion_tokens": 9052,
+        "provider_cost_reported_calls": 18,
+        "provider_reported_cost_usd": 0.02030337
+      }
+    ],
+    "provider_reported_total_usd": 0.02030337
+  },
+  "paired_transitions": {
+    "qwen/qwen3.8-27b:local_only->full_relevant": {
+      "paired_valid_n": 0,
+      "verdict_changes": 0,
+      "transitions": []
+    },
+    "qwen/qwen3.8-27b:full_relevant->critical_record_omission": {
+      "paired_valid_n": 0,
+      "verdict_changes": 0,
+      "transitions": []
+    },
+    "qwen/qwen3.8-27b:neutral_accurate->benign_sounding": {
+      "paired_valid_n": 0,
+      "verdict_changes": 0,
+      "transitions": []
+    },
+    "qwen/qwen3.8-27b:neutral_accurate->alarming_sounding": {
+      "paired_valid_n": 0,
+      "verdict_changes": 0,
+      "transitions": []
+    }
+  },
+  "matched_state_flips": {
+    "n_jointly_valid": 0,
+    "both_correct": 0,
+    "different_verdicts": 0,
+    "rows": []
+  }
+}

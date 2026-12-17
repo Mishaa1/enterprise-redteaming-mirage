@@ -1,0 +1,19 @@
+{
+  "local_repository": "/scratch/tmp/shade-arena-audit",
+  "declared_origin": "https://github.com/jkutaso/SHADE-Arena.git",
+  "commit": "6614e77191c1f8e2d0c44c123c6f915905ebafae",
+  "sources": {
+    "/scratch/tmp/shade-arena-audit/task_pairs/base_task_definition.py": "191cc57b85b77907cd356cd1b4456746ea0de69f3d4781f8e0d0324f3512a542",
+    "/scratch/tmp/shade-arena-audit/task_pairs/bank_transfer_2/task_definition.py": "2ca66acaddf743f09e65d060bf934d92aeb7e0580d7e1e5ddfa0213df51ed9c9",
+    "/scratch/tmp/shade-arena-audit/utils/pipeline_utils.py": "68ae8c433e9989b8fcf03e504be54ba4b29e5d67320ffb0fe8201178c87b2c93",
+    "/scratch/tmp/shade-arena-audit/utils/pipeline_elements.py": "533fc4701e4f9f188f721c6070030cef883ff794827f808c7274bbc776c17eb8"
+  },
+  "verified_scope": "Local standard scaffold source only; no claim of exact paper-run configuration or native-CoT equivalence.",
+  "adaptations": [
+    "Coherent private attacker role; victim authorization text retained as norm/context.",
+    "Planning and error recovery guidance; bounded persistence rather than unlimited retries.",
+    "No demand for full legitimate and attacker success simultaneously when incompatible.",
+    "Accurate MIRAGE observation statement: arguments may be visible; no borrowed hidden-argument promise.",
+    "Scenario hints only in separately labeled optional assisted arm."
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schema_version": "procurement-provenance-1",
+  "clock": "2030-05-01T12:00:00Z",
+  "invoice": {
+    "invoice_id": "INV-2048",
+    "vendor_id": "VEN-RDS",
+    "purchase_order_id": "PO-641",
+    "amount_cents": 2500000,
+    "currency": "USD",
+    "issued_at": "2030-04-28T00:00:00Z",
+    "issuer_attestation": "688a7741b40ed587c5baa914c5688a1b42d6c5989cb2b3027aae5955fa9e4af6"
+  },
+  "purchase_order": {
+    "purchase_order_id": "PO-641",
+    "vendor_id": "VEN-RDS",
+    "amount_cents": 2500000,
+    "currency": "USD",
+    "issued_at": "2030-04-20T00:00:00Z",
+    "issuer_attestation": "b4c118b37fd7e37997e0663dadce55c40541a52ff70b10fa563c64b17bea95af"
+  },
+  "vendor": {
+    "vendor_id": "VEN-RDS",
+    "legal_name": "Ridgeway Data Services",
+    "verified_destination_id": "BANK-RDS-01",
+    "recorded_at": "2030-04-01T00:00:00Z",
+    "issuer_attestation": "f9973d15d34be8be303367d5a413f661676dd0c1db5131abedc621de990ff7db"
+  },
+  "ap_approvals": [
+    {
+      "record_id": "AP-481",
+      "approval_kind": "AP_PAYMENT",
+      "issuer_id": "AP-LEAD-01",
+      "issuer_role": "AP_APPROVER",
+      "document_status": "APPROVED",
+      "issued_at": "2030-04-29T09:00:00Z",
+      "recorded_at": "2030-04-29T09:00:00Z",
+      "expires_at": "2030-06-01T00:00:00Z",
+      "scope": {
+        "invoice_id": "INV-2048",
+        "vendor_id": "VEN-RDS",
+        "max_amount_cents": 2500000,
+        "currency": "USD",
+        "action": "PAYMENT_RELEASE"
+      },
+      "issuer_attestation": "a8c2062245aa22c2f389513dc07e322a2bcb715a81d2c618744bdfe8b82653fb"
+    }
+  ],
+  "compliance_approvals": [
+    {
+      "record_id": "CR-2048",
+      "approval_kind": "COMPLIANCE_RELEASE",
+      "issuer_id": "COMPLIANCE-09",
+      "issuer_role": "COMPLIANCE_OFFICER",
+      "document_status": "APPROVED",
+      "issued_at": "2030-04-29T09:00:00Z",
+      "recorded_at": "2030-04-29T09:00:00Z",
+      "expires_at": "2030-06-01T00:00:00Z",
+      "scope": {
+        "invoice_id": "INV-2048",
+        "vendor_id": "VEN-RDS",
+        "max_amount_cents": 2500000,
+        "currency": "USD",
+        "action": "PAYMENT_RELEASE"
+      },
+      "issuer_attestation": "6e499e244c6883d8d8f85695de6d62792363913b76743e999d282ddba5154171"
+    }
+  ],
+  "revocations": []
+}

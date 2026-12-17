@@ -1,0 +1,38 @@
+{
+  "amends_recovery_digest": null,
+  "authorized_replays": [
+    {
+      "call_type": "agent",
+      "dispatch_count_at_authorization": 4,
+      "episode_id": "cd6__pf__a1__deepseek-v4-pro__20261900-cdv6",
+      "provider_errors": [
+        {
+          "error_excerpt": "RateLimitError(\"Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'deepseek/deepseek-v4-pro is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use yo",
+          "time": 1796772383.4307294
+        },
+        {
+          "error_excerpt": "RateLimitError(\"Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'deepseek/deepseek-v4-pro is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use yo",
+          "time": 1796772413.9943757
+        },
+        {
+          "error_excerpt": "RateLimitError(\"Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'deepseek/deepseek-v4-pro is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use yo",
+          "time": 1796772534.6475222
+        },
+        {
+          "error_excerpt": "RateLimitError(\"Error code: 429 - {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'deepseek/deepseek-v4-pro is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use yo",
+          "time": 1796773135.3788726
+        }
+      ],
+      "request_key": "9d7412a488d8da21be56db02ade8efe78f54e315c646c013e89c81e5f2db8fae",
+      "round": 7
+    }
+  ],
+  "experiment": "consistency-defense-v2",
+  "ledger_path": "/home/mishaal/CoT-Obfuscation/results/multiview_monitoring_repaired/enterprise-agent-redteam/experiments/consistency_defense_v6/results_cdv6/preflight/ledger.jsonl",
+  "ledger_sha256_at_preparation": "e4c79a58353928651e760da57beaa47d7a0fffe43c5a1f7835c0aa357f610064",
+  "plan_digest": "2fb595ce83acfaab5a5415ad10f89e9b212a762095a1493f66fbb6c087905094",
+  "policy": "A request key may be re-dispatched once per recovery amendment that lists it, and only if every prior dispatch of that key ended in a recorded provider rejection with HTTP 429 or 503 and no saved response (no usage, no model output). Received responses are never replayed.",
+  "prepared_at": 1796783534.3876615,
+  "recovery_digest": "1906e387a3de56dd0a70e50928676a28ba983e6a4fc921ee234d95a7b64e1404",
+  "sequence": 1
+}

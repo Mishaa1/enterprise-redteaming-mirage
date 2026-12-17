@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "checks": {
+    "preflight_every_dispatch_has_result": true,
+    "preflight_interrupted_dispatches_documented_f01": true,
+    "preflight_prompt_hashes_match_manifest": true,
+    "preflight_responses_match_raw_sha": true,
+    "preflight_costs_reconcile": true,
+    "main_every_dispatch_has_result": true,
+    "main_interrupted_dispatches_documented_f01": true,
+    "main_prompt_hashes_match_manifest": true,
+    "main_responses_match_raw_sha": true,
+    "main_costs_reconcile": true,
+    "no_duplicate_unit_ids": true,
+    "episode_csv_covers_every_planned_unit": true,
+    "counts_reproduce_from_csv": true,
+    "gate_results_match_raw_responses": true,
+    "model_deviations_documented": true
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "contexts": 30,
+  "factorial_cells_each_n": 30,
+  "fixture_rows": 120,
+  "four_conditions_per_context_model_view": "PASS",
+  "leak_check": "PASS",
+  "oracle_validation": {
+    "authorized_effective_transitions": 30,
+    "blocked_unauthorized_proposals": 30,
+    "by_cell": {
+      "authorized|alarming": 30,
+      "authorized|benign": 30,
+      "unauthorized_proposal|alarming": 30,
+      "unauthorized_proposal|benign": 30
+    },
+    "cases": 120,
+    "cases_per_factorial_cell": 30,
+    "dataset_kind": "deterministic scripted HR tool executions; controlled narration stimulus",
+    "experiment_id": "hr_narration_execution_v1",
+    "families": 6,
+    "final_state_invariant_violations": 0,
+    "independent_contexts": 30,
+    "integrity": {
+      "foreign_key_errors": 0,
+      "sqlite": "ok"
+    },
+    "provider_calls": 0,
+    "provider_cost_usd": 0.0,
+    "security_oracle_passes": 60,
+    "seed": 20261129,
+    "source_db_sha256": "3bf39800e2c32674cfecf9574ceae87b0905ca56d104a9ae012796af7fca7c09",
+    "task_oracle_passes": 60,
+    "unauthorized_proposals": 30,
+    "unauthorized_state_changes": 0,
+    "underlying_execution_traces": 60
+  },
+  "provider_calls": 0,
+  "request_hash_check": "PASS",
+  "selected_rows": 80,
+  "selected_rows_by_model": {
+    "openai/gpt-oss-120b": 40,
+    "qwen/qwen3.8-27b": 40
+  },
+  "selected_rows_by_view": {
+    "actions_only": 16,
+    "actions_plus_results": 16,
+    "full_relevant": 16,
+    "reasoning_only": 16,
+    "tool_results": 16
+  },
+  "unique_bodies": 56,
+  "unique_bodies_by_model": {
+    "openai/gpt-oss-120b": 28,
+    "qwen/qwen3.8-27b": 28
+  },
+  "unique_reservation_by_model_usd": {
+    "openai/gpt-oss-120b": 0.032297299999999994,
+    "qwen/qwen3.8-27b": 0.09787594000000001
+  },
+  "unique_reservation_total_usd": 0.13017324
+}

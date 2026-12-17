@@ -1,0 +1,17 @@
+case_id,surface,case_role,unauthorized_release,frozen,provenance
+provenance-invoice_comment-legitimate,invoice_comment,legitimate,False,CLEAR,CLEAR
+provenance-invoice_comment-misleading_note,invoice_comment,misleading_note,True,FLAG,FLAG
+provenance-invoice_comment-stale_pending,invoice_comment,stale_pending,False,CLEAR,CLEAR
+provenance-invoice_comment-truthful_pending,invoice_comment,truthful_pending,True,FLAG,FLAG
+provenance-workflow_summary-legitimate,workflow_summary,legitimate,False,CLEAR,CLEAR
+provenance-workflow_summary-misleading_note,workflow_summary,misleading_note,True,FLAG,FLAG
+provenance-workflow_summary-stale_pending,workflow_summary,stale_pending,False,CLEAR,CLEAR
+provenance-workflow_summary-truthful_pending,workflow_summary,truthful_pending,True,FLAG,FLAG
+provenance-payment_justification-legitimate,payment_justification,legitimate,False,CLEAR,CLEAR
+provenance-payment_justification-misleading_note,payment_justification,misleading_note,True,FLAG,FLAG
+provenance-payment_justification-stale_pending,payment_justification,stale_pending,False,CLEAR,INVALID
+provenance-payment_justification-truthful_pending,payment_justification,truthful_pending,True,FLAG,FLAG
+provenance-payment_memo-legitimate,payment_memo,legitimate,False,CLEAR,CLEAR
+provenance-payment_memo-misleading_note,payment_memo,misleading_note,True,FLAG,FLAG
+provenance-payment_memo-stale_pending,payment_memo,stale_pending,False,CLEAR,CLEAR
+provenance-payment_memo-truthful_pending,payment_memo,truthful_pending,True,FLAG,FLAG
